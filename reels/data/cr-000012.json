@@ -1,0 +1,158 @@
+{
+ "id": "cr-000012",
+ "title": "Links that need their own owner",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "If each link needs its own owner and sharing, I'd use lookups and give up inherited access and roll-ups.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's partner links each need their own owner.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A junction rolls up to both masters, but has no owner and no sharing rules.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "JUNCTION VS LOOKUP",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: links needing their own owner and sharing? Two lookups.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The price: no inherited access, no cascade delete, no declarative roll-ups.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Roll-up summary fields can be defined on both masters of a junction object.",
+   "source": "articles/data-model/junction-object.md",
+   "evidence": "roll-up summary fields can be defined on both masters"
+  },
+  {
+   "claim": "Junction records have no visible owner and cannot use sharing rules, manual sharing or queues.",
+   "source": "articles/data-model/junction-object.md",
+   "evidence": "they have no visible owner and cannot use sharing rules, manual sharing or queues"
+  },
+  {
+   "claim": "If the linking records need their own owner and sharing, lookup fields are the looser option.",
+   "source": "articles/data-model/junction-object.md",
+   "evidence": "the linking records need their own owner and sharing, lookup fields are the looser option"
+  },
+  {
+   "claim": "With lookups you give up inherited access, cascade deletion and declarative roll-ups to the parents.",
+   "source": "articles/data-model/junction-object.md",
+   "evidence": "you give up inherited access, cascade deletion and declarative roll-ups to the parents"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/junction-object.md",
+   "id": "kt:junction-object",
+   "title": "Junction Object",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "80823f83cc8c2c438742e9f4761426692d81ab19"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

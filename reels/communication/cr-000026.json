@@ -1,0 +1,156 @@
+{
+ "id": "cr-000026",
+ "title": "Why trust the savings number",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd write down every assumption behind the numbers, so a sceptic can challenge one figure without rejecting the case.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie closes: the new service console saves the business real money.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Juno: how would a sceptical sponsor trust that number?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: every figure rests on a written assumption, from finance, marketing and operations.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ASSUMPTIONS LOG",
+   "sfx": "blip"
+  },
+  {
+   "say": "A sceptic can challenge one figure without sinking the whole case.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Writing the financial model's assumptions down is what makes the business case reviewable.",
+   "source": "articles/architecture-practice/business-case.md",
+   "evidence": "Writing those assumptions down is what makes the case reviewable"
+  },
+  {
+   "claim": "Finance, marketing and operations each supply inputs to the financial model.",
+   "source": "articles/architecture-practice/business-case.md",
+   "evidence": "with finance, marketing and operations each supplying inputs"
+  },
+  {
+   "claim": "A sceptical executive can challenge one number without rejecting the whole proposal.",
+   "source": "articles/architecture-practice/business-case.md",
+   "evidence": "a sceptical executive can challenge one number without rejecting the whole proposal"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-case.md",
+   "id": "kt:business-case",
+   "title": "Business Case",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "590af7b70db5f0433a354a46684b1bb00fecf4d0"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

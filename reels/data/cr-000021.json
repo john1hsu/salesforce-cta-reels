@@ -1,0 +1,151 @@
+{
+ "id": "cr-000021",
+ "title": "The archive is not the backup",
+ "style": "myth",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Archive and backup solve different problems: archived records leave production, so I'd still keep a separate backup.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "Once old records are archived, the archive doubles as the org's backup.",
+ "beats": [
+  {
+   "say": "Penny: we archive old cases now, so our backup is sorted!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: ARCHIVE = DR",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archiving keeps chosen records for years, for audits and legal requests.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Backup is short-term protection against outages and accidental deletes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archived records leave production, so Ada still keeps a separate backup.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 80
+    }
+   ],
+   "sign": "BUSTED: NEED BOTH",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Backup and archive solve different problems, and a strategy needs both.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "Backup and archive solve different problems and a strategy needs both"
+  },
+  {
+   "claim": "Archiving keeps selected records for years and is queried for audits, reporting and legal requests.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "Archiving keeps selected records for years and is queried for audits"
+  },
+  {
+   "claim": "Backup is short-term protection against failure, outage or accidental deletion.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "Backup is short-term protection against failure, outage or accidental deletion"
+  },
+  {
+   "claim": "Archived records leave production, so a separate backup remains necessary for disaster recovery.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "archived records leave production, so a separate backup remains necessary for disaster recovery"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/archiving-strategy.md",
+   "id": "kt:archiving-strategy",
+   "title": "Archiving Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "eb04e3d628c2b4b779c73a4765402b25edf9c476"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

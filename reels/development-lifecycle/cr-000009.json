@@ -1,0 +1,163 @@
+{
+ "id": "cr-000009",
+ "title": "Why layer the Apex at all",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd add a service layer because a public API and Batch Apex must give identical results to interactive use.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie proposes service, domain and selector layers for forty developers.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: why not leave the logic in triggers and controllers?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a public API and Batch Apex must match the screens exactly.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52,
+     "y": 55
+    },
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "ONE SERVICE LAYER",
+   "sfx": "coin"
+  },
+  {
+   "say": "One service layer serves every caller. With two developers, Archie admits, it's overkill.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Adopt the patterns when exposing a public API over your logic.",
+   "source": "articles/development/apex-enterprise-patterns.md",
+   "evidence": "exposing a public API over your logic"
+  },
+  {
+   "claim": "Adopt them when scaling with Batch Apex and needing identical results to interactive use.",
+   "source": "articles/development/apex-enterprise-patterns.md",
+   "evidence": "scaling processing with Batch Apex and need identical results to interactive use"
+  },
+  {
+   "claim": "The service layer is the entry point for every client of the business logic.",
+   "source": "articles/development/apex-enterprise-patterns.md",
+   "evidence": "The entry point for every client of the business logic"
+  },
+  {
+   "claim": "Separation of concerns is typically unnecessary for small, one-off solutions with one or two developers.",
+   "source": "articles/development/apex-enterprise-patterns.md",
+   "evidence": "typically unnecessary for small, one-off solutions with one or two developers"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-enterprise-patterns.md",
+   "id": "kt:apex-enterprise-patterns",
+   "title": "Apex Enterprise Patterns",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "fc054e1ea2c1d487bd0892974bf0d5a413eacf51"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "cr-000019",
+ "title": "Why not a sharing rule for recruiters",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "A sharing rule can't see a user named in a lookup, so I'd use Apex managed sharing and own a recalculation class.",
+ "backdrop": "city-night",
+ "cast": [
+  "archie",
+  "juno",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Archie: each job's recruiter, named in a lookup, gets access through Apex managed sharing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: and why not a sharing rule?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a rule can't see a user named in a lookup field.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "RULE VS APEX",
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost: code, plus a recalculation class kept in step with the trigger.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    },
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Reach for Apex managed sharing when access depends on relationships a rule cannot see.",
+   "source": "articles/security-and-sharing/apex-managed-sharing.md",
+   "evidence": "Reach for Apex managed sharing when access depends on relationships a rule cannot see"
+  },
+  {
+   "claim": "Relationships a rule cannot see include users named in lookup fields.",
+   "source": "articles/security-and-sharing/apex-managed-sharing.md",
+   "evidence": "such as users named in lookup fields"
+  },
+  {
+   "claim": "The cost is code to maintain and a recalculation class kept consistent with the trigger logic.",
+   "source": "articles/security-and-sharing/apex-managed-sharing.md",
+   "evidence": "a recalculation class that must be kept consistent with the trigger logic"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/apex-managed-sharing.md",
+   "id": "kt:apex-managed-sharing",
+   "title": "Apex Managed Sharing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "1a850cbec809d56e16f150c24980e630495397dc"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

@@ -1,0 +1,156 @@
+{
+ "id": "cr-000013",
+ "title": "MFA is on so takeover is solved",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "MFA isn't the end: I'd layer detection on top, with step-up for UI report exports above 10,000 records.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Once MFA is enforced on every login, account takeover is a solved problem.",
+ "beats": [
+  {
+   "say": "MFA is on for every login. Dex declares account takeover solved.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 65,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: MFA = DONE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But AI-assisted phishing can still slip past login protections.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "anim": "fly-left"
+    },
+    {
+     "id": "shield",
+     "x": 55,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "So Archie layers detection on top. Event Monitoring records logins, exports and API calls.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A default policy demands step-up for UI report exports above ten thousand records.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: 10K STEP-UP",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "AI-assisted phishing can bypass login protections, so MFA alone does not end the problem.",
+   "source": "articles/identity/account-takeover.md",
+   "evidence": "AI-assisted phishing can bypass login protections"
+  },
+  {
+   "claim": "Architects should layer detection on top of prevention.",
+   "source": "articles/identity/account-takeover.md",
+   "evidence": "architects should layer detection on top of prevention"
+  },
+  {
+   "claim": "Event Monitoring records login, export and API events.",
+   "source": "articles/identity/account-takeover.md",
+   "evidence": "Event Monitoring records login, export and API events"
+  },
+  {
+   "claim": "A default transaction security policy requires step-up authentication for UI report exports above 10,000 records.",
+   "source": "articles/identity/account-takeover.md",
+   "evidence": "requires step-up authentication for UI report exports above 10,000 records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/account-takeover.md",
+   "id": "kt:account-takeover",
+   "title": "Account Takeover",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "1223dedb3b2ceb1a9aaa8fa6e0efae9bd36a6102"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

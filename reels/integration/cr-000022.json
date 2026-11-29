@@ -1,0 +1,163 @@
+{
+ "id": "cr-000022",
+ "title": "Why copy data Connect could read live",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd replicate rather than virtualize because users need multi-object joins and Agentforce needs the data as native records.",
+ "backdrop": "mailroom",
+ "cast": [
+  "archie",
+  "juno",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Archie replicates the order history into Salesforce on a schedule.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "box",
+     "x": 56,
+     "y": 70
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: why copy it? Salesforce Connect would read it live.",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "COPY VS VIRTUAL",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: users join orders to cases, and multi-object joins point to replication.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "And Agentforce needs native records. The cost: a copy that goes stale between loads.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Data Virtualization, Salesforce reads external data in real time at the moment it is needed.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "Salesforce reads external data in real time"
+  },
+  {
+   "claim": "Prefer replication when users need writes or multi-object joins.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "Prefer replication when users need writes or multi-object joins"
+  },
+  {
+   "claim": "Prefer replication when Einstein and Agentforce features need the data as native records.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "when Einstein and Agentforce features need the data as native records"
+  },
+  {
+   "claim": "A replicated copy is stale between loads.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "The copy is stale between loads"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/data-virtualization.md",
+   "id": "kt:data-virtualization",
+   "title": "Data Virtualization",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ce9a729c2280ca695d5144508c81520955ecdd6e"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

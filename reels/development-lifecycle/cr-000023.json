@@ -1,0 +1,150 @@
+{
+ "id": "cr-000023",
+ "title": "The permission set with one field",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd deploy each permission set whole from source, because any permission it doesn't specify gets disabled.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex ships a permission set holding only the one new field.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: PARTIAL SET",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Every permission it doesn't mention is disabled. Penny's team loses access.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Since API forty, a retrieve returns the whole permission set.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada: deploy it whole from source, with its objects retrieved alongside.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 55
+    }
+   ],
+   "sign": "FIX: SHIP IT WHOLE",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A permission set deploy should include all of its content, because any permission not specified is disabled.",
+   "source": "articles/devops-and-alm/permission-set-led-deployment.md",
+   "evidence": "a deploy should include all of it, because any permission not specified is disabled"
+  },
+  {
+   "claim": "From API 40.0, a retrieve returns all of a permission set's content.",
+   "source": "articles/devops-and-alm/permission-set-led-deployment.md",
+   "evidence": "From API 40.0, a retrieve returns all of a permission set's content"
+  },
+  {
+   "claim": "To get object and field permissions, retrieve the related CustomObject components alongside the PermissionSet.",
+   "source": "articles/devops-and-alm/permission-set-led-deployment.md",
+   "evidence": "retrieve the related CustomObject components alongside the PermissionSet"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/permission-set-led-deployment.md",
+   "id": "kt:permission-set-led-deployment",
+   "title": "Permission Set-Led Deployment",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "0f9da00f3a7bbc145722fcbf060b9aa52b5f67a3"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

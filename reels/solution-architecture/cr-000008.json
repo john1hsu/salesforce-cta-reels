@@ -1,0 +1,161 @@
+{
+ "id": "cr-000008",
+ "title": "An agent for rules that never change",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "If every branch is known at design time, I'd use Flow or Apex; an agent on that path is an anti-pattern.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants an agent for discount approvals, every rule already written.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt proudly prepares to reason about rules that never change.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 78,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 20,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: AGENT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: every branch known at design time? Use Flow or Apex instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48
+    }
+   ],
+   "sign": "FIX: FLOW OR APEX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Agents earn their cost on unstructured intent, and Flow still owns the transaction.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If every branch of a process can be defined at design time, use Flow or Apex rather than an agent.",
+   "source": "articles/architecture-practice/agentforce-architecture-patterns.md",
+   "evidence": "every branch of a process can be defined at design time"
+  },
+  {
+   "claim": "Adding an agent to a fully deterministic path is an anti-pattern.",
+   "source": "articles/architecture-practice/agentforce-architecture-patterns.md",
+   "evidence": "adding an agent to a fully deterministic path is an anti-pattern"
+  },
+  {
+   "claim": "Agents earn their latency and cost where intent is unstructured.",
+   "source": "articles/architecture-practice/agentforce-architecture-patterns.md",
+   "evidence": "Agents earn their latency and cost where intent is unstructured"
+  },
+  {
+   "claim": "A common hybrid lets an agent plan and reason while Flow or Apex owns transactions.",
+   "source": "articles/architecture-practice/agentforce-architecture-patterns.md",
+   "evidence": "an agent plan and reason while Flow or Apex owns transactions"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/agentforce-architecture-patterns.md",
+   "id": "kt:agentforce-architecture-patterns",
+   "title": "Agentforce Architecture Patterns",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "50b2dc0fa3970c03e10531ec59ec9c5f946aeeb5"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

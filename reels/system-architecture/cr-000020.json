@@ -1,0 +1,156 @@
+{
+ "id": "cr-000020",
+ "title": "Three years per API version",
+ "style": "fact",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Each API version gets at least three years; I'd give every integration its own connected app so old calls trace to an owner.",
+ "backdrop": "space",
+ "cast": [
+  "gus",
+  "archie",
+  "dex",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Gus arrives with a calendar. Versions thirty-one through forty are deprecated.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 62,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "31-40 DEPRECATED",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Every API version is supported for at least three years after it ships.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "3 YEARS MINIMUM",
+   "sfx": "blip"
+  },
+  {
+   "say": "But which integration still calls version thirty-five? Nobody knows.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: one connected app per integration, so legacy traffic traces to an owner.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API versions 31.0 through 40.0 are deprecated and unsupported from Summer '27.",
+   "source": "articles/platform-architecture/api-version-lifecycle.md",
+   "evidence": "31.0 through 40.0 as deprecated and unsupported from Summer '27"
+  },
+  {
+   "claim": "Salesforce supports every API version for at least three years after it first ships.",
+   "source": "articles/platform-architecture/api-version-lifecycle.md",
+   "evidence": "support every API version for at least three years after it first ships"
+  },
+  {
+   "claim": "Salesforce recommends routing each integration through its own connected app.",
+   "source": "articles/platform-architecture/api-version-lifecycle.md",
+   "evidence": "routing each integration through its own connected app"
+  },
+  {
+   "claim": "Separate connected apps let legacy traffic be traced to an owner.",
+   "source": "articles/platform-architecture/api-version-lifecycle.md",
+   "evidence": "so legacy traffic can be traced to an owner"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/api-version-lifecycle.md",
+   "id": "kt:api-version-lifecycle",
+   "title": "API Version Lifecycle",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "30868fd9b6624095b79d7a557f495eb99057f004"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

@@ -1,0 +1,166 @@
+{
+ "id": "cr-000010",
+ "title": "Three API layers for one simple feed",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd add an Experience API only when consumers need a different contract; reflex layers add cost and hops.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex unveils his design: three API layers for one simple feed.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 58
+    },
+    {
+     "id": "server",
+     "x": 72
+    },
+    {
+     "id": "server",
+     "x": 86
+    }
+   ],
+   "sign": "TRAP: 3 LAYERS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie counts the hops. Each extra one adds SLA overhead.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Every reflex layer also adds build, operations and maintenance cost.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "coin",
+     "x": 60,
+     "y": 50,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: add an Experience API only when consumers need a different contract.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sign": "FIX: LAYER ON NEED",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API-led connectivity is not strictly restricted to three layers.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "is not strictly restricted to three layers"
+  },
+  {
+   "claim": "Adding layers by reflex adds SLA overhead from extra hops.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "adds SLA overhead from extra hops"
+  },
+  {
+   "claim": "Adding layers by reflex raises implementation, operations and maintenance costs.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "Adding layers by reflex raises implementation, operations and maintenance costs"
+  },
+  {
+   "claim": "Add an Experience API only when consumers need a different contract.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "Add an Experience API only when consumers need a different contract"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-led-connectivity.md",
+   "id": "kt:api-led-connectivity",
+   "title": "API-led Connectivity",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "233bbeccdf04d1c3ff31b83a78c1a80956397e3e"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

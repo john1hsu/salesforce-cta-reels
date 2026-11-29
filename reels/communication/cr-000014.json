@@ -1,0 +1,152 @@
+{
+ "id": "cr-000014",
+ "title": "One roadmap for every audience",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd show executives a capability roadmap and engineers a component one; one roadmap rarely serves every stakeholder.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex presents the roadmap to the executives: every component, by sprint.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 40
+    }
+   ],
+   "sign": "TRAP: ONE ROADMAP",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny's attention drifts somewhere around the middleware upgrade.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "zzz"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: one roadmap rarely serves every stakeholder. Match the type to the audience.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 22
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 80
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Executives get a capability roadmap. Engineers keep the component one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: BY AUDIENCE",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "One roadmap rarely serves every stakeholder.",
+   "source": "articles/architecture-practice/architecture-roadmaps.md",
+   "evidence": "one roadmap rarely serves every stakeholder"
+  },
+  {
+   "claim": "Don't give executives a component roadmap or engineers a capability roadmap; match the type to the audience.",
+   "source": "articles/architecture-practice/architecture-roadmaps.md",
+   "evidence": "Don't give executives a component roadmap or engineers a capability roadmap"
+  },
+  {
+   "claim": "A capability roadmap tells executives which capabilities will be enabled in a timeframe.",
+   "source": "articles/architecture-practice/architecture-roadmaps.md",
+   "evidence": "A capability roadmap tells executives which capabilities will be enabled in a timeframe"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/architecture-roadmaps.md",
+   "id": "kt:architecture-roadmaps",
+   "title": "Architecture Roadmaps",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1210dfd0450dc1605546e313199bfbde60872a6e"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

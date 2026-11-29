@@ -1,0 +1,155 @@
+{
+ "id": "cr-000018",
+ "title": "A vector index for one record",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd use RAG for large or changing unstructured text; for one record's fields, a merge field is simpler than an index.",
+ "backdrop": "forest",
+ "cast": [
+  "bolt",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Bolt must greet each customer using the account's tier and renewal date.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex builds a vector index and a retriever.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50
+    },
+    {
+     "id": "magnifier",
+     "x": 60,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "RAG VS MERGE FIELD",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada: one record's fields? A merge field in the prompt template is simpler.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 55
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Save RAG for large or changing unstructured text, like policies and past cases.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use RAG when answers depend on large or changing bodies of unstructured text.",
+   "source": "articles/data-cloud-and-ai/retrieval-augmented-generation-in-salesforce.md",
+   "evidence": "Use RAG when answers depend on large or changing bodies of unstructured text"
+  },
+  {
+   "claim": "RAG suits text that won't fit in a prompt, such as policies, manuals or past cases.",
+   "source": "articles/data-cloud-and-ai/retrieval-augmented-generation-in-salesforce.md",
+   "evidence": "won't fit in a prompt, such as policies, manuals or past cases"
+  },
+  {
+   "claim": "For a single record's fields, a direct merge field or flow resource in a prompt template is simpler than an index.",
+   "source": "articles/data-cloud-and-ai/retrieval-augmented-generation-in-salesforce.md",
+   "evidence": "flow resource in a prompt template is simpler than an index"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/retrieval-augmented-generation-in-salesforce.md",
+   "id": "kt:retrieval-augmented-generation-in-salesforce",
+   "title": "Retrieval Augmented Generation in Salesforce",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "d433d56499da8ef2b301e17aa2012076a931e179"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

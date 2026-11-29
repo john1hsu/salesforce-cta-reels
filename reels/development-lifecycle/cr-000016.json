@@ -1,0 +1,162 @@
+{
+ "id": "cr-000016",
+ "title": "Why a scratch org for every change",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd run CI in scratch orgs: each run tests one change in a clean org, and they can run in parallel.",
+ "backdrop": "office",
+ "cast": [
+  "archie",
+  "juno",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Archie's pipeline creates a fresh scratch org per change.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Juno: why not reuse one Developer sandbox for every build?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: those refresh at most once a day. Scratch orgs spin up all day, in parallel.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "SCRATCH VS SANDBOX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Each run tests one change in a clean org, with no leftovers.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce prefers disposable environments such as scratch orgs over shared orgs for CI.",
+   "source": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "evidence": "Salesforce prefers disposable environments such as scratch orgs over shared orgs"
+  },
+  {
+   "claim": "Developer sandboxes refresh at most once a day.",
+   "source": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "evidence": "Developer sandboxes, which refresh at most once a day"
+  },
+  {
+   "claim": "Scratch orgs can be created throughout the day, deleted quickly, and run in parallel.",
+   "source": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "evidence": "scratch orgs can be created throughout the day, deleted quickly, and run in parallel"
+  },
+  {
+   "claim": "Each CI run tests one change in a clean org.",
+   "source": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "evidence": "each run tests one change in a clean org"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "id": "kt:continuous-integration-for-salesforce",
+   "title": "Continuous Integration for Salesforce",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "a40c2102d6222a3ff4a26701fcbcbbf525c08aed"
+  }
+ ],
+ "source_commit": "ac365ea00904f3ffca1af598a612be19ab553600",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}
