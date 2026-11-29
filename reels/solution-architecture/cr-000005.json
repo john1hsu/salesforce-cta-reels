@@ -1,0 +1,155 @@
+{
+ "id": "cr-000005",
+ "title": "Fast field updates beat knuckle cracking",
+ "style": "fact",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Same-record field updates go in a before-save flow: it touches the database least.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a field set on every save. Dex cracks his knuckles.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 86,
+     "y": 58
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Ada picks a fast field update instead. A before-save flow, no code.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "y": 38,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Salesforce clocked those at about ten to twenty times faster than Workflow Rules.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sign": "10-20X FASTER",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "The limit: it only changes fields on the record being saved.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 48,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before-save flows handled bulk same-record updates roughly 10-20 times faster than Workflow Rules or Process Builder in Salesforce's testing.",
+   "source": "articles/automation/record-triggered-flow.md",
+   "evidence": "handled bulk same-record updates roughly 10-20 times faster than Workflow Rules"
+  },
+  {
+   "claim": "A before-save flow can only change fields on the triggering record.",
+   "source": "articles/automation/record-triggered-flow.md",
+   "evidence": "can only change fields on the triggering record"
+  },
+  {
+   "claim": "Admins are advised to pick fast field updates whenever the flow qualifies.",
+   "source": "articles/automation/record-triggered-flow.md",
+   "evidence": "Admins are advised to pick fast field updates whenever the flow qualifies"
+  },
+  {
+   "claim": "Fast field updates touch the database least of the record-triggered flow paths.",
+   "source": "articles/automation/record-triggered-flow.md",
+   "evidence": "and they touch the database least"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/record-triggered-flow.md",
+   "id": "kt:record-triggered-flow",
+   "title": "Record-Triggered Flow",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "3ec0295bbbc6bd6d8a4362283c943617baef3931"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

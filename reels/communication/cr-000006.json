@@ -1,0 +1,151 @@
+{
+ "id": "cr-000006",
+ "title": "The patchwork solution",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I present one coherent solution end to end, and show how each element answers the requirements.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Board day. Archie gets one hundred eighty minutes to prepare.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 68,
+     "y": 50,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PREP: 180 MIN",
+   "sfx": "blip"
+  },
+  {
+   "say": "He nails each requirement alone: a Lightning web component here, a screen flow there.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 62,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "bolt",
+     "x": 78,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: PATCHWORK",
+   "sfx": "coin"
+  },
+  {
+   "say": "Juno asks why two forms are built two different ways. Silence.",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "shake",
+     "emote": "..."
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Fix: one coherent design, with a clear reason behind every choice.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 50,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: ONE STORY",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Technical Architect Review Board Exam gives 180 minutes of preparation.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "Technical Architect Review Board Exam Online or in-person 180 min"
+  },
+  {
+   "claim": "A common failure mode is answering every requirement well in isolation while the overall design becomes fragmented.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "answering every requirement well in isolation while the overall design becomes fragmented"
+  },
+  {
+   "claim": "An example of the trap is mixing an LWC for one form and a screen flow for another without a coherent reason.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "mixing an LWC for one form and a screen flow for another"
+  },
+  {
+   "claim": "The presentation must show how each element of the solution answers the scenario's requirements.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "show how each element answers the scenario's requirements"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/cta-review-board.md",
+   "id": "kt:cta-review-board",
+   "title": "CTA Review Board",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "90f2570680612d0e4b028f77f3dd9c7bdf9bd0b9"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

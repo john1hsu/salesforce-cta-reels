@@ -1,0 +1,166 @@
+{
+ "id": "cr-000002",
+ "title": "The account called Unassigned",
+ "style": "fact",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "No parent over ten thousand children: I spread contacts across accounts instead of one catch-all.",
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex parks every orphan contact under one account called Unassigned.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "scale": 3
+    },
+    {
+     "id": "box",
+     "x": 72,
+     "scale": 3,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 67,
+     "y": 60,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus blows the whistle. Skew starts above ten thousand children on one parent.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "sign": "SKEW: >10,000",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Every child update locks that parent, so the data load starts failing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 65,
+     "y": 50,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada spreads them across more accounts, each under ten thousand. Sip.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 82,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 15,
+     "scale": 2
+    },
+    {
+     "id": "box",
+     "x": 28,
+     "scale": 2
+    },
+    {
+     "id": "box",
+     "x": 68,
+     "scale": 2
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead puts the account data skew threshold at more than 10,000 child records on the same parent.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "more than 10,000 child records sharing the same parent"
+  },
+  {
+   "claim": "A typical cause of account skew is parking unassigned contacts under one catch-all account.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "a typical cause is parking unassigned contacts under one catch-all"
+  },
+  {
+   "claim": "Updating a child record locks its parent, so concurrent child updates compete for that lock.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "Updating a child locks its parent"
+  },
+  {
+   "claim": "The mitigation is enough parent accounts to keep each below 10,000 children.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "Create enough parent accounts to keep each below 10,000 children"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-skew.md",
+   "id": "kt:data-skew",
+   "title": "Data Skew",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "cadacb4348fb2d82a3176b989a2c963d61316931"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

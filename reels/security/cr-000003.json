@@ -1,0 +1,147 @@
+{
+ "id": "cr-000003",
+ "title": "A sharing rule for the whole community",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "High-volume community users have no roles or groups, so I grant record access with sharing sets, not sharing rules.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "myth": "A sharing rule can open records to Customer Community and other high-volume Experience Cloud users.",
+ "beats": [
+  {
+   "say": "Penny says: just add a sharing rule for our customer community users.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "sign": "MYTH: SHARE RULE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Those high-volume licenses carry no role and sit in no public groups.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 35,
+     "scale": 3
+    },
+    {
+     "id": "lock",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "So group-targeted sharing simply cannot reach them.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada uses a sharing set: match the case's account to the user's own account.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 46,
+     "y": 45,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "None of the high-volume Experience Cloud licenses supports roles.",
+   "source": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "evidence": "none of these licenses supports roles"
+  },
+  {
+   "claim": "High-volume users can't be members of personal or public groups, so group-targeted sharing can't reach them.",
+   "source": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "evidence": "no membership in personal or public groups, so group-targeted sharing can't reach them"
+  },
+  {
+   "claim": "A sharing set mapping matches a lookup on the target record, such as a case's account, to the user's account or contact.",
+   "source": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "evidence": "a mapping matches a lookup on the target record, such as a case's account"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "id": "kt:high-volume-experience-cloud-users",
+   "title": "High-Volume Experience Cloud Users",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "73e658c7c8008ef3c0900d6311cde8f6751b6b1e"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

@@ -1,0 +1,9 @@
+{"count":7,"reels":[
+{"id":"cr-000006","file":"communication/cr-000006.json","style":"trap","topics":["communication"],"cast":["archie","juno"]},
+{"id":"cr-000002","file":"data/cr-000002.json","style":"fact","topics":["data"],"cast":["dex","gus","ada"]},
+{"id":"cr-000004","file":"development-lifecycle/cr-000004.json","style":"tradeoff","topics":["development-lifecycle"],"cast":["dex","archie","ada"]},
+{"id":"cr-000001","file":"integration/cr-000001.json","style":"tradeoff","topics":["integration"],"cast":["penny","archie","bolt","dex"]},
+{"id":"cr-000003","file":"security/cr-000003.json","style":"myth","topics":["security"],"cast":["penny","ada"]},
+{"id":"cr-000005","file":"solution-architecture/cr-000005.json","style":"fact","topics":["solution-architecture"],"cast":["penny","dex","ada","gus"]},
+{"id":"cr-000007","file":"system-architecture/cr-000007.json","style":"defend","topics":["system-architecture"],"cast":["archie","juno"]}
+]}

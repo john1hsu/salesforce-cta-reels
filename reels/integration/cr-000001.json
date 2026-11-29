@@ -1,0 +1,161 @@
+{
+ "id": "cr-000001",
+ "title": "Raw changes or a curated message",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Change Data Capture for raw record replication with no code; a platform event when the payload is a curated business message.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants every account change sent to the warehouse.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: raw record changes, no publishing code? Change Data Capture.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 22
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 30,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Need a curated business message, only for records that qualify? A custom platform event.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CDC VS PE",
+   "sfx": "coin"
+  },
+  {
+   "say": "The price: someone maintains the flow or Apex that publishes it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Change Data Capture fits replicating or reacting to record-level changes without custom publishing code.",
+   "source": "articles/integration/change-data-capture.md",
+   "evidence": "replicating or reacting to record-level changes with no custom publishing code"
+  },
+  {
+   "claim": "A custom platform event is preferred for a business-level message, a curated payload, or publishing only records that meet criteria.",
+   "source": "articles/integration/change-data-capture.md",
+   "evidence": "a business-level message, a curated payload, or to publish only records that meet criteria"
+  },
+  {
+   "claim": "Choosing a custom platform event means maintaining the flow or Apex that publishes it.",
+   "source": "articles/integration/change-data-capture.md",
+   "evidence": "accepting the upkeep of the flow or Apex that publishes it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/change-data-capture.md",
+   "id": "kt:change-data-capture",
+   "title": "Change Data Capture",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "220580af17a586c594c53285e92aa1acd137c2f6"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

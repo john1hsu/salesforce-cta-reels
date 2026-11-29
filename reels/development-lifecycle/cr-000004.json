@@ -1,0 +1,155 @@
+{
+ "id": "cr-000004",
+ "title": "Nobody knows what is in production",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "Unlocked packages give me numbered, immutable releases with Git as the source of truth, which change sets can't.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex ships with change sets. Which version is in production? Nobody knows.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 68,
+     "scale": 3,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A change set has no version number, and Git isn't the master copy.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PKG VS CHANGE SET"
+  },
+  {
+   "say": "Archie: every unlocked package version is a frozen, numbered snapshot from Git.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 48,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Catch: edit it in production, and the next upgrade may overwrite you.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Change sets move metadata between orgs without a versioned artifact or a source-control source of truth.",
+   "source": "articles/devops-and-alm/unlocked-packages.md",
+   "evidence": "move metadata between orgs without a versioned artifact or a source-control source of truth"
+  },
+  {
+   "claim": "Each unlocked package version is an immutable snapshot with its own number.",
+   "source": "articles/devops-and-alm/unlocked-packages.md",
+   "evidence": "Each version is an immutable snapshot with its own number"
+  },
+  {
+   "claim": "For unlocked packages, the authoritative copy of the packaged metadata is the version control system.",
+   "source": "articles/devops-and-alm/unlocked-packages.md",
+   "evidence": "the authoritative copy of the packaged metadata is the version control system"
+  },
+  {
+   "claim": "Edits admins make to unlocked package metadata in production can be overwritten by the next package upgrade.",
+   "source": "articles/devops-and-alm/unlocked-packages.md",
+   "evidence": "the next package upgrade can overwrite those changes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/unlocked-packages.md",
+   "id": "kt:unlocked-packages",
+   "title": "Unlocked Packages",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "b907121e994e8f21467f184723b90b37c04b1548"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

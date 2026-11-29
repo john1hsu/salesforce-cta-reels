@@ -1,0 +1,167 @@
+{
+ "id": "cr-000007",
+ "title": "Why not one org per business unit",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "One org keeps data and governance integrated; I'd split for isolation like regulation, not just because units multiply.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie presents one org for all five business units.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 52,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not an org per business unit?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "emote": "sweat"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 88,
+     "y": 70,
+     "scale": 2
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: more business units, on their own, are no reason to split.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "sign": "1 ORG VS MANY"
+  },
+  {
+   "say": "One org keeps data integrated, with fewer integrations.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 64,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "He'd split for isolation: regulation, or divergent processes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 48,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A growing number of business units is not, by itself, a sound reason to split into multiple orgs.",
+   "source": "articles/platform-architecture/org-strategy.md",
+   "evidence": "a growing number of business units is not, by itself, a sound reason to split"
+  },
+  {
+   "claim": "A single org brings integrated processes and data, one set of governance and fewer integrations.",
+   "source": "articles/platform-architecture/org-strategy.md",
+   "evidence": "integrated processes and data, one set of governance, fewer integrations"
+  },
+  {
+   "claim": "A multi-org strategy buys isolation for regulation or divergent processes.",
+   "source": "articles/platform-architecture/org-strategy.md",
+   "evidence": "It buys isolation (for regulation or divergent processes)"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/org-strategy.md",
+   "id": "kt:org-strategy",
+   "title": "Org Strategy",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6605401c8c6e6579ded6a2782ae5c9836ab65f82"
+  }
+ ],
+ "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

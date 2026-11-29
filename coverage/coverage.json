@@ -1,0 +1,49 @@
+{
+ "reels_in_feed": 7,
+ "by_status": {
+  "active": 7
+ },
+ "articles_covered": 7,
+ "by_style": {
+  "defend": 1,
+  "fact": 2,
+  "myth": 1,
+  "tradeoff": 2,
+  "trap": 1
+ },
+ "by_topic": {
+  "communication": 1,
+  "data": 1,
+  "development-lifecycle": 1,
+  "integration": 1,
+  "security": 1,
+  "solution-architecture": 1,
+  "system-architecture": 1
+ },
+ "by_cast": {
+  "ada": 4,
+  "archie": 4,
+  "bolt": 1,
+  "dex": 4,
+  "gus": 2,
+  "juno": 2,
+  "penny": 3
+ },
+ "by_backdrop": {
+  "city-night": 1,
+  "mailroom": 1,
+  "office": 1,
+  "review-board": 2,
+  "space": 1,
+  "stadium": 1
+ },
+ "by_article": {
+  "articles/architecture-practice/cta-review-board.md": 1,
+  "articles/automation/record-triggered-flow.md": 1,
+  "articles/data-model/data-skew.md": 1,
+  "articles/devops-and-alm/unlocked-packages.md": 1,
+  "articles/integration/change-data-capture.md": 1,
+  "articles/platform-architecture/org-strategy.md": 1,
+  "articles/security-and-sharing/high-volume-experience-cloud-users.md": 1
+ }
+}
