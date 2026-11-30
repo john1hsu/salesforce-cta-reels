@@ -1,0 +1,195 @@
+{
+ "id": "cr-000037",
+ "title": "Who really picks the batch size",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Loads set the batch size, so I'd keep Flow for loads up to 200 records and move bulk loads of 2,000 and up to Apex.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny's flow handles one record fine. Then the nightly load lands.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "y": 20,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 58,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "The builder doesn't choose batch size. Loads and API clients do.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "computer",
+     "x": 85
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Up to two hundred records, Flow is comfortable.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FLOW VS APEX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bulk loads of two thousand to ten thousand plus? Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sign": "2,000+ = APEX",
+   "sfx": "powerup"
+  },
+  {
+   "say": "After all, Flow has no native maps or sets.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data loads and API clients decide the batch size, not the flow builder.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "data loads and API clients decide the batch size, not the builder"
+  },
+  {
+   "claim": "The decision guide places user-driven and small API loads of 1-200 records within Flow's range.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "small API loads (1–200 records) comfortably within Flow's range"
+  },
+  {
+   "claim": "For bulk API loads of 2,000-10,000+ records the guide points to Apex.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "For bulk API loads of 2,000–10,000+ records it points to Apex"
+  },
+  {
+   "claim": "Flow has no native Map or Set types.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "Flow has no native Map or Set types"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-bulkification.md",
+   "id": "kt:flow-bulkification",
+   "title": "Flow Bulkification",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "51f261f3e765580eb91ced0a8c126bb0c80d5fa0"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "cr-000030",
+ "title": "Tests that lean on org data",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd have every test build its own data through a factory, because tests that read org data fail after deployment.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's tests read live org data. Faster than building records, right?",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "y": 50
+    }
+   ],
+   "sign": "TRAP: SEEALLDATA",
+   "sfx": "blip"
+  },
+  {
+   "say": "They pass in the sandbox, then fail after deployment to another org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 62,
+     "anim": "shake"
+    },
+    {
+     "id": "rocket",
+     "x": 80,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Ada builds a factory: every test creates its own records.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop"
+    },
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 55
+    }
+   ],
+   "sign": "FIX: FACTORY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Call it with two hundred records, and the bulk path is proven too.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45,
+     "y": 40,
+     "anim": "rise"
+    },
+    {
+     "id": "box",
+     "x": 52,
+     "y": 50,
+     "anim": "rise"
+    }
+   ],
+   "sign": "200 RECORDS",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Tests that depend on existing org data can pass in one org and fail after deployment to another.",
+   "source": "articles/development/test-data-factory.md",
+   "evidence": "can pass in one org and fail after deployment to another"
+  },
+  {
+   "claim": "Each test should create its own records rather than read org data.",
+   "source": "articles/development/test-data-factory.md",
+   "evidence": "each test should create its own records rather than read org data"
+  },
+  {
+   "claim": "Calling the factory with 200 records verifies trigger bulkification.",
+   "source": "articles/development/test-data-factory.md",
+   "evidence": "call the same method with 200 records to verify trigger bulkification"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/test-data-factory.md",
+   "id": "kt:test-data-factory",
+   "title": "Test Data Factory",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "9264e9e0346946ef058f03cd4d56a20fa1755c18"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

@@ -1,0 +1,198 @@
+{
+ "id": "cr-000036",
+ "title": "Migrate documents as Files",
+ "style": "defend",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd migrate documents as Files, not Attachments: Attachments are read-only in Lightning, and one file links to many records.",
+ "backdrop": "mailroom",
+ "cast": [
+  "archie",
+  "juno",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Archie plans to migrate every scanned contract as Files.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: legacy Attachments are simpler. Why not use those?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: in Lightning, Attachments are read-only. Nobody could add new ones.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 42,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "He inserts each ContentVersion; the parent document creates itself.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "y": 50,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "One file then links to many records without duplication.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30
+    },
+    {
+     "id": "envelope",
+     "x": 40,
+     "y": 55,
+     "anim": "fly-left"
+    },
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 55,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Legacy Attachments are read-only in Lightning Experience, so new attachments can't be created there.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "read-only in Lightning Experience, so new attachments can't be created there"
+  },
+  {
+   "claim": "Inserting a ContentVersion without a ContentDocumentId makes Salesforce create the parent document automatically.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "Inserting a ContentVersion without a ContentDocumentId makes Salesforce create the parent document automatically"
+  },
+  {
+   "claim": "One file can be linked to any number of records without duplicating its data.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "one file can be linked to any number of records without duplicating its data"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/content-document-model.md",
+   "id": "kt:content-document-model",
+   "title": "Content Document Model",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "70414e11128ea19953ef6d35c5125d0617600137"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

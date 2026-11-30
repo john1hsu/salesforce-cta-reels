@@ -1,0 +1,166 @@
+{
+ "id": "cr-000043",
+ "title": "The slow web service at peak",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Synchronous Apex over five seconds counts against an org-wide cap of 10 to 50, so I'd move long work to Queueable Apex.",
+ "backdrop": "mountain",
+ "cast": [
+  "juno",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Juno: your Apex web service takes eight seconds. What breaks at peak?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: past five seconds, it counts toward an org-wide concurrency cap.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ten to fifty, scaled by licences. Hit it, and even quick pages fail.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 22,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 80
+    }
+   ],
+   "sign": "CAP: 10 TO 50",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "So the heavy work moves to Queueable Apex, which doesn't count.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "fly-right"
+    },
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The limit is an org-wide cap on how many synchronous Apex transactions may run longer than 5 seconds at once.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "org-wide cap on how many synchronous Apex transactions may run longer than 5 seconds"
+  },
+  {
+   "claim": "The cap scales with user licenses, with a minimum of 10 and a maximum of 50.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "scales with user licenses (minimum 10, maximum 50)"
+  },
+  {
+   "claim": "Once the org is saturated, even short Visualforce, SOAP and REST requests fail.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "even short Visualforce, SOAP and REST requests fail, not just the slow ones"
+  },
+  {
+   "claim": "Moving long work to Queueable, batch or future Apex keeps it out of the limit.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "move it to Queueable, batch or future Apex, which don't count toward the limit"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "id": "kt:concurrent-long-running-apex-limit",
+   "title": "Concurrent Long-Running Apex Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e23958d15dd19bde78e04c3b771eeadf8aefd121"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

@@ -1,0 +1,181 @@
+{
+ "id": "cr-000044",
+ "title": "One trigger per object, and why",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "One logic-free trigger per object, because the platform doesn't guarantee trigger order; metadata-driven if admins must reorder.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Juno: why squeeze Opportunity's three triggers into one?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 42,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "bolt",
+     "x": 52,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "bolt",
+     "x": 62,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the platform doesn't guarantee the order of several triggers on one event.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 52,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "One logic-free trigger hands off to handlers, so the order is written down.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 45
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Many teams? Keep the order in custom metadata, so admins reorder without deploying.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 40,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The platform does not guarantee the execution order of several triggers on the same object for the same event.",
+   "source": "articles/development/trigger-framework-pattern.md",
+   "evidence": "does not guarantee the execution order of several triggers on the same object"
+  },
+  {
+   "claim": "In the pattern each object gets exactly one trigger, and that trigger contains no business logic.",
+   "source": "articles/development/trigger-framework-pattern.md",
+   "evidence": "each object gets exactly one trigger, that trigger contains no business logic"
+  },
+  {
+   "claim": "In a handler class, order is deterministic because it is written in code.",
+   "source": "articles/development/trigger-framework-pattern.md",
+   "evidence": "Order is deterministic because it is written in code"
+  },
+  {
+   "claim": "In a metadata-driven framework admins can reorder, add or remove actions without a deployment.",
+   "source": "articles/development/trigger-framework-pattern.md",
+   "evidence": "admins can reorder, add or remove actions without a deployment"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/trigger-framework-pattern.md",
+   "id": "kt:trigger-framework-pattern",
+   "title": "Trigger Framework Pattern",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "c10ae0532a77431983a1b4096328de4882dbc8e3"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

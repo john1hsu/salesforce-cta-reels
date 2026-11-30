@@ -1,0 +1,162 @@
+{
+ "id": "cr-000040",
+ "title": "Standard home before custom table",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Standard objects first; a custom object only for entities with no native home; an external object for data that stays outside.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex sketches a custom Customer object, with its own triggers.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Account already exists: add custom fields to that native home.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 55
+    }
+   ],
+   "sign": "STANDARD VS CUSTOM",
+   "sfx": "coin"
+  },
+  {
+   "say": "Custom objects are for entities with no home, like a property listing.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "And data that should stay in the outside system? An external object.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 52,
+     "y": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Add custom fields to a standard object when a business entity already has a native home.",
+   "source": "articles/data-model/custom-objects.md",
+   "evidence": "add custom fields when a business entity already has a native home"
+  },
+  {
+   "claim": "A custom object is for entities that don't have a native home.",
+   "source": "articles/data-model/custom-objects.md",
+   "evidence": "a custom object is for entities that don't"
+  },
+  {
+   "claim": "Data that should stay in an outside system belongs in an external object.",
+   "source": "articles/data-model/custom-objects.md",
+   "evidence": "Data that should stay in an outside system belongs in an external object"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-objects.md",
+   "id": "kt:custom-objects",
+   "title": "Custom Objects",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e4850f31e0e2419e75a86bbdc97c4cf027500703"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

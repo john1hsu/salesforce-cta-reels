@@ -1,0 +1,189 @@
+{
+ "id": "cr-000031",
+ "title": "Deployed is not activated",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd plan agent activation as its own release step, with monitoring on from go-live and rollback to the last good version.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "myth": "Deploying an Agentforce agent to production makes it live for users.",
+ "beats": [
+  {
+   "say": "Dex deploys the agent to production. It's live!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "anim": "rise"
+    }
+   ],
+   "sign": "MYTH: DEPLOY=LIVE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt announces: I am deployed. I am not active.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk",
+     "emote": "zzz"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 80
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Deploying doesn't activate an agent. Activation is its own step.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada wires up monitoring the moment the version goes live.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 60
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "If it misbehaves, roll back to the last known good version.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deploying an agent does not activate it.",
+   "source": "articles/data-cloud-and-ai/agent-development-lifecycle.md",
+   "evidence": "Deploying an agent does not activate it"
+  },
+  {
+   "claim": "An agent is activated explicitly as a separate step after deploying it.",
+   "source": "articles/data-cloud-and-ai/agent-development-lifecycle.md",
+   "evidence": "activate it explicitly as a separate step after deploying it"
+  },
+  {
+   "claim": "Monitoring should be connected from the moment a version goes live.",
+   "source": "articles/data-cloud-and-ai/agent-development-lifecycle.md",
+   "evidence": "connect monitoring from the moment a version goes live"
+  },
+  {
+   "claim": "Teams roll back to the last known good version if a release misbehaves.",
+   "source": "articles/data-cloud-and-ai/agent-development-lifecycle.md",
+   "evidence": "roll back to the last known good version if a release misbehaves"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agent-development-lifecycle.md",
+   "id": "kt:agent-development-lifecycle",
+   "title": "Agent Development Lifecycle",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "8958a9628b7291db48db5c3761b1d9222cc10983"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

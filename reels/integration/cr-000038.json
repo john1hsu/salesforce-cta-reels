@@ -1,0 +1,195 @@
+{
+ "id": "cr-000038",
+ "title": "When every subscriber is down",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "A publisher can't see who's listening, so I'd use replay within the three-day window and redundant subscribers for critical events.",
+ "backdrop": "stage",
+ "cast": [
+  "archie",
+  "juno",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Archie's orders publish a platform event to three subscribers.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 45,
+     "y": 35,
+     "anim": "fly-right"
+    },
+    {
+     "id": "server",
+     "x": 55
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno: what if every subscriber is down when you publish?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: publishers can't see subscribers, so it could be lost.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So each subscriber replays missed events, within a three-day window.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "REPLAY: 3 DAYS",
+   "sfx": "coin"
+  },
+  {
+   "say": "And critical ones run redundant subscribers on separate servers.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 45
+    },
+    {
+     "id": "server",
+     "x": 60
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Publishers usually cannot see whether subscribers are online.",
+   "source": "articles/integration/event-driven-architecture.md",
+   "evidence": "Publishers usually cannot see whether subscribers are online"
+  },
+  {
+   "claim": "A critical message published while every subscriber is down can be lost.",
+   "source": "articles/integration/event-driven-architecture.md",
+   "evidence": "a critical message published while every subscriber is down can be lost"
+  },
+  {
+   "claim": "Replay and redundant subscribers on separate servers mitigate the risk.",
+   "source": "articles/integration/event-driven-architecture.md",
+   "evidence": "Replay and redundant subscribers on separate servers mitigate this risk"
+  },
+  {
+   "claim": "Platform events and Change Data Capture have a 3-day replay period.",
+   "source": "articles/integration/event-driven-architecture.md",
+   "evidence": "Both have a 3-day replay period and a 1 MB message limit"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/event-driven-architecture.md",
+   "id": "kt:event-driven-architecture",
+   "title": "Event-Driven Architecture",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "64835179d4c021d6d70aa4e08fc8614700121402"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

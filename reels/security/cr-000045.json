@@ -1,0 +1,168 @@
+{
+ "id": "cr-000045",
+ "title": "Mask a few values without Shield",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "With no Shield licence and a few short values to mask, I'd use Classic Encryption; standard fields or files need Shield.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "ada",
+  "gus",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs a few short ID numbers masked. No Shield licence.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Classic Encryption costs nothing extra: values stay masked without View Encrypted Data.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 58
+    }
+   ],
+   "sign": "CLASSIC VS SHIELD",
+   "sfx": "coin"
+  },
+  {
+   "say": "The catch: one hundred seventy-five characters, text only.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 78,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MAX 175 CHARS",
+   "sfx": "error"
+  },
+  {
+   "say": "Need standard fields, files or long text encrypted? That's Shield.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Classic Encryption is included with every org at no additional cost.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "the field-encryption option Salesforce includes with every org at no additional cost"
+  },
+  {
+   "claim": "Values are masked for users who lack the View Encrypted Data permission.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "whose values are masked for users who lack the View Encrypted Data permission"
+  },
+  {
+   "claim": "The Text (Encrypted) field is capped at 175 characters and is text only.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "175 characters, text only. The field type caps length at 175 characters"
+  },
+  {
+   "claim": "Choose Shield Platform Encryption to encrypt standard fields, long text or files.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "Choose Shield Platform Encryption when you need to encrypt standard fields, long text, files"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/classic-encryption.md",
+   "id": "kt:classic-encryption",
+   "title": "Classic Encryption",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "a4202a6d7d410332586aba6d5b61414d8bd353f6"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

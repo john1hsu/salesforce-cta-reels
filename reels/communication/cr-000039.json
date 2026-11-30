@@ -1,0 +1,188 @@
+{
+ "id": "cr-000039",
+ "title": "Simplify before you retrain",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd simplify before retraining, because adoption work can't fix a solution that is cluttered or irrelevant to users.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Months after go-live, the sales team is back in spreadsheets.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny's fix: another round of training. Just a quick one.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada counts fourteen required fields. Training can't fix clutter.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 58
+    }
+   ],
+   "sign": "TRAINING VS SIMPLE",
+   "sfx": "boing"
+  },
+  {
+   "say": "Simplicity first: trim required fields, prefer out-of-the-box features, then train.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Routed around, a release delivers no value.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Adoption work cannot fix a solution that is cluttered or irrelevant to users.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "Adoption work cannot fix a solution that is cluttered or irrelevant to users"
+  },
+  {
+   "claim": "Salesforce's guidance puts simplicity and consolidated workflows ahead of more training.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "puts simplicity and meaningful, consolidated workflows ahead of more training"
+  },
+  {
+   "claim": "Simplicity means avoiding excess required fields and preferring out-of-the-box features.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "avoid excess required fields, prefer out-of-the-box features"
+  },
+  {
+   "claim": "A technically sound release that users route around has not delivered its value.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "a technically sound release that users route around"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/change-management-and-adoption.md",
+   "id": "kt:change-management-and-adoption",
+   "title": "Change Management and Adoption",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "493866c69d89f36e616cba01381cbf6fba0cfb91"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

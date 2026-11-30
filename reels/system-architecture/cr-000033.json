@@ -1,0 +1,189 @@
+{
+ "id": "cr-000033",
+ "title": "One CPU budget for the whole save",
+ "style": "fact",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Triggers, flows and package code share one 10,000 ms CPU budget per synchronous transaction; async gets 60,000 ms.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "One save fires triggers, flows, validation rules and a managed package.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 45,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 55
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "They all share one CPU budget: ten thousand milliseconds when synchronous.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 78,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "SYNC: 10,000 MS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Certified packages get their own SOQL limits, not their own CPU.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 48,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Database time for queries and DML isn't counted.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Need more room? Async gets sixty thousand milliseconds.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "ASYNC: 60,000 MS",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The CPU limit is 10,000 milliseconds for a synchronous transaction and 60,000 for an asynchronous one.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "It allows 10,000 milliseconds for a synchronous transaction and 60,000 milliseconds for an asynchronous one"
+  },
+  {
+   "claim": "Triggers, flows, validation rules and package code in the same save all draw from the same 10-second budget.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "run in the same save all draw from the same 10-second budget"
+  },
+  {
+   "claim": "Certified managed packages get their own SOQL and DML limits, but not their own CPU time.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "get their own SOQL and DML limits, but not their own CPU time"
+  },
+  {
+   "claim": "Database time for DML, SOQL and SOSL is not counted against CPU time.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "Database time for DML, SOQL and SOSL is not counted"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "id": "kt:apex-cpu-time-limit",
+   "title": "Apex CPU Time Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6e573b3217eb061b00a4fcee7782d02676a35496"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

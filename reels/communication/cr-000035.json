@@ -1,0 +1,164 @@
+{
+ "id": "cr-000035",
+ "title": "Capabilities, not the org chart",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd map capabilities, not departments, because the org chart changes often and hides duplicated capabilities.",
+ "backdrop": "classroom",
+ "cast": [
+  "juno",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Juno: why doesn't your capability map mirror the org chart?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: departments change often. A map named after them ages with every reorg.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It also hides duplicated capabilities across units.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 48
+    },
+    {
+     "id": "box",
+     "x": 58
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Capabilities say what the business does, not how, so the map stays stable.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Naming capabilities after departments ties the map to structures that change often.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "Naming capabilities after departments ties the map to structures that change often"
+  },
+  {
+   "claim": "An org-chart map hides duplicated capabilities across units.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "hides duplicated capabilities across units"
+  },
+  {
+   "claim": "A capability states what the business does rather than how.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "a capability states what the business does rather than how"
+  },
+  {
+   "claim": "A capability map changes far less often than org structure, processes or systems.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "it changes far less often than any of them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/capability-maps.md",
+   "id": "kt:capability-maps",
+   "title": "Capability Maps",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "2ac8f7a9ce304cbdd2d083c85fbd0bc34e8a10cb"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

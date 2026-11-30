@@ -1,0 +1,173 @@
+{
+ "id": "cr-000034",
+ "title": "Lockdown before the inventory",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "I'd inventory every integration before API Access Control, since clients whose app isn't installed and assigned stop working.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "An audit finds unknown OAuth apps. Penny wants them gone by Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 62
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex gets Support to switch on API Access Control. No inventory.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 50
+    },
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 28,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: NO INVENTORY",
+   "sfx": "zap"
+  },
+  {
+   "say": "Monday, the warehouse sync dies: its app was never installed and assigned.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 55,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, inventory every integration on Connected Apps OAuth Usage first.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "grow"
+    },
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 58
+    }
+   ],
+   "sign": "FIX: INVENTORY",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An org must ask Salesforce Customer Support to make API Access Control available.",
+   "source": "articles/identity/api-access-control.md",
+   "evidence": "an org must ask Salesforce Customer Support to make the setting available"
+  },
+  {
+   "claim": "Under API Access Control, a client whose app is not installed and assigned stops working.",
+   "source": "articles/identity/api-access-control.md",
+   "evidence": "a client whose app is not installed and assigned will stop working"
+  },
+  {
+   "claim": "Before requesting it, inventory every integration on Connected Apps OAuth Usage.",
+   "source": "articles/identity/api-access-control.md",
+   "evidence": "inventory every integration on Connected Apps OAuth Usage"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/api-access-control.md",
+   "id": "kt:api-access-control",
+   "title": "API Access Control",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "c875f71ee8a0ed4ab3bda1b03e509c62eef271de"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

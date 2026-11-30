@@ -1,0 +1,169 @@
+{
+ "id": "cr-000042",
+ "title": "Wait for the answer or hand it off",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Request and Reply when I need the result now, like a payment authorisation; Fire and Forget when the work can finish later.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny's checkout needs a payment authorisation before the order saves.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "That's Request and Reply: Salesforce waits, and commits nothing until success.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "hourglass",
+     "x": 48,
+     "y": 58
+    }
+   ],
+   "sign": "REPLY VS FORGET",
+   "sfx": "blip"
+  },
+  {
+   "say": "Shipping can finish later? Fire and Forget: hand off and carry on.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 45,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "box",
+     "x": 55
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The cost: Salesforce only sees the initial handoff, not the outcome.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose Request and Reply when a user or process needs the remote result immediately, such as a payment authorisation.",
+   "source": "articles/integration/integration-patterns-request-reply-fire-and-forget.md",
+   "evidence": "needs the remote result immediately, such as a payment authorisation"
+  },
+  {
+   "claim": "In Request and Reply, Salesforce commits nothing until it receives success.",
+   "source": "articles/integration/integration-patterns-request-reply-fire-and-forget.md",
+   "evidence": "Salesforce commits nothing until it receives success"
+  },
+  {
+   "claim": "Choose Fire and Forget when the remote work can finish later.",
+   "source": "articles/integration/integration-patterns-request-reply-fire-and-forget.md",
+   "evidence": "Choose Fire and Forget when the remote work can finish later"
+  },
+  {
+   "claim": "In Fire and Forget, Salesforce only sees the initial handoff.",
+   "source": "articles/integration/integration-patterns-request-reply-fire-and-forget.md",
+   "evidence": "In Fire and Forget, Salesforce only sees the initial handoff"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/integration-patterns-request-reply-fire-and-forget.md",
+   "id": "kt:integration-patterns-request-reply-fire-and-forget",
+   "title": "Remote Process Invocation (Request and Reply, Fire and Forget)",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "82a9b8c344317035dc4e42c41c4dbef5ffdf3e70"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

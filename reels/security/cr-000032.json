@@ -1,0 +1,188 @@
+{
+ "id": "cr-000032",
+ "title": "A prompt rule is not a lock",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd put private actions behind customer verification and must-happen rules in Agent Script, not in prompt instructions.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "bolt",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's new agent can issue refunds. A quick one, she says.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex adds one instruction: never refund unverified customers.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: JUST A RULE",
+   "sfx": "blip"
+  },
+  {
+   "say": "But instructions only guide a model. They enforce nothing.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "shake",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 80
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, put refunds behind a customer verification topic.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "chest",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: LOCK ACTION",
+   "sfx": "zap"
+  },
+  {
+   "say": "Must-happen rules belong in Agent Script, permissions or action design.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Natural-language instructions guide a model; they don't enforce anything.",
+   "source": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "evidence": "Natural-language instructions guide a model; they don't enforce anything"
+  },
+  {
+   "claim": "Private actions should sit behind a customer verification topic.",
+   "source": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "evidence": "private actions sit behind a customer verification topic"
+  },
+  {
+   "claim": "Must-happen logic belongs in Agent Script, permissions or action design.",
+   "source": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "evidence": "Put must-happen logic in Agent Script, permissions or action design"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "id": "kt:agentforce-guardrails",
+   "title": "Agentforce Guardrails",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ec8b85a98ccb839fb8497a7f1d839bf0206a6f62"
+  }
+ ],
+ "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}
