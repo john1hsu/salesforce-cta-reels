@@ -1,0 +1,147 @@
+{
+ "id": "cr-000048",
+ "title": "The hierarchy too deep for one query",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Account hierarchies are self-lookups, and a SOQL path climbs five levels at most, so I'd walk deep trees in several queries.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants every subsidiary under the global parent account, however deep it goes.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex chains parent after parent in one giant query.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70
+    },
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TRAP: ONE QUERY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Whistle! Gus says a single child to parent path climbs five levels, no more.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "sign": "PATH: 5 LEVELS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's answer for unknown depth: walk the tree in several queries instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 40
+    }
+   ],
+   "sign": "FIX: LOOP QUERIES",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Account carries a Parent Account ID reference field that points to another account.",
+   "source": "articles/data-model/self-relationships.md",
+   "evidence": "labelled Parent Account ID, that points to another account"
+  },
+  {
+   "claim": "A single child-to-parent SOQL path can climb no more than five levels.",
+   "source": "articles/data-model/self-relationships.md",
+   "evidence": "a single path can climb no more than five levels"
+  },
+  {
+   "claim": "A hierarchy of unknown depth has to be walked in several queries rather than one statement.",
+   "source": "articles/data-model/self-relationships.md",
+   "evidence": "has to be walked in several queries rather than a single statement"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/self-relationships.md",
+   "id": "kt:self-relationships",
+   "title": "Self-Relationships",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "6317b8621ef3713a52a415bd5c299c99ba2666ed"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

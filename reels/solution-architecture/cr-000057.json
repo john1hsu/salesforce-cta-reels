@@ -1,0 +1,154 @@
+{
+ "id": "cr-000057",
+ "title": "Automation density sets Flow or Apex",
+ "style": "fact",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "At fifteen to thirty automations per save I'd pair Flow with invocable Apex; past thirty, an Apex trigger framework.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny's account object now fires twenty automations on every save.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The deciding factor is automation density, not who builds it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 35
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Under fifteen automations with up to one downstream DML: record-triggered Flow.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 55
+    }
+   ],
+   "sign": "<15: FLOW",
+   "sfx": "coin"
+  },
+  {
+   "say": "Fifteen to thirty with two to four: Flow plus invocable Apex. Beyond thirty: a trigger framework.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50
+    }
+   ],
+   "sign": "15-30: FLOW+APEX",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce frames the Flow-or-Apex decision around automation density rather than who builds it.",
+   "source": "articles/automation/process-automation.md",
+   "evidence": "decision around automation density rather than who builds the automation"
+  },
+  {
+   "claim": "Fewer than 15 automations with 0-1 downstream DML suits record-triggered flow.",
+   "source": "articles/automation/process-automation.md",
+   "evidence": "fewer than 15 automations with 0–1 downstream DML operations suits record-triggered flow"
+  },
+  {
+   "claim": "15-30 automations with 2-4 downstream DML suits Flow plus invocable Apex.",
+   "source": "articles/automation/process-automation.md",
+   "evidence": "15–30 with 2–4 downstream DML suits Flow plus invocable Apex"
+  },
+  {
+   "claim": "More than 30 automations, with thousands of records and 5+ downstream DML, calls for an Apex trigger framework.",
+   "source": "articles/automation/process-automation.md",
+   "evidence": "5+ downstream DML, calls for an Apex trigger framework"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/process-automation.md",
+   "id": "kt:process-automation",
+   "title": "Process Automation",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "82c92557919af3d3845423780ce300929c8f215e"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

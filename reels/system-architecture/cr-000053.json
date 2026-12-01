@@ -1,0 +1,151 @@
+{
+ "id": "cr-000053",
+ "title": "A try catch will not save the heap",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Heap overruns can't be caught, so I'd bound memory with SOQL for loops of 200 records, not a try-catch.",
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "myth": "A try-catch block can recover when Apex runs out of heap.",
+ "beats": [
+  {
+   "say": "Dex loads every invoice into one list. A try catch will save him, he says.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65
+    },
+    {
+     "id": "scroll",
+     "x": 80
+    },
+    {
+     "id": "chest",
+     "x": 50
+    }
+   ],
+   "sign": "MYTH: CATCH IT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Whistle! Gus: past ten megabytes synchronous, the heap error can't be caught.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "sign": "HEAP: 10 MB SYNC",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "No catch block recovers. The fix is holding less data.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 35
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada sips. A SOQL for loop takes two hundred records at a time.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 55
+    },
+    {
+     "id": "bucket",
+     "x": 55
+    }
+   ],
+   "sign": "200 PER BATCH",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The heap limit allows 10 MB for synchronous and 25 MB for asynchronous transactions.",
+   "source": "articles/platform-architecture/apex-heap-size-limit.md",
+   "evidence": "10 MB for synchronous transactions and 25 MB for asynchronous ones"
+  },
+  {
+   "claim": "A heap overrun cannot be recovered by a catch block; the fix is holding less data.",
+   "source": "articles/platform-architecture/apex-heap-size-limit.md",
+   "evidence": "block cannot recover; the fix has to be in how much data the code holds"
+  },
+  {
+   "claim": "A SOQL for loop processes records in batches of 200.",
+   "source": "articles/platform-architecture/apex-heap-size-limit.md",
+   "evidence": "the loop processes records in batches of 200"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/apex-heap-size-limit.md",
+   "id": "kt:apex-heap-size-limit",
+   "title": "Apex Heap Size Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7441ee0e3721658c75f236d38045c471a04d67d9"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

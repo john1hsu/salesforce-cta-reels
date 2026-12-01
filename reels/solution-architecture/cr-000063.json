@@ -1,0 +1,165 @@
+{
+ "id": "cr-000063",
+ "title": "Reports or CRM Analytics for blended data",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I'd start with reports for one org at modest volumes, and move to CRM Analytics for blended data and predictions, at a license cost.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a dashboard blending CRM data with billing history, plus predictions.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Reports and dashboards suit CRM records in one org at modest row counts.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 55
+    },
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "And a report run through the API returns at most two thousand rows.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "ada",
+     "x": 30
+    }
+   ],
+   "sign": "API: 2,000 ROWS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Blended data and predictions? Archie picks CRM Analytics, a licensed add-on.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 47,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "coin",
+     "x": 47,
+     "y": 55,
+     "anim": "spin"
+    }
+   ],
+   "sign": "REPORTS VS CRMA",
+   "fx": "confetti",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Start with Reports and Dashboards when the question is about CRM records in one org at modest row counts.",
+   "source": "articles/clouds-and-products/salesforce-analytics.md",
+   "evidence": "when the question is about CRM records in one org, the row counts are modest"
+  },
+  {
+   "claim": "Through the Reports and Dashboards REST API a report run returns at most 2,000 rows.",
+   "source": "articles/clouds-and-products/salesforce-analytics.md",
+   "evidence": "a report run returns at most 2,000 rows and 100 columns"
+  },
+  {
+   "claim": "Move to CRM Analytics when you need blended datasets or predictions.",
+   "source": "articles/clouds-and-products/salesforce-analytics.md",
+   "evidence": "Move to CRM Analytics when you need blended datasets, predictions or analytics embedded"
+  },
+  {
+   "claim": "CRM Analytics needs its own license.",
+   "source": "articles/clouds-and-products/salesforce-analytics.md",
+   "evidence": "CRM Analytics and Tableau Next each need their own licenses"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/salesforce-analytics.md",
+   "id": "kt:salesforce-analytics",
+   "title": "Salesforce Analytics",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "dfd211388d65bb84a158664dbccbbaa8b65ff13f"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

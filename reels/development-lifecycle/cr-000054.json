@@ -1,0 +1,166 @@
+{
+ "id": "cr-000054",
+ "title": "Will the cutover fit the weekend",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd rehearse the cutover on a freshly refreshed full sandbox at production volumes until it runs clean, timing sharing recalculation.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Go-live is one weekend window, and Penny needs it done by Monday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: how do you know the cutover fits?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "WILL IT FIT?",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: a mock cutover at the same data volumes, rerun until it runs clean.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45
+    },
+    {
+     "id": "clock",
+     "x": 45,
+     "y": 25
+    }
+   ],
+   "sign": "MOCK CUTOVER",
+   "sfx": "coin"
+  },
+  {
+   "say": "On a freshly refreshed full sandbox, because sharing recalculation often sets the window.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FULL SANDBOX",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A mock cutover is a dress rehearsal in a test environment with the same data volumes.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "a dress rehearsal in a test environment with the same data volumes"
+  },
+  {
+   "claim": "The mock cutover is repeated until it runs cleanly.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "repeated until it runs cleanly, with the plan updated after each run"
+  },
+  {
+   "claim": "The natural rehearsal target is a recently refreshed full sandbox, which reproduces production data volumes.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "a recently refreshed full sandbox, because only it reproduces production data volumes"
+  },
+  {
+   "claim": "Sharing recalculation's duration often sets the cutover window's length.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "sharing recalculation, whose duration often sets the window's length"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/cutover-plan.md",
+   "id": "kt:cutover-plan",
+   "title": "Cutover Plan",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "57c790c0d4c8cae39326996a02e3a4a4d0493927"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

@@ -1,0 +1,159 @@
+{
+ "id": "cr-000052",
+ "title": "Keep the save, split off the callout",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd keep must-succeed-together writes in one transaction and put the callout on the async path, so its failure can't undo the save.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's order save also calls a slow, flaky shipping system.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: writes that must succeed or fail together share one transaction.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 45,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SAME TXN VS ASYNC",
+   "sfx": "coin"
+  },
+  {
+   "say": "The callout goes on the Run Asynchronously path, after the save commits.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Shipping fails? The order stands. The cost: no all-or-none rollback across the split.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 28,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Keep related writes in one transaction when they must succeed or fail together.",
+   "source": "articles/automation/flow-transaction-boundaries.md",
+   "evidence": "Keep related writes in one transaction when they must succeed or fail together"
+  },
+  {
+   "claim": "A record-triggered flow's Run Asynchronously path executes in a separate transaction after the original save commits.",
+   "source": "articles/automation/flow-transaction-boundaries.md",
+   "evidence": "executes in a separate transaction after the original save commits"
+  },
+  {
+   "claim": "A failure on the async path cannot undo the user's save.",
+   "source": "articles/automation/flow-transaction-boundaries.md",
+   "evidence": "a failure there cannot undo the user's save"
+  },
+  {
+   "claim": "Splitting work across transactions costs all-or-none rollback across the split.",
+   "source": "articles/automation/flow-transaction-boundaries.md",
+   "evidence": "at the cost of losing all-or-none rollback across the split"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-transaction-boundaries.md",
+   "id": "kt:flow-transaction-boundaries",
+   "title": "Flow Transaction Boundaries",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "22b8a07bc713e6b123ad54d8f9e48d18815e53f0"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "cr-000055",
+ "title": "Deleting Allow All on day one",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "In Data 360 I'd test granular policies while Allow All stays active, then retire Allow All and activate them at once.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes a careful allow policy in Data 360. Nothing changes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada explains: every org starts with Allow All, so new allows have no visible effect.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So Dex deletes Allow All. Instantly, nobody can see anything.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 60,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: DELETE IT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, build and test the new policies first, then swap them in at once.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 45,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: TEST, SWAP",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "While the preactivated Allow All policy is active, a granular allow policy has no visible effect.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "any granular allow policy you write has no visible effect"
+  },
+  {
+   "claim": "Removing Allow All without replacements can instantly cut off data access for every user.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "Removing Allow All without replacements can instantly cut off data access for every user"
+  },
+  {
+   "claim": "Build and test the new policies while Allow All is still active.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "Build and test the new allow and deny policies while Allow All is still active"
+  },
+  {
+   "claim": "Deactivate and delete Allow All, then immediately activate the new granular policies.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "Deactivate and delete Allow All, then immediately activate the new granular policies"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "id": "kt:data-360-access-policies",
+   "title": "Data 360 Access Policies",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "53f8fbfb00ff5e5deb07a22b45b318ffeac73a43"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

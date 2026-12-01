@@ -1,0 +1,147 @@
+{
+ "id": "cr-000065",
+ "title": "Each integration has its own API allowance",
+ "style": "myth",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "API limits pool every call to the org over 24 hours, so I'd batch with composite and bulk, not lean on the overage grace.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "gus",
+  "bolt",
+  "archie"
+ ],
+ "myth": "Each integration user gets its own daily API request allowance.",
+ "beats": [
+  {
+   "say": "Dex thinks each integration user gets its own API allowance.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 60
+    },
+    {
+     "id": "computer",
+     "x": 80
+    }
+   ],
+   "sign": "MYTH: PER USER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. The daily limit counts every call to the org, combined.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "So one noisy integration can drain capacity for every other client.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "spin",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie batches with composite and bulk calls, and never plans around the overage grace.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API request limits are enforced on the aggregate of every call to the org in a 24-hour period, not per user.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "the aggregate of every call made to the org in a 24-hour period"
+  },
+  {
+   "claim": "One noisy integration can exhaust capacity for every other client.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "one noisy integration can exhaust capacity for every other client"
+  },
+  {
+   "claim": "Composite resources cut round trips, and the Bulk APIs suit large volumes.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "composite resources cut round trips, and the Bulk APIs suit large volumes"
+  },
+  {
+   "claim": "Don't design normal workloads around the overage grace.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "Don't design normal workloads around the overage grace"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-request-limits.md",
+   "id": "kt:api-request-limits",
+   "title": "API Request Limits",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "4849d188a3db62e42dbe85acfe19c0ccf936d09e"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

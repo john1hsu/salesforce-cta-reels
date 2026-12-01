@@ -1,0 +1,162 @@
+{
+ "id": "cr-000066",
+ "title": "Switching off clickjack protection",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I'd keep clickjack protection on and add only the partner's domain under Trusted Domains for Inline Frames, never switch it off.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's partner portal must show a Visualforce page in an iframe. It won't load.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Dex switches clickjack protection off. It loads!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 30,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: TURN IT OFF",
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips. That trades a configuration fix for an open clickjacking path.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 55
+    },
+    {
+     "id": "bug",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, keep it on, and trust only the partner's domain for inline frames.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    },
+    {
+     "id": "key",
+     "x": 50,
+     "y": 60
+    }
+   ],
+   "sign": "FIX: TRUST DOMAIN",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Turning protection off to fix an embedding problem trades a configuration fix for an open clickjacking path.",
+   "source": "articles/security-and-sharing/clickjack-protection.md",
+   "evidence": "trades a configuration fix for an open clickjacking path"
+  },
+  {
+   "claim": "Keep protection on and list the framing domains under Trusted Domains for Inline Frames.",
+   "source": "articles/security-and-sharing/clickjack-protection.md",
+   "evidence": "keep protection on and list the framing domains under Trusted Domains for Inline Frames"
+  },
+  {
+   "claim": "Add the narrowest trusted domains when a partner portal must embed content.",
+   "source": "articles/security-and-sharing/clickjack-protection.md",
+   "evidence": "add the narrowest trusted domains when a partner portal or intranet must embed content"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/clickjack-protection.md",
+   "id": "kt:clickjack-protection",
+   "title": "Clickjack Protection",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "1984020251ce1968e15f2b572ebe6a6eaedbfbad"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

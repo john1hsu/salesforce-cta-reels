@@ -1,0 +1,179 @@
+{
+ "id": "cr-000051",
+ "title": "Nested loops in a bulk trigger",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd bulkify with a set of Ids to filter one query and a map to match records by key, never nested loops.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A bulk load hits Dex's trigger; every order needs its account.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60
+    },
+    {
+     "id": "box",
+     "x": 75
+    },
+    {
+     "id": "box",
+     "x": 90
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Dex loops every order through every account.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "spin",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 20,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 75,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: NESTED LOOPS",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips coffee. Put the account Ids in a set and filter one query.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 55
+    },
+    {
+     "id": "database",
+     "x": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Then a map finds each account by key in constant time.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: SET + MAP",
+   "sfx": "coin"
+  },
+  {
+   "say": "The classic bulk-safe trigger shape.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 25
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a set to gather unique Ids for a query filter.",
+   "source": "articles/development/apex-collections.md",
+   "evidence": "Use a set to gather unique Ids for a filter such as"
+  },
+  {
+   "claim": "Use a map to look up a related record by key in constant time instead of nesting loops.",
+   "source": "articles/development/apex-collections.md",
+   "evidence": "look up a related record by key in constant time instead of nesting loops"
+  },
+  {
+   "claim": "A map lookup by key is the classic shape of a bulk-safe trigger.",
+   "source": "articles/development/apex-collections.md",
+   "evidence": "the classic shape of a bulk-safe trigger"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-collections.md",
+   "id": "kt:apex-collections",
+   "title": "Apex Collections",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "6845b664d61392e21befcaf9b6aeec4fa34015c2"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

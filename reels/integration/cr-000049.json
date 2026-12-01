@@ -1,0 +1,161 @@
+{
+ "id": "cr-000049",
+ "title": "Direct links or a bus as systems multiply",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Point-to-point for three systems or fewer, or a user waiting on a reply; beyond that I'd add subscribers to an event bus.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's quick one: wire the new app straight into every system.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus starts counting. Three systems need three links; five need ten.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 55
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sign": "5 SYSTEMS=10 LINKS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: direct links suit three systems or fewer, or a user waiting on a reply.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "P2P VS BUS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Beyond that, add a subscriber to the event bus, not another custom link.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "whoosh"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Three systems need three connections and five need ten in a fully connected point-to-point mesh.",
+   "source": "articles/integration/point-to-point-integration.md",
+   "evidence": "three systems needing three connections, five needing ten"
+  },
+  {
+   "claim": "MuleSoft treats three or fewer systems as the range where point-to-point stays manageable.",
+   "source": "articles/integration/point-to-point-integration.md",
+   "evidence": "three or fewer systems as the range where it stays manageable"
+  },
+  {
+   "claim": "Point-to-point is the natural shape of a synchronous request-reply call where a user waits on an answer.",
+   "source": "articles/integration/point-to-point-integration.md",
+   "evidence": "natural shape of a synchronous request-reply call where a user is waiting on an answer"
+  },
+  {
+   "claim": "The decision guide recommends adding a new subscriber to the bus instead of another custom point-to-point link.",
+   "source": "articles/integration/point-to-point-integration.md",
+   "evidence": "adding a new subscriber to the bus instead of building another custom point-to-point link"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/point-to-point-integration.md",
+   "id": "kt:point-to-point-integration",
+   "title": "Point-to-Point Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "46fa55e7e591de1139f5f50aafc508348662eb3a"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

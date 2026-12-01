@@ -1,0 +1,157 @@
+{
+ "id": "cr-000064",
+ "title": "Salesforce already tests the upgrade",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "The Hammer only sees what my tests exercise, so I'd test every release in an upgraded sandbox before production gets it.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "myth": "Salesforce regression-tests customer code before each release, so customers needn't test upgrades.",
+ "beats": [
+  {
+   "say": "Dex: Salesforce already runs our Apex tests before each release. Why test upgrades?",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: THEY TEST IT",
+   "sfx": "blip"
+  },
+  {
+   "say": "True, it compares customer tests on both versions.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 45,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "But it only catches what your tests exercise. Untested paths and callouts slip through.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "So Archie tests in a sandbox upgraded to the new release first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 85,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the Hammer, customers' existing Apex tests run on the production version and on the release candidate.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "Customers' existing Apex tests are executed twice, once on the version currently in production"
+  },
+  {
+   "claim": "The Hammer only finds differences in behaviour your tests exercise.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "only finds differences in behaviour your tests exercise"
+  },
+  {
+   "claim": "Untested paths and external callouts are outside the Hammer's reach.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "untested paths and external callouts are outside its reach"
+  },
+  {
+   "claim": "Trailhead advises testing in a sandbox upgraded to the new release before production gets it.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "advises testing in a sandbox upgraded to the new release before production gets it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-hammer-test.md",
+   "id": "kt:apex-hammer-test",
+   "title": "Apex Hammer Test",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "7543535203ba9c4c3a026068f20404142fa64fda"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

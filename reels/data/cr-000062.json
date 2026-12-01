@@ -1,0 +1,164 @@
+{
+ "id": "cr-000062",
+ "title": "Upsert everything in one pass",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "For the big first load I'd split inserts from updates, since upsert is slowest, and keep upsert on an External ID for reruns.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex wants to upsert all ten million legacy records in one pass.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52
+    },
+    {
+     "id": "box",
+     "x": 52,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie weighs it. Insert is fastest, then update, and upsert is slowest.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 47,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "INSERT VS UPSERT",
+   "sfx": "coin"
+  },
+  {
+   "say": "So split into create and update passes, sending only changed fields.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Upsert on an External ID earns its place for reruns.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 45,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Insert is the fastest operation, then update, then upsert.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "insert is the fastest, then update, then upsert"
+  },
+  {
+   "claim": "Where possible, split upserts into separate create and update passes and send only changed fields on updates.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "split upserts into separate create and update passes and send only changed fields on updates"
+  },
+  {
+   "claim": "Upsert earns its place for reruns and incremental waves because it is idempotent against a key.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "earns its place for reruns and incremental waves because it is idempotent"
+  },
+  {
+   "claim": "Carrying the legacy primary key into a custom External ID field is a standard design choice.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "Carrying the legacy primary key into a custom External ID field on every migrated object"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-migration-strategy.md",
+   "id": "kt:data-migration-strategy",
+   "title": "Data Migration Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1ed4603dba6832d9cb6646c789873c963da0b37e"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

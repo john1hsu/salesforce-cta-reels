@@ -1,0 +1,163 @@
+{
+ "id": "cr-000050",
+ "title": "Why not run the whole flow without sharing",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd keep the screen flow in user mode and isolate the privileged step in a small system-mode subflow, with the mode set explicitly.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny's screen flow must update one record her agents can't edit.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not run the whole flow without sharing?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 30
+    }
+   ],
+   "sign": "WHY NOT SYSTEM?",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: the screen flow stays in user mode; one small system subflow does the privileged step.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48
+    },
+    {
+     "id": "key",
+     "x": 48,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "USER + SUBFLOW",
+   "sfx": "coin"
+  },
+  {
+   "say": "Use without sharing sparingly, and set the mode explicitly, never by default.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The secure coding guide recommends that screen flows run in user mode.",
+   "source": "articles/automation/flow-run-context.md",
+   "evidence": "recommends that screen flows run in user mode"
+  },
+  {
+   "claim": "Privileged steps should live in small system-mode subflows called from unprivileged parent flows.",
+   "source": "articles/automation/flow-run-context.md",
+   "evidence": "privileged steps live in small system-mode subflows called from unprivileged parent flows"
+  },
+  {
+   "claim": "System context without sharing should be used sparingly.",
+   "source": "articles/automation/flow-run-context.md",
+   "evidence": "system context without sharing should be used sparingly"
+  },
+  {
+   "claim": "The guide recommends always setting the execution context explicitly rather than relying on a default.",
+   "source": "articles/automation/flow-run-context.md",
+   "evidence": "always setting the execution context explicitly in the flow's advanced run-mode settings"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-run-context.md",
+   "id": "kt:flow-run-context",
+   "title": "Flow Run Context",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "f234053a0869668c9c58fdc3b4f567dedae6bddf"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

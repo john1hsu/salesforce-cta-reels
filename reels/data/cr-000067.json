@@ -1,0 +1,163 @@
+{
+ "id": "cr-000067",
+ "title": "Prove nothing was lost in the migration",
+ "style": "defend",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd prove the migration with a legacy ID on every record, loaded plus failed equal to submitted, against a frozen target.",
+ "backdrop": "office",
+ "cast": [
+  "juno",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex says it's done. Juno asks: how do you prove nothing was lost?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 30
+    }
+   ],
+   "sign": "PROVE IT",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: each record carries its legacy ID, so it traces to one source row.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Loaded rows plus failed rows must equal the rows submitted.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LOADED+FAILED=SENT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Reconcile against a frozen target, and repeat until every difference is explained.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With a legacy ID key, every Salesforce record can be traced back to exactly one source row.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "every Salesforce record can be traced back to exactly one source row"
+  },
+  {
+   "claim": "Loaded plus failed rows should equal the rows submitted.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "loaded plus failed rows should equal the rows submitted"
+  },
+  {
+   "claim": "Reconcile against a frozen state where possible.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "reconcile against a frozen state where possible"
+  },
+  {
+   "claim": "Repeat the comparison until the remaining differences are explained.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "repeat the comparison until the remaining differences are explained"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-reconciliation.md",
+   "id": "kt:data-reconciliation",
+   "title": "Data Reconciliation",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a35c3d74e0627940291e01864c657f2748cec481"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

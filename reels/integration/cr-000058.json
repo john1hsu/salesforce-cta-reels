@@ -1,0 +1,154 @@
+{
+ "id": "cr-000058",
+ "title": "Why not a custom Apex REST service",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For plain record updates I'd use the standard APIs; a custom Apex REST service only when I need full transactional control.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "The order system will push status updates in, and Dex is already coding a custom Apex REST service.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not the standard APIs?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 30
+    }
+   ],
+   "sign": "WHY CUSTOM?",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: for plain record updates, they're the choice. Custom services only when I need full transactional control.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 47,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STANDARD API",
+   "sfx": "coin"
+  },
+  {
+   "say": "Orchestration or transformation? That belongs in middleware.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 48,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The standard APIs remain the choice for plain create, update and delete.",
+   "source": "articles/integration/remote-call-in.md",
+   "evidence": "the standard APIs remain the choice for plain create, update and delete"
+  },
+  {
+   "claim": "Custom Apex SOAP or REST services are justified only when full transactional control or custom pre-commit logic is required.",
+   "source": "articles/integration/remote-call-in.md",
+   "evidence": "justified only when full transactional control or custom pre-commit logic is required"
+  },
+  {
+   "claim": "Move to middleware when aggregation, orchestration or transformation is needed.",
+   "source": "articles/integration/remote-call-in.md",
+   "evidence": "middleware when aggregation, orchestration or transformation is needed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/remote-call-in.md",
+   "id": "kt:remote-call-in",
+   "title": "Remote Call-In",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "7e0b425ce430f7cdbd5cc949a9a868875db9e7d7"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

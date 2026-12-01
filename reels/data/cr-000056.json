@@ -1,0 +1,154 @@
+{
+ "id": "cr-000056",
+ "title": "Rapid or standard segments for fast offers",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "For near-real-time audiences I'd use rapid segments: seven days of events, up to 24 publishes a day, versus twice daily for standard.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants abandoned-cart offers out within hours, not tomorrow.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Standard segments look back twenty-four months but publish on schedule twice a day.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 35,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STD: 2 PUBLISH/DAY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Rapid segments see just seven days, yet publish up to twenty-four times daily.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 47,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "RAPID VS STANDARD",
+   "sfx": "coin"
+  },
+  {
+   "say": "Archie checks his license's own table first. These limits move.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 85
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Standard segments query 24 months of events.",
+   "source": "articles/data-cloud-and-ai/data-cloud-limits.md",
+   "evidence": "Standard segments query 24 months of events"
+  },
+  {
+   "claim": "At most 2 scheduled publishes per standard segment per day on the Customer Data Platform license.",
+   "source": "articles/data-cloud-and-ai/data-cloud-limits.md",
+   "evidence": "at most 2 scheduled publishes per standard segment per day"
+  },
+  {
+   "claim": "Rapid segments query 7 days and can publish up to 24 times a day.",
+   "source": "articles/data-cloud-and-ai/data-cloud-limits.md",
+   "evidence": "rapid segments query 7 days and can publish up to 24 times a day"
+  },
+  {
+   "claim": "Check your own license's limits table before designing to a ceiling, because values change.",
+   "source": "articles/data-cloud-and-ai/data-cloud-limits.md",
+   "evidence": "check your own license's table before designing to a ceiling"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-cloud-limits.md",
+   "id": "kt:data-cloud-limits",
+   "title": "Data 360 Limits and Guidelines",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "a7fe6f52d94457272bc65ed404ab07a66f2d65d7"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

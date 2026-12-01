@@ -1,0 +1,156 @@
+{
+ "id": "cr-000060",
+ "title": "The data dictionary in a spreadsheet",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd keep the data dictionary in field metadata and export it, because agents read those descriptions and spreadsheets drift.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny's team keeps the data dictionary in a spreadsheet. Last updated? Nobody knows.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Meanwhile the org changes, and the sheet silently drifts from what's deployed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sign": "TRAP: SPREADSHEET",
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "And agents read field descriptions. Stale ones can make Bolt misread a field.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 72,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, keep descriptions and classifications in field metadata, and export them.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45
+    }
+   ],
+   "sign": "FIX: IN METADATA",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A spreadsheet dictionary can silently drift from the deployed schema.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "rather than maintaining a spreadsheet that silently drifts from the deployed schema"
+  },
+  {
+   "claim": "Agents interpret data through field names, descriptions and classifications.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "agents interpret data through field names, descriptions and classifications"
+  },
+  {
+   "claim": "Missing or misleading metadata can lead an agent to misread a field.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "missing or misleading metadata can lead an agent to misread a field"
+  },
+  {
+   "claim": "Keep descriptions and classifications in field metadata and export them.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "Keep descriptions and classifications in field metadata and export them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-dictionary.md",
+   "id": "kt:data-dictionary",
+   "title": "Data Dictionary",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "aa8aa8ad7ff01652fbf0d663156825326c9ff09e"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

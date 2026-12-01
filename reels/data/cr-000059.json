@@ -1,0 +1,162 @@
+{
+ "id": "cr-000059",
+ "title": "Data Loader is not an integration strategy",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd name the source of truth, and read data in place with Salesforce Connect when it needn't live in the org, not copy it.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs warehouse stock in Salesforce. Dex plans a nightly Data Loader job.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Data Loader is a stewardship tool, not an integration strategy.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 55
+    },
+    {
+     "id": "cactus",
+     "x": 45
+    }
+   ],
+   "sign": "TRAP: DATA LOADER",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie asks: what's the source of truth, and must it live in the org?",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 25,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "If not, read it in place with Salesforce Connect.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 40,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: READ IN PLACE",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The data-integration guide warns against building an integration strategy on stewardship tools such as Data Loader.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "warns against building an integration strategy on stewardship tools such as Data Loader"
+  },
+  {
+   "claim": "The guide asks every project to name its source of truth.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "asks every project to name its source of truth"
+  },
+  {
+   "claim": "If records do not need to live in the org, access them in place instead of copying them.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "if records do not need to live in the org, access them in place"
+  },
+  {
+   "claim": "Virtualization such as Salesforce Connect accesses data in place instead of copying it.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "through virtualization such as Salesforce Connect instead of copying them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-architecture.md",
+   "id": "kt:data-architecture",
+   "title": "Data Architecture",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "83562d834668626ff9f3600108892c8ed1629a91"
+  }
+ ],
+ "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}
