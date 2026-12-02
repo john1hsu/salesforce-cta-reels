@@ -1,0 +1,168 @@
+{
+ "id": "cr-000068",
+ "title": "Saving data during a site switch",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd have integrations check the org's read-write mode and defer writes, since DML after a callout fails while it's read-only.",
+ "backdrop": "server-room",
+ "cast": [
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Maintenance night: a site switch puts the org in read-only mode.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    },
+    {
+     "id": "server",
+     "x": 78
+    },
+    {
+     "id": "lock",
+     "x": 64,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex's integration makes a callout, then tries to save the reply.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 72,
+     "y": 25,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "database",
+     "x": 60
+    }
+   ],
+   "sign": "TRAP: SAVE ANYWAY",
+   "sfx": "blip"
+  },
+  {
+   "say": "The callout runs fine. The save after it fails.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 62,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 62,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Archie checks the read write mode first and defers the writes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 52,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: CHECK MODE",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A planned site switch puts the org in read-only mode for a portion of the maintenance window.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "puts the org in read-only mode for a portion"
+  },
+  {
+   "claim": "Apex callouts keep running while the org is read-only.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "Apex callouts keep running while the org is read-only"
+  },
+  {
+   "claim": "Any DML after the callout fails while the org is read-only.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "but any DML after the callout fails"
+  },
+  {
+   "claim": "Checking the application read-write mode returns READ_ONLY when the org is read-only, so integrations can defer writes.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "so integrations can defer writes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "id": "kt:disaster-recovery-and-site-switching",
+   "title": "Disaster Recovery and Site Switching",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e36e27af524f0f2b3660383ba9a0f35ce65d4fb7"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

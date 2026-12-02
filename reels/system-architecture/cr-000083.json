@@ -1,0 +1,158 @@
+{
+ "id": "cr-000083",
+ "title": "A query on every screen of the wizard",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Screen flows start a new transaction at each Next, so I watch per-screen queries; autolaunched flows share their launcher's limits.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your wizard queries on every screen. Won't it hit the limit?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: yes, each Get Records counts as a query.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 76,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But a screen flow starts a new transaction each time the user clicks Next.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    },
+    {
+     "id": "door",
+     "x": 68
+    },
+    {
+     "id": "door",
+     "x": 86
+    }
+   ],
+   "sign": "NEXT = NEW TXN",
+   "sfx": "coin"
+  },
+  {
+   "say": "An autolaunched flow differs: it shares its launching transaction's limits.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 38,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Every Get Records execution in a flow counts as a SOQL query.",
+   "source": "articles/platform-architecture/governor-limits.md",
+   "evidence": "Every Get Records execution counts as a SOQL query"
+  },
+  {
+   "claim": "A screen flow starts a new transaction each time the user clicks Next.",
+   "source": "articles/platform-architecture/governor-limits.md",
+   "evidence": "A screen flow starts a new transaction each time the user clicks Next"
+  },
+  {
+   "claim": "An autolaunched flow runs inside the transaction that launched it and shares its limits.",
+   "source": "articles/platform-architecture/governor-limits.md",
+   "evidence": "runs inside the transaction that launched it and shares its limits"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/governor-limits.md",
+   "id": "kt:governor-limits",
+   "title": "Governor Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e782f2c498b1136ea90f5baed2344672e4e57cea"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

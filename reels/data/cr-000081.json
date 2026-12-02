@@ -1,0 +1,168 @@
+{
+ "id": "cr-000081",
+ "title": "Tagging every field in Data 360",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd tag only data that affects privacy, compliance or critical decisions, in a hierarchy so child tags inherit policies.",
+ "backdrop": "forest",
+ "cast": [
+  "bolt",
+  "ada",
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt's told to tag the Data 360 data. It announces: every single field.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 66
+    }
+   ],
+   "sign": "TRAP: TAG IT ALL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Thousands of tags, overhead everywhere, and little extra benefit.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "ada",
+     "x": 76,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 58,
+     "y": 45,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 44,
+     "y": 55,
+     "anim": "drop"
+    }
+   ],
+   "fx": "snow",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Worse, one wrong label can open a security or compliance gap.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, tag only what touches privacy, compliance or key decisions; child tags inherit policies.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: TAG LESS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Over-tagging adds overhead without proportional benefit.",
+   "source": "articles/data-model/data-governance.md",
+   "evidence": "Over-tagging adds overhead without proportional benefit"
+  },
+  {
+   "claim": "A single misclassification can create a security or compliance gap.",
+   "source": "articles/data-model/data-governance.md",
+   "evidence": "a single misclassification can create a security or compliance gap"
+  },
+  {
+   "claim": "Tag only data that affects privacy, compliance or critical decisions.",
+   "source": "articles/data-model/data-governance.md",
+   "evidence": "tagging only data that affects privacy, compliance or critical decisions"
+  },
+  {
+   "claim": "In a hierarchical tag taxonomy a child tag inherits its parent's policies.",
+   "source": "articles/data-model/data-governance.md",
+   "evidence": "a child tag inherits its parent's policies"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-governance.md",
+   "id": "kt:data-governance",
+   "title": "Data Governance",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "a56005adb4ce7db7e29d29f1e25c580d460686c4"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

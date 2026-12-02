@@ -1,0 +1,151 @@
+{
+ "id": "cr-000072",
+ "title": "A record-creating flow on the page",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "A flow that does work before its first screen goes in a flow action, because a page component starts it on every load.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny drops a record-creating flow onto the account page. Just a quick one!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 66
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But the page component starts the flow every time the page loads.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62
+    },
+    {
+     "id": "gear",
+     "x": 62,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada opens the account three times. Three new records.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 58,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    },
+    {
+     "id": "coffee",
+     "x": 44,
+     "y": 55
+    }
+   ],
+   "sign": "3 LOADS, 3 RECORDS",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie swaps it for a flow action, run when the user chooses.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PAGE VS ACTION",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Flow component on a Lightning page starts the flow's first element every time the page loads.",
+   "source": "articles/automation/flow-distribution.md",
+   "evidence": "the flow starts its first element every time the page loads"
+  },
+  {
+   "claim": "That does not suit a flow that creates a record before showing anything.",
+   "source": "articles/automation/flow-distribution.md",
+   "evidence": "not one that creates a record before showing anything"
+  },
+  {
+   "claim": "With a flow action the user decides when to run it, the better choice for flows that do work before their first screen.",
+   "source": "articles/automation/flow-distribution.md",
+   "evidence": "better choice for flows that do work before their first screen"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-distribution.md",
+   "id": "kt:flow-distribution",
+   "title": "Flow Distribution",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "37fbc4b8a5667f0300da4e00af17288972394c46"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

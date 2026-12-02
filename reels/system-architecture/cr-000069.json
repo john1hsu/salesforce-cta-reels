@@ -1,0 +1,186 @@
+{
+ "id": "cr-000069",
+ "title": "Out of region recovery is not a backup",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Out of Region DR gives me regional failover; I'd still run Backup and Recover to restore org data.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "myth": "Buying Out of Region Disaster Recovery means we no longer need a backup.",
+ "beats": [
+  {
+   "say": "Penny bought Out of Region Disaster Recovery. So backups can go, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52
+    }
+   ],
+   "sign": "MYTH: DR = BACKUP",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "It keeps a standby copy of the whole instance elsewhere.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    },
+    {
+     "id": "server",
+     "x": 80,
+     "anim": "pulse"
+    },
+    {
+     "id": "cloud",
+     "x": 65,
+     "y": 22,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "After a regional disruption, Salesforce switches the org over.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "server",
+     "x": 80,
+     "anim": "grow"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Restoring records Dex deleted is a different job.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "boing"
+  },
+  {
+   "say": "That's Backup and Recover, which the customer runs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Out of Region DR keeps a standby copy of a whole instance for failover after a regional disruption.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "keeps a standby copy of a whole instance for failover after a regional disruption"
+  },
+  {
+   "claim": "After a regional disruption, Salesforce switches the org to the backup instance.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "Salesforce switches the org to the backup instance there"
+  },
+  {
+   "claim": "That is a different job from Backup and Recover.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "which is a different job from"
+  },
+  {
+   "claim": "Backup and Recover is the customer-run product for backing up and restoring org data.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "the customer-run product for backing up and restoring org data"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "id": "kt:disaster-recovery-and-site-switching",
+   "title": "Disaster Recovery and Site Switching",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e36e27af524f0f2b3660383ba9a0f35ce65d4fb7"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

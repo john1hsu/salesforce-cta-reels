@@ -1,0 +1,184 @@
+{
+ "id": "cr-000075",
+ "title": "Licensing an application network",
+ "style": "myth",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "An application network isn't a switch: reuse comes only when each API is designed, published and governed as a product.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "myth": "Licensing an integration platform gives you an application network.",
+ "beats": [
+  {
+   "say": "Penny licenses Anypoint and declares the application network finished.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 66,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH: IT'S BOUGHT",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Bolt announces six new point-to-point links.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 45,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. The network is an architectural goal, not a switch you flip.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "boing"
+  },
+  {
+   "say": "Reuse only appears when APIs are designed, published and governed as products.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "box",
+     "x": 64
+    },
+    {
+     "id": "shield",
+     "x": 78,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Then every API becomes a reusable asset.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An application network is an architectural goal, not a switch you turn on.",
+   "source": "articles/integration/application-network.md",
+   "evidence": "An application network is an architectural goal, not a switch you turn on"
+  },
+  {
+   "claim": "Reuse only materializes if APIs are designed, published and governed as products.",
+   "source": "articles/integration/application-network.md",
+   "evidence": "reuse only materializes if APIs are designed, published and governed as products"
+  },
+  {
+   "claim": "Every API added to the network becomes a reusable asset.",
+   "source": "articles/integration/application-network.md",
+   "evidence": "every API added becomes a reusable asset"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/application-network.md",
+   "id": "kt:application-network",
+   "title": "Application Network",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "d30dec26341284428c238e9e176622246b477be7"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

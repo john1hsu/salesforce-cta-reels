@@ -181,11 +181,12 @@
    "title": "Benefits Realization",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "cb3cc628a7622e5bfc704dca4a4bcf6943c2b5a9"
+   "blob": "cbfde38a7fc07f5b777cbe377ce3887ca6a26136"
   }
  ],
- "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-02"
 }

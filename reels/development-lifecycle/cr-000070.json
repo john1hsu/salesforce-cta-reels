@@ -1,0 +1,163 @@
+{
+ "id": "cr-000070",
+ "title": "Load testing in a Partial Copy sandbox",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd run UAT in a Partial Copy sandbox, and load testing and staging in Full, the only type that supports them.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a load test before go-live. Dex grabs a Partial Copy sandbox.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Partial holds a five gigabyte sample and refreshes every five days.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55
+    },
+    {
+     "id": "calendar",
+     "x": 78,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "5 GB / 5 DAYS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Fine for acceptance testing, but only Full supports load testing and staging.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PARTIAL VS FULL",
+   "sfx": "coin"
+  },
+  {
+   "say": "Full copies all data, refreshing every twenty-nine days. Schedule it like a release.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50
+    },
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 28,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FULL: 29 DAYS",
+   "fx": "confetti",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Partial Copy sandboxes hold up to 5 GB of data and refresh every 5 days.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "hold up to 5 GB of data, and refresh every 5 days"
+  },
+  {
+   "claim": "A Partial sandbox hosts user acceptance testing against realistic data.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "A Partial sandbox hosts user acceptance testing against realistic data"
+  },
+  {
+   "claim": "Only Full sandboxes support performance testing, load testing and staging.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "only Full sandboxes support performance testing, load testing and staging"
+  },
+  {
+   "claim": "Full sandboxes copy metadata and all data and can be refreshed every 29 days.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "Full sandboxes copy metadata and all data and can be refreshed every 29 days"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/environment-strategy.md",
+   "id": "kt:environment-strategy",
+   "title": "Environment Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f948cd269fdbff8fd8cf94b77aacc21f612d0300"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "cr-000085",
+ "title": "Record updates behind an Action Button",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I treat an Action Button's flow as an exposed endpoint: user context where possible, and record writes in the screen flow or a subflow.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Dex's Action Button calls a system context flow that updates records.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62
+    },
+    {
+     "id": "key",
+     "x": 78,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: SYSTEM WRITE",
+   "sfx": "blip"
+  },
+  {
+   "say": "But a screen action runs from the user's browser, then the server.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    },
+    {
+     "id": "envelope",
+     "x": 66,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "server",
+     "x": 84
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Treat that flow as an exposed endpoint.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Keep it in user context; creates, updates and deletes go in the screen flow or a subflow.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "sign": "INSTEAD: SUBFLOW",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A screen action executes from the user's browser and then the server, unlike a subflow.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "executes from the user's browser and then the server"
+  },
+  {
+   "claim": "Salesforce advises treating the called flow as an exposed endpoint.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "treating the called flow as an exposed endpoint"
+  },
+  {
+   "claim": "Salesforce recommends keeping these flows in user context where possible.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "keeping these flows in user context where possible"
+  },
+  {
+   "claim": "Keep create, update and delete work in the screen flow or a subflow rather than in the button's flow.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "keep create, update and delete work in the screen flow or a subflow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/action-button-screen-component.md",
+   "id": "kt:action-button-screen-component",
+   "title": "Action Button Screen Component",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "3e91467ace16e4ab9056c984ecc68d1243e8c8d8"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

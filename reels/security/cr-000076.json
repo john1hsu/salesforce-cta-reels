@@ -1,0 +1,165 @@
+{
+ "id": "cr-000076",
+ "title": "The component that floats over Save",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Headers stop framing, not CSS overlays, so I'd leave positioning to app layout and review components for fixed positioning.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "juno",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's shared banner passes every frame header check. Then it floats over the Save button.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 60
+    },
+    {
+     "id": "scroll",
+     "x": 66,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: FLOATING CSS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Component styles alone can cover controls on pages it doesn't own.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 55
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, keep styles scoped and leave positioning and overlays to the app layout.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 42
+    }
+   ],
+   "sign": "FIX: APP LAYOUT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Code review hunts fixed positioning and sky-high z-index values.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 60,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "lock",
+     "x": 78,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A component that passes header checks can still overlay other UI through CSS.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "A component that passes header checks can still overlay other UI through CSS"
+  },
+  {
+   "claim": "A reusable component's CSS can let it float over buttons, links or forms on pages it doesn't own.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "float over buttons, links or forms on pages it doesn't own"
+  },
+  {
+   "claim": "Keep styles inside the component and leave positioning, z-index and overlays to app-level layout.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "leave positioning, z-index and overlays to app-level layout"
+  },
+  {
+   "claim": "When reviewing components, look for fixed or absolute positioning and very high z-index values.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "look for fixed or absolute positioning, very high z-index values"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/clickjacking.md",
+   "id": "kt:clickjacking",
+   "title": "Clickjacking",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "22b7a1b003597d1b9436d7078da717e01ad5fdf7"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

@@ -1,0 +1,163 @@
+{
+ "id": "cr-000082",
+ "title": "Keep extracts out of the batch pool",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd run large extracts as Bulk API 2.0 queries, with their own 10,000-job allowance, leaving the shared batch pool to loads.",
+ "backdrop": "mountain",
+ "cast": [
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Migration loads and a warehouse extract share one batch pool.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 22
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 50
+    },
+    {
+     "id": "database",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex runs the extract as version one queries, which drain that pool.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 26,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie moves it to Bulk API two queries, which have their own meter.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "1.0 VS 2.0 QUERY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ten thousand query jobs per rolling day, leaving the pool for loads.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "10,000 QUERY JOBS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The batch pool is shared by Bulk API 1.0 and Bulk API 2.0.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "shared by Bulk API 1.0 and Bulk API 2.0"
+  },
+  {
+   "claim": "Bulk API 1.0 queries keep drawing from the shared batch pool.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "while Bulk API 1.0 queries keep drawing from the shared batch pool"
+  },
+  {
+   "claim": "In Bulk API 2.0 only ingest jobs consume batches from the pool.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "only ingest jobs consume them"
+  },
+  {
+   "claim": "An org may run 10,000 Bulk API 2.0 query jobs per rolling 24 hours.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "10,000 Bulk API 2.0 query jobs per rolling 24 hours"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-allocations.md",
+   "id": "kt:bulk-api-allocations",
+   "title": "Bulk API Allocations",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "165b2c25220242b814ed2fb28b3ee7e1bb31ce35"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

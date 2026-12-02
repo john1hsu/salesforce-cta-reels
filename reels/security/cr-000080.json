@@ -1,0 +1,158 @@
+{
+ "id": "cr-000080",
+ "title": "An ethical wall around each deal team",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "When access follows each person's role on each record, I'd use Compliant Data Sharing: declarative, per-record and auditable.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs an ethical wall around each deal team.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 62
+    },
+    {
+     "id": "lock",
+     "x": 76,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex reaches for Apex managed sharing. Ada reaches for criteria rules.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "jump"
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 40,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 40
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "But access here follows each person's role on each record, not a record field.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CDS VS RULES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Compliant Data Sharing grants it per record, with clicks, auditable by compliance.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use Compliant Data Sharing when access depends on each person's role on each record.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "access depends on each person's role on each record"
+  },
+  {
+   "claim": "Criteria-based sharing rules suit access that follows record attributes.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "Criteria-based sharing rules suit access that follows record attributes"
+  },
+  {
+   "claim": "Compliant Data Sharing uses explicit per-record grants managed declaratively.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "with explicit per-record grants managed declaratively"
+  },
+  {
+   "claim": "Access must be auditable by compliance staff rather than buried in Apex.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "must be auditable by compliance staff rather than buried in Apex"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/compliant-data-sharing.md",
+   "id": "kt:compliant-data-sharing",
+   "title": "Compliant Data Sharing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "dec0d78f5cbdf6c7ca7899ccc29f4d0cc3cf5bbc"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

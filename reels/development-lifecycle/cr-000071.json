@@ -1,0 +1,160 @@
+{
+ "id": "cr-000071",
+ "title": "Building the release in a preview sandbox",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd build production-bound work in non-preview sandboxes and keep one sandbox on preview to test the new release.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds the big release in a preview sandbox. Shiny new features!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 66,
+     "anim": "rise"
+    }
+   ],
+   "sign": "TRAP: PREVIEW DEV",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Preview sandboxes upgrade about six weeks before production, so they run ahead of it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "6 WEEKS AHEAD",
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead, build production-bound changes in a non-preview sandbox.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sign": "FIX: NON-PREVIEW",
+   "sfx": "coin"
+  },
+  {
+   "say": "And keep one sandbox on preview all window long, just to test the upgrade.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "rocket",
+     "x": 52,
+     "y": 70
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Preview sandboxes are upgraded roughly six weeks before production.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "Preview sandboxes are upgraded roughly six weeks before production"
+  },
+  {
+   "claim": "Non-preview sandboxes stay on the current release and are the ones to build production-bound changes in.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "the ones to build production-bound changes in"
+  },
+  {
+   "claim": "Keep at least one sandbox on preview for the whole preview window.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "keeping at least one sandbox on preview for the whole preview window"
+  },
+  {
+   "claim": "Sandboxes are where teams preview and test new Salesforce releases.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "where teams preview and test new Salesforce releases"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/environment-strategy.md",
+   "id": "kt:environment-strategy",
+   "title": "Environment Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f948cd269fdbff8fd8cf94b77aacc21f612d0300"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

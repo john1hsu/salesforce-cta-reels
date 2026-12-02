@@ -1,0 +1,182 @@
+{
+ "id": "cr-000078",
+ "title": "Ending hypercare by date or by evidence",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd set a target end date for hypercare but exit on evidence: stable case volumes and steady system performance.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "A week after go-live, Penny wants hypercare closed by Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 66,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "phone",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex wants it open forever.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 38,
+     "anim": "shake"
+    }
+   ],
+   "sign": "DATE VS EVIDENCE",
+   "sfx": "boing"
+  },
+  {
+   "say": "It usually runs one to four weeks, but ends on evidence, not the calendar.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 78,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "1-4 WEEKS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Stable case volumes, steady system performance.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 60,
+     "y": 40
+    },
+    {
+     "id": "server",
+     "x": 80
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Still, set a target date, with a plan to meet the exit criteria.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 92
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Hypercare typically lasts one to four weeks after a major launch.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "typically lasts one to four weeks after a major launch"
+  },
+  {
+   "claim": "End hypercare on evidence, not on the calendar.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "end hypercare on evidence, not on the calendar"
+  },
+  {
+   "claim": "Stable case volumes and consistent system performance are the exit signals Salesforce names.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "stable case volumes and consistent system performance"
+  },
+  {
+   "claim": "Microsoft recommends fixing an end date in advance, with an action plan for reaching the exit criteria by then.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "with an action plan for reaching the exit criteria by then"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/hypercare.md",
+   "id": "kt:hypercare",
+   "title": "Hypercare",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "8beefcc1b12c41f2b10d41f43eb02536cce9b6f1"
+  }
+ ],
+ "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}
