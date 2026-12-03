@@ -1,0 +1,166 @@
+{
+ "id": "cr-000106",
+ "title": "Who owns the backlog",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "One Product Owner, a person not a committee, owns my backlog; a steering committee reviews it so priorities stay fair and visible.",
+ "backdrop": "office",
+ "cast": [
+  "juno",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: five departments want features. Who owns your backlog?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: one Product Owner. A person, not a committee.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 76,
+     "y": 36,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Without a single accountable owner, a backlog drifts into a wish list.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And a steering committee of executive sponsors reviews it regularly, so prioritization stays fair and visible.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Product Owner is a person, not a committee.",
+   "source": "articles/architecture-practice/product-backlog-management.md",
+   "evidence": "the Product Owner is a person, not a committee"
+  },
+  {
+   "claim": "A backlog without a single accountable owner drifts into a wish list.",
+   "source": "articles/architecture-practice/product-backlog-management.md",
+   "evidence": "A backlog without a single accountable owner drifts into a wish list"
+  },
+  {
+   "claim": "A steering committee with executive sponsors should review the backlog regularly.",
+   "source": "articles/architecture-practice/product-backlog-management.md",
+   "evidence": "a steering committee with executive sponsors also review the backlog regularly"
+  },
+  {
+   "claim": "Regular steering committee review keeps prioritization fair and visible.",
+   "source": "articles/architecture-practice/product-backlog-management.md",
+   "evidence": "so prioritization stays fair and visible"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/product-backlog-management.md",
+   "id": "kt:product-backlog-management",
+   "title": "Product Backlog Management",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "9acfc7112759d3bd80c787d360d69599dd8804d4"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

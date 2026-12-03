@@ -1,0 +1,171 @@
+{
+ "id": "cr-000089",
+ "title": "When the async pool runs low at peak",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I check remaining async capacity before enqueuing and route to a fallback when it's low, rather than buying licenses for a peak.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your jobs share the daily async pool. What happens at peak?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: I check remaining capacity before enqueuing anything.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 36,
+     "anim": "grow"
+    },
+    {
+     "id": "magnifier",
+     "x": 40,
+     "y": 24,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Running low? The work routes to a fallback, like a platform event, or log and recover.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 44
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Buy more licenses? Wasteful, if the crunch only hits at peak.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 52,
+     "y": 34,
+     "anim": "shake"
+    },
+    {
+     "id": "stop",
+     "x": 52,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Check remaining capacity before invoking async work and route to a fallback when it is low.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "Check remaining capacity before invoking async work and route to a fallback"
+  },
+  {
+   "claim": "Fallbacks include a platform event, a synchronous path, or log-and-recover.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "platform event, synchronous path, or log-and-recover"
+  },
+  {
+   "claim": "Buying licenses raises the allocation but may be wasteful if the shortage only happens at peak.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "may be wasteful if the shortage only happens at peak"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "id": "kt:daily-asynchronous-apex-execution-limit",
+   "title": "Daily Asynchronous Apex Execution Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "38ad5a8212976c5c7486d3fa2101f98479b16b50"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

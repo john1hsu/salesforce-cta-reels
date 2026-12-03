@@ -1,0 +1,172 @@
+{
+ "id": "cr-000104",
+ "title": "Enum in code or list in config",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I use an Apex enum for a closed set code branches on, and picklist-driven config when admins must change it without a deployment.",
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex makes order statuses an Apex enum. Penny wants a new one by Friday.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Enums suit closed sets that code branches on; the compiler rejects strays.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 24,
+     "y": 34,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 76,
+     "y": 34
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "But enum values exist only in code. New value, new deployment.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "rocket",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "ENUM VS PICKLIST",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "If admins must change the list, drive it from a picklist.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 76,
+     "y": 40
+    },
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use an enum for a closed set of states or options that code branches on.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "Use an enum for a closed set of states or options that code branches on"
+  },
+  {
+   "claim": "With an enum, the compiler rejects values outside the set.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "the compiler then rejects values outside the set"
+  },
+  {
+   "claim": "Enum values exist only in code.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "enum values exist only in code"
+  },
+  {
+   "claim": "Prefer a picklist-driven configuration when admins must change the list without a deployment.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "a picklist-driven configuration when admins must change the list without a deployment"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-enums.md",
+   "id": "kt:apex-enums",
+   "title": "Apex Enums",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "646d00b9313e4da460b8f0d994f7824fa08557e5"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

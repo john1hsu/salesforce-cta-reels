@@ -1,0 +1,162 @@
+{
+ "id": "cr-000097",
+ "title": "The system must be fast",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I turn every vague NFR into a scenario with a response measure, the number that decides pass or fail.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny's requirement: the system must be fast. Archie writes it down.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 36,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: 'BE FAST'",
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno notes it: a vague requirement can't drive a design, or be tested at the end.",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, make it a scenario: stimulus, environment, response.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 64,
+     "y": 34,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: SCENARIO",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then add a response measure, the number that decides pass or fail.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 34,
+     "anim": "grow"
+    },
+    {
+     "id": "clock",
+     "x": 52,
+     "y": 18,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A vague NFR such as 'the system must be fast' cannot drive design choices or be tested at the end.",
+   "source": "articles/architecture-practice/non-functional-requirements.md",
+   "evidence": "cannot drive any of those choices or be tested at the end"
+  },
+  {
+   "claim": "A well-formed quality attribute scenario names a stimulus, an environment and a response.",
+   "source": "articles/architecture-practice/non-functional-requirements.md",
+   "evidence": "A well-formed scenario names a stimulus, an environment and a response"
+  },
+  {
+   "claim": "A refined scenario adds a response measure, the number that decides pass or fail.",
+   "source": "articles/architecture-practice/non-functional-requirements.md",
+   "evidence": "a response measure, which is the number that decides pass or fail"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/non-functional-requirements.md",
+   "id": "kt:non-functional-requirements",
+   "title": "Non-Functional Requirements",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "82fe18d1fc464a0a280a3f014a4cca4c8ab8c118"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "cr-000088",
+ "title": "One rolling pool for all async Apex",
+ "style": "fact",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Async Apex shares one rolling daily pool: 250,000 or 200 per license, whichever is greater, and every batch chunk counts.",
+ "backdrop": "server-room",
+ "cast": [
+  "gus",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Gus guards one pot of async Apex for the whole org, over a rolling twenty-four hours.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 36,
+     "anim": "drop"
+    },
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 24,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "24H ROLLING",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Two hundred fifty thousand, or two hundred per license, whichever is greater.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 36
+    },
+    {
+     "id": "coin",
+     "x": 36,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "250,000 OR 200/LIC",
+   "sfx": "coin"
+  },
+  {
+   "say": "Batch, Queueable, scheduled and future jobs all drink from it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "run"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 46
+    },
+    {
+     "id": "gear",
+     "x": 30,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "And every batch chunk counts: start, each execute, and finish.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "sign": "1,000 CHUNKS=1,002",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The org gets 250,000 asynchronous Apex executions or 200 times the applicable user licenses, whichever is greater.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "250,000 or the number of applicable user licenses multiplied by 200, whichever is greater"
+  },
+  {
+   "claim": "The 24-hour window is rolling rather than reset at midnight.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "The window is rolling rather than reset at midnight"
+  },
+  {
+   "claim": "Batch, Queueable, scheduled Apex and future methods all draw on one shared pool.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "all draw on this one shared pool"
+  },
+  {
+   "claim": "Batch start, execute and finish invocations each count, so 1,000 chunks cost roughly 1,002 executions.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "invocations each count, so a batch with 1,000 chunks costs roughly 1,002 executions"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "id": "kt:daily-asynchronous-apex-execution-limit",
+   "title": "Daily Asynchronous Apex Execution Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "38ad5a8212976c5c7486d3fa2101f98479b16b50"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

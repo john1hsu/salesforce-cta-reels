@@ -1,0 +1,156 @@
+{
+ "id": "cr-000099",
+ "title": "One big cleanup before go-live",
+ "style": "myth",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I treat data quality as a continuous practice and prevent bad data at entry, because that's cheaper than cleanup later.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "One thorough data cleanup before go-live keeps data quality high for good.",
+ "beats": [
+  {
+   "say": "Dex scrubs every record before go-live. Clean forever, he says.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 64,
+     "anim": "pulse"
+    },
+    {
+     "id": "bucket",
+     "x": 46
+    }
+   ],
+   "sign": "MYTH: ONE CLEANUP",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada: on average, a hundred twenty business addresses and seventy-five phone numbers change every thirty minutes.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "120 ADDR / 30 MIN",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So quality is a continuous practice, not a one-time cleanup.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 48,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "rain",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "And stopping bad data at entry is cheaper than cleaning it later.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On average, 120 business addresses and 75 phone numbers change every 30 minutes.",
+   "source": "articles/data-model/data-quality.md",
+   "evidence": "120 business addresses and 75 phone numbers change every 30 minutes"
+  },
+  {
+   "claim": "Data quality is a continuous practice rather than a one-time cleanup.",
+   "source": "articles/data-model/data-quality.md",
+   "evidence": "quality is a continuous practice rather than a one-time cleanup"
+  },
+  {
+   "claim": "Prevention at the point of entry is cheaper than cleanup later.",
+   "source": "articles/data-model/data-quality.md",
+   "evidence": "Prevention at the point of entry is cheaper than cleanup later"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-quality.md",
+   "id": "kt:data-quality",
+   "title": "Data Quality",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "403075235c22dd0147e33be2f61d6c743e0ee184"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

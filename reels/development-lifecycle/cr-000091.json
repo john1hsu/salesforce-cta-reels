@@ -1,0 +1,163 @@
+{
+ "id": "cr-000091",
+ "title": "Sprints or flow for an interrupted team",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I pick by how interruption-driven the work is: Scrum for big planned projects, Kanban when 25% of work changes mid-sprint.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny's platform team gets outages mid-sprint, all the time. Scrum or Kanban?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: it depends, on how interruption-driven the work is.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "y": 34,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A big planned project, where stakeholders can wait two weeks? Scrum.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 34,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 22
+    }
+   ],
+   "sign": "SCRUM VS KANBAN",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Twenty-five percent of work changing mid-sprint? Kanban, with real work-in-progress limits.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 46,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "25% CHANGES",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The deciding factor between Scrum and Kanban is how interruption-driven the work is.",
+   "source": "articles/architecture-practice/kanban.md",
+   "evidence": "The deciding factor is how interruption-driven the work is"
+  },
+  {
+   "claim": "Scrum suits large planned projects where the team commits to a two-week sprint and stakeholders can wait.",
+   "source": "articles/architecture-practice/kanban.md",
+   "evidence": "Scrum suits large planned projects such as a new website"
+  },
+  {
+   "claim": "Kanban suits teams for which at least 25% of work changes mid-sprint.",
+   "source": "articles/architecture-practice/kanban.md",
+   "evidence": "teams for which at least 25% of work changes mid-sprint"
+  },
+  {
+   "claim": "A board without WIP limits and a pull system is not really a Kanban board.",
+   "source": "articles/architecture-practice/kanban.md",
+   "evidence": "a board without WIP limits and a pull system is not really a Kanban board"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/kanban.md",
+   "id": "kt:kanban",
+   "title": "Kanban",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1aed4868755d785835cfdb33c92bf9ca43814a09"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

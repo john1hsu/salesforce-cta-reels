@@ -1,0 +1,163 @@
+{
+ "id": "cr-000092",
+ "title": "Brokers on internal licenses",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I put brokers on Experience Cloud licenses, not internal ones, because an internal license widens data exposure.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's brokers need leads and opportunities. Dex: give them internal licenses!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: INTERNAL",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie winces: an external use case on an internal license widens data exposure.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Brokers belong on Experience Cloud licenses, with a security layer internal ones lack.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: EXTERNAL LIC",
+   "sfx": "powerup"
+  },
+  {
+   "say": "So licensing is more than a price question. It's a security boundary.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Putting an external use case on an internal license widens data exposure.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "Putting an external use case on an internal license widens data exposure"
+  },
+  {
+   "claim": "Customers, partners, brokers and dealers belong on Experience Cloud licenses.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "customers, partners, brokers and dealers belong on Experience Cloud licenses"
+  },
+  {
+   "claim": "External license types carry an extra security layer that internal licenses lack.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "external license types carry an extra security layer that internal licenses lack"
+  },
+  {
+   "claim": "Salesforce frames the internal/external license split as more than a price question.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "frames the internal/external split as more than a price question"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/licensing-strategy.md",
+   "id": "kt:licensing-strategy",
+   "title": "Licensing Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "5ea9b4eed26c99a8b3cbe64bf076ded73462ec40"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

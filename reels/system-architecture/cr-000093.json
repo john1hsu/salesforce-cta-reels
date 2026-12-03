@@ -1,0 +1,155 @@
+{
+ "id": "cr-000093",
+ "title": "Seats for regulars, logins for visitors",
+ "style": "tradeoff",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I give frequent users member licenses and occasional or external users login-based ones from the pooled monthly allowance.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's dealers log in twice a month. Her reps live in the org.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 20,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: a member license gives one user unlimited logins. Right for regulars.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Login-based licenses draw from a pooled monthly allowance. Right for occasional or external users.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "bucket",
+     "x": 50
+    }
+   ],
+   "sign": "SEAT VS LOGIN",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Match the license to how often they show up.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 68,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 36,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Member (seat) licenses give one user unlimited logins and fit frequent users.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "licenses give one user unlimited logins and fit frequent users"
+  },
+  {
+   "claim": "Login-based licenses draw from a pooled monthly allowance and fit occasional or external users.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "login-based licenses draw from a pooled monthly allowance and fit occasional or external users"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/licensing-strategy.md",
+   "id": "kt:licensing-strategy",
+   "title": "Licensing Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "5ea9b4eed26c99a8b3cbe64bf076ded73462ec40"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

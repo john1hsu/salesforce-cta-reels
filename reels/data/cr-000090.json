@@ -1,0 +1,162 @@
+{
+ "id": "cr-000090",
+ "title": "Where data is born versus where it is trusted",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "My system of record owns the authoritative copy where data is created; a system of reference is the trusted read when they disagree.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Three systems disagree about one customer. Penny wants a single truth.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 18
+    },
+    {
+     "id": "database",
+     "x": 82
+    },
+    {
+     "id": "server",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: a system of record holds the authoritative copy, where data is born.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "anim": "pulse"
+    },
+    {
+     "id": "key",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "When records conflict, a system of reference becomes the trusted place to read.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SOR VS REFERENCE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada, sipping: write where it's created, read where it's reconciled.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 34,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The system of record holds the authoritative version, usually where the data is created.",
+   "source": "articles/data-model/data-management.md",
+   "evidence": "the system of record holds the authoritative version where data is usually created"
+  },
+  {
+   "claim": "A system of reference is the trusted access point when several systems of record disagree.",
+   "source": "articles/data-model/data-management.md",
+   "evidence": "a system of reference is the trusted access point when several systems of record disagree"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-management.md",
+   "id": "kt:data-management",
+   "title": "Data Management",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "1c520311fa260562e11d4368b40b7a4b2a17c00d"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

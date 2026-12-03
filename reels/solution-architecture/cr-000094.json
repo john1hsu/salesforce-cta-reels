@@ -1,0 +1,162 @@
+{
+ "id": "cr-000094",
+ "title": "AI draft or vetted flow template",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd use Agentforce for Flow to escape a blank canvas, but a flow template when every team needs the same vetted start.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Ten teams need one vetted starting flow. Dex reaches for AI.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "run"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 26,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt announces: describe it in plain language, and I draft the flow!",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 36,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: fine for a blank canvas. For a repeatable, vetted start, a template is deterministic.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "AI VS TEMPLATE",
+   "sfx": "blip"
+  },
+  {
+   "say": "And every AI draft gets reviewed before testing or activation.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A builder describes the automation in plain language and Agentforce drafts a flow to start from.",
+   "source": "articles/automation/agentforce-for-flow.md",
+   "evidence": "describes the automation in plain language and Agentforce drafts a flow to start from"
+  },
+  {
+   "claim": "Agentforce for Flow is used to get past a blank canvas.",
+   "source": "articles/automation/agentforce-for-flow.md",
+   "evidence": "Use Agentforce for Flow to get past a blank canvas"
+  },
+  {
+   "claim": "For a repeatable, vetted starting point, a flow template is the deterministic alternative.",
+   "source": "articles/automation/agentforce-for-flow.md",
+   "evidence": "a flow template is the deterministic alternative"
+  },
+  {
+   "claim": "AI-generated flows should be reviewed before testing or activation.",
+   "source": "articles/automation/agentforce-for-flow.md",
+   "evidence": "AI-generated flows be reviewed before testing or activation"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/agentforce-for-flow.md",
+   "id": "kt:agentforce-for-flow",
+   "title": "Agentforce for Flow",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "faa75c367969bffe7677aae8e25c7d7a13f9ef43"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

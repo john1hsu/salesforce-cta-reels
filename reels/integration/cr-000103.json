@@ -1,0 +1,170 @@
+{
+ "id": "cr-000103",
+ "title": "Where the three-system rollback lives",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Salesforce can't join distributed transactions, so I put multi-system rollback in middleware, reusing an existing ESB if there is one.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: an order touches three systems. Where does your rollback live?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 40,
+     "y": 30
+    },
+    {
+     "id": "database",
+     "x": 52,
+     "y": 42
+    },
+    {
+     "id": "cloud",
+     "x": 46,
+     "y": 18,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: not in Salesforce. It can't join distributed transactions or convert protocols natively.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So multi-system rollback and translation belong in middleware, or at the endpoint.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 32,
+     "anim": "spin"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Already own an ESB? Reuse it. If not, consider MuleSoft.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 34,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce cannot join distributed transactions or convert protocols natively.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "Salesforce cannot join distributed transactions or convert protocols natively"
+  },
+  {
+   "claim": "Multi-system rollback and translation belong in middleware or at the endpoint.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "multi-system rollback and translation belong in middleware or at the endpoint"
+  },
+  {
+   "claim": "If an ESB or ETL tool already exists, use it; otherwise consider MuleSoft.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "If an ESB or ETL tool already exists, use it; otherwise consider MuleSoft"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/data-integration.md",
+   "id": "kt:data-integration",
+   "title": "Data Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "85e31b36f0dc7f3c61577033866345fc6473e63e"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

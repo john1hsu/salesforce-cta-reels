@@ -1,0 +1,180 @@
+{
+ "id": "cr-000102",
+ "title": "Org to org with Salesforce-to-Salesforce",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For org-to-org I'd use native APIs, Change Data Capture or MuleSoft, not end-of-life Salesforce-to-Salesforce or custom Apex.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Two orgs must share accounts. Dex dusts off Salesforce-to-Salesforce.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 16,
+     "y": 24,
+     "anim": "bob"
+    },
+    {
+     "id": "cloud",
+     "x": 84,
+     "y": 24,
+     "anim": "bob"
+    },
+    {
+     "id": "chest",
+     "x": 60,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: S2S",
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus whistles: it has reached end of life.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "And platform events or custom Apex are advised against for cross-org work.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 46,
+     "y": 32,
+     "anim": "shake"
+    },
+    {
+     "id": "gear",
+     "x": 56,
+     "y": 22,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead: native APIs, Change Data Capture, Heroku Connect, MuleSoft, or the Salesforce Connect cross-org adapter.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 16,
+     "y": 24
+    },
+    {
+     "id": "envelope",
+     "x": 46,
+     "y": 26,
+     "anim": "fly-right"
+    },
+    {
+     "id": "cloud",
+     "x": 84,
+     "y": 24
+    }
+   ],
+   "sign": "INSTEAD: APIS, CDC",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce-to-Salesforce has reached end of life.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "Salesforce-to-Salesforce has reached end of life"
+  },
+  {
+   "claim": "The decision guide advises against Platform Events and custom Apex for cross-org integration.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "advising against Platform Events and custom Apex for that purpose"
+  },
+  {
+   "claim": "For cross-org integration it points to Heroku Connect, MuleSoft, the native APIs, Change Data Capture or the Salesforce Connect cross-org adapter.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "Heroku Connect, MuleSoft, the native APIs, Change Data Capture, the Salesforce Connect cross-org adapter"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/data-integration.md",
+   "id": "kt:data-integration",
+   "title": "Data Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "85e31b36f0dc7f3c61577033866345fc6473e63e"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

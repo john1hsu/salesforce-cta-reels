@@ -1,0 +1,167 @@
+{
+ "id": "cr-000105",
+ "title": "Everyone's job, so nobody's job",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I name explicit owners for data monitoring, because stewardship fails quietly when nobody is accountable.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny: clean data is everyone's job! So nobody owns the monitoring.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: NO OWNER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then a field an integration fills goes quiet, and nobody notices.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "zzz"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Stewardship fails quietly without named owners. Instead, assign who reviews data health.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 46,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: NAME OWNERS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Start small: a handful of business-critical fields, tracked on a dashboard.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Stewardship fails quietly when nobody is named as accountable.",
+   "source": "articles/data-model/data-stewardship.md",
+   "evidence": "Stewardship fails quietly when nobody is named as accountable"
+  },
+  {
+   "claim": "Monitoring work needs explicit owners for who reviews data health.",
+   "source": "articles/data-model/data-stewardship.md",
+   "evidence": "the monitoring work needs explicit owners for who reviews data health"
+  },
+  {
+   "claim": "A field that suddenly stops being populated can point to a broken integration.",
+   "source": "articles/data-model/data-stewardship.md",
+   "evidence": "a field that suddenly stops being populated, which can point to a broken integration"
+  },
+  {
+   "claim": "Start by assessing a handful of business-critical fields and tracking KPIs on a dashboard.",
+   "source": "articles/data-model/data-stewardship.md",
+   "evidence": "assesses a handful of business-critical fields and tracks KPIs on a dashboard"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-stewardship.md",
+   "id": "kt:data-stewardship",
+   "title": "Data Stewardship",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "069bf857dd8d3b0df6274e0e4432fe4f19e5275f"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

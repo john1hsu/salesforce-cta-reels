@@ -1,0 +1,162 @@
+{
+ "id": "cr-000098",
+ "title": "Why promise less than the platform SLA",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I set my solution's SLO below the platform SLA, 99.5 against 99.9, to keep an error budget.",
+ "backdrop": "stage",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: the platform SLA is ninety-nine point nine. Why promise only ninety-nine point five?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SLA 99.9 SLO 99.5",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: my solution's objective sits below the platform SLA, to leave an error budget.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 50,
+     "anim": "drop"
+    },
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Investment matches each capability's criticality. No five nines everywhere.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno writes a note. For once, it's a tick.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Keep solution SLOs below the platform SLA.",
+   "source": "articles/architecture-practice/non-functional-requirements.md",
+   "evidence": "Keep solution SLOs below the platform SLA"
+  },
+  {
+   "claim": "A 99.9% platform SLA pairs with a 99.5% solution service level objective to leave an error budget.",
+   "source": "articles/architecture-practice/non-functional-requirements.md",
+   "evidence": "a 99.5% solution service level objective to leave an error budget"
+  },
+  {
+   "claim": "Match reliability investment to how critical each capability is, rather than five nines for everything.",
+   "source": "articles/architecture-practice/non-functional-requirements.md",
+   "evidence": "Match reliability investment to how critical each capability is"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/non-functional-requirements.md",
+   "id": "kt:non-functional-requirements",
+   "title": "Non-Functional Requirements",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "82fe18d1fc464a0a280a3f014a4cca4c8ab8c118"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

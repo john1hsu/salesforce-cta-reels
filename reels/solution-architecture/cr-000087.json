@@ -1,0 +1,168 @@
+{
+ "id": "cr-000087",
+ "title": "Checklist template or orchestrated process",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd use Action Plans for a checklist of human tasks with relative deadlines, and Flow Orchestrator once the work branches.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants every client onboarded the same way, paperwork included.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: publish an Action Plan template once, then launch it on each record.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 24
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 46,
+     "y": 38,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex pitches Flow Orchestrator. That wins when work branches, with background steps.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "gear",
+     "x": 20,
+     "y": 22,
+     "anim": "spin"
+    }
+   ],
+   "sign": "PLAN VS ORCH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A plain checklist of human tasks with relative deadlines? Action Plans.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 48,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Action Plans define a recurring process once as a template and launch it repeatedly against individual records.",
+   "source": "articles/automation/action-plans.md",
+   "evidence": "and then launch it repeatedly against individual records"
+  },
+  {
+   "claim": "A template must be published before plans can be created from it.",
+   "source": "articles/automation/action-plans.md",
+   "evidence": "must be published before plans can be created from it"
+  },
+  {
+   "claim": "For multi-step, multi-user work with branching logic and background steps, Flow Orchestrator is the stronger tool.",
+   "source": "articles/automation/action-plans.md",
+   "evidence": "multi-user work with branching logic and background steps, Flow Orchestrator is the stronger tool"
+  },
+  {
+   "claim": "Use Action Plans when the process is a checklist of human tasks and documents with relative deadlines.",
+   "source": "articles/automation/action-plans.md",
+   "evidence": "a checklist of human tasks and documents with relative deadlines"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/action-plans.md",
+   "id": "kt:action-plans",
+   "title": "Action Plans",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "f46498e1ee06b26d3b3a6d6dc4f09b3ca3b4266b"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

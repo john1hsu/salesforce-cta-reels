@@ -1,0 +1,166 @@
+{
+ "id": "cr-000095",
+ "title": "Every change event to every subscriber",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I filter change events on a custom channel, because delivery is counted per client and discarding client-side still burns allocation.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex subscribes three apps to every change event, then discards most.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 28,
+     "anim": "fly-left"
+    },
+    {
+     "id": "envelope",
+     "x": 74,
+     "y": 38,
+     "anim": "fly-left"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 76
+    }
+   ],
+   "sign": "TRAP: ALL EVENTS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles: usage counts per client. Twenty thousand events to two clients costs forty thousand.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sign": "2 X 20,000=40,000",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "And discarding on the client still burns the allocation.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, filter on a custom channel, so each subscriber gets only matching events.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 46,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "magnifier",
+     "x": 46,
+     "y": 22
+    }
+   ],
+   "sign": "FIX: FILTERS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Delivery usage is summed per subscribed client, so 20,000 events sent to two clients uses 40,000.",
+   "source": "articles/integration/change-data-capture-allocations.md",
+   "evidence": "the same 20,000 events sent to two clients uses 40,000"
+  },
+  {
+   "claim": "Client-side discarding still consumes the delivery allocation.",
+   "source": "articles/integration/change-data-capture-allocations.md",
+   "evidence": "Server-side filtering instead of client-side discarding"
+  },
+  {
+   "claim": "Custom channels with filters mean a subscriber gets only matching events.",
+   "source": "articles/integration/change-data-capture-allocations.md",
+   "evidence": "so a subscriber gets only matching events"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/change-data-capture-allocations.md",
+   "id": "kt:change-data-capture-allocations",
+   "title": "Change Data Capture Allocations",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ce26ebc63cc6ab29a98ee3b3409915b8598fdb07"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

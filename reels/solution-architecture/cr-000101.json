@@ -1,0 +1,171 @@
+{
+ "id": "cr-000101",
+ "title": "Classic approvals or flow approvals",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd build new multi-stage approvals as Flow Approval Processes for dynamic routing, and keep classic for simple, object-bound routing.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's discount approval needs stages, a queue, and a system step in between.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Classic approval processes suit simple, object-bound routing, with conditions only in limited ways.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "lock",
+     "x": 30,
+     "y": 22
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Flow Approval Processes mix human approvals with system actions, and route dynamically.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 46,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "gear",
+     "x": 46,
+     "y": 14,
+     "anim": "spin"
+    }
+   ],
+   "sign": "CLASSIC VS FLOW",
+   "sfx": "coin"
+  },
+  {
+   "say": "Replacing a classic one? Archie reviews the known feature gaps first.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Classic approval processes remain a declarative option for simple, object-bound routing.",
+   "source": "articles/automation/approval-processes.md",
+   "evidence": "a declarative option for simple, object-bound routing"
+  },
+  {
+   "claim": "Classic processes support conditions only in limited ways, whereas Flow Approval Processes support dynamic routing.",
+   "source": "articles/automation/approval-processes.md",
+   "evidence": "support conditions only in limited ways, whereas Flow Approval Processes support dynamic routing"
+  },
+  {
+   "claim": "Choose flow approvals for new multi-stage work that mixes human approvals with system actions.",
+   "source": "articles/automation/approval-processes.md",
+   "evidence": "new multi-stage work that mixes human approvals with system actions"
+  },
+  {
+   "claim": "Review the known feature gaps before replacing a classic process.",
+   "source": "articles/automation/approval-processes.md",
+   "evidence": "review the known feature gaps before replacing a classic process"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/approval-processes.md",
+   "id": "kt:approval-processes",
+   "title": "Approval Processes",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "8bc55a870eaf3db16a7eabed9253f3db32451555"
+  }
+ ],
+ "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}
