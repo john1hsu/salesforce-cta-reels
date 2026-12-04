@@ -1,0 +1,169 @@
+{
+ "id": "cr-000112",
+ "title": "Betting the release on an untested pattern",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Before committing the release to an untested pattern, I'd run a small POC with agreed success criteria, then rebuild it properly.",
+ "backdrop": "classroom",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno: your release rests on an untested integration pattern. Why believe it works?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 48,
+     "y": 30
+    },
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: I don't, yet. A small proof of concept answers that one question first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Success criteria are agreed before anyone builds.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "y": 32,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: and the POC code gets rebuilt properly. It's never deployed.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    },
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 26,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Architects build a proof of concept before committing a release plan to an untested integration pattern.",
+   "source": "articles/architecture-practice/proof-of-concept.md",
+   "evidence": "before committing a release plan to an untested integration pattern"
+  },
+  {
+   "claim": "A proof of concept should answer one specific question with the least work possible.",
+   "source": "articles/architecture-practice/proof-of-concept.md",
+   "evidence": "a prototype should answer one specific question with the least work possible"
+  },
+  {
+   "claim": "Decide how success will be measured and which metrics to track before launch.",
+   "source": "articles/architecture-practice/proof-of-concept.md",
+   "evidence": "Decide how success will be measured and which metrics to track before launch"
+  },
+  {
+   "claim": "Throwaway POC code tends to survive, so rebuild a POC properly and never deploy it.",
+   "source": "articles/architecture-practice/proof-of-concept.md",
+   "evidence": "Rebuild a POC properly; never deploy it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/proof-of-concept.md",
+   "id": "kt:proof-of-concept",
+   "title": "Proof of Concept",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "c6010e0aee984fdcaf3f3f49a0e8d7dde2a9f23f"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

@@ -1,0 +1,172 @@
+{
+ "id": "cr-000124",
+ "title": "The security review only checks our Apex",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "The review tests any external service touching customer data or credentials, so I include every component, not just the Apex.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "The AppExchange security review only tests the Apex code inside the package.",
+ "beats": [
+  {
+   "say": "Dex: the security review only tests the Apex in our package. Easy!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 24,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: APEX ONLY",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: scope follows the data. Any external service touching customer data or credentials is tested.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 48,
+     "y": 22,
+     "anim": "bob"
+    },
+    {
+     "id": "server",
+     "x": 48
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Leave out a callout endpoint or a companion mobile app, and the review is delayed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "float",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "hourglass",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "So include anything in doubt.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Any external website, service or third-party server that touches customer data or credentials is tested in the security review.",
+   "source": "articles/devops-and-alm/appexchange-security-review.md",
+   "evidence": "any external website, service or third-party server that touches customer data or credentials is tested"
+  },
+  {
+   "claim": "The review scope follows the data, not just the Apex in the package.",
+   "source": "articles/devops-and-alm/appexchange-security-review.md",
+   "evidence": "not just the Apex in the package"
+  },
+  {
+   "claim": "Omitting a component such as a callout endpoint or companion mobile app delays the review, so include anything in doubt.",
+   "source": "articles/devops-and-alm/appexchange-security-review.md",
+   "evidence": "delays the review, so include anything in doubt"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/appexchange-security-review.md",
+   "id": "kt:appexchange-security-review",
+   "title": "AgentExchange Security Review",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "5b74c5a5a77eb68ee8b488bdf1382deebe45c5db"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

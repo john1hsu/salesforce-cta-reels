@@ -1,0 +1,166 @@
+{
+ "id": "cr-000120",
+ "title": "Moving users between roles all day",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Group changes need the membership lock, so I stop jobs overlapping, add retries, and go serial when loads collide.",
+ "backdrop": "city-night",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno: your integration moves users between roles all day. What could fail?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 48
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: group membership locking. A blocked change waits up to ten seconds, then throws an error.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "hourglass",
+     "x": 48
+    }
+   ],
+   "sign": "WAIT: 10 SEC",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: deferring sharing calculations won't remove it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 48,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: so group jobs never overlap, integrations retry, and colliding loads go serial.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 48,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Integrations that change roles, groups or user assignments are typical triggers of group membership locking.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "integrations that change roles, groups or user assignments"
+  },
+  {
+   "claim": "The platform waits up to 10 seconds for the lock; an exception results when a holder keeps it longer.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "describes the platform waiting up to 10 seconds for the lock"
+  },
+  {
+   "claim": "Group membership locking can still occur while sharing calculations are deferred.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "group membership locking can still occur while calculations are deferred"
+  },
+  {
+   "claim": "Schedule group maintenance jobs so they do not overlap, build retry logic into integrations, and fall back to serial processing if parallel loads collide.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "build retry logic into integrations, and fall back to serial processing"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/group-membership-locking.md",
+   "id": "kt:group-membership-locking",
+   "title": "Group Membership Locking",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e17bdf01a436ea9fc4643f6df432107ae96ae022"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

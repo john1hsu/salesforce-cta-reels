@@ -1,0 +1,165 @@
+{
+ "id": "cr-000111",
+ "title": "Hide the value or hide the field in Data 360",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "If users need the record but not the full value, I mask it; if they shouldn't see the field at all, I use an access policy.",
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny: agents need the case, not the whole Social Security Number.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: record yes, full value no? Mask it. Agents see the last four digits.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MASK VS ACCESS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Shouldn't see the field at all? That's a data access policy instead.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 40
+    },
+    {
+     "id": "stop",
+     "x": 40,
+     "y": 26,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips: masking isn't encryption. It only changes what a query returns.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52
+    },
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 40
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use dynamic masking when a user group needs the record but not the full value of a sensitive attribute.",
+   "source": "articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md",
+   "evidence": "needs the record but not the full value of a sensitive attribute"
+  },
+  {
+   "claim": "Salesforce's example: a service agent sees only the last four digits of a Social Security Number.",
+   "source": "articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md",
+   "evidence": "sees only the last four digits of a Social Security Number"
+  },
+  {
+   "claim": "When a group should not see a field or record at all, use a data access policy instead.",
+   "source": "articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md",
+   "evidence": "should not see a field or record at all, use a data access policy"
+  },
+  {
+   "claim": "Masking is not encryption; masking only changes what a query returns.",
+   "source": "articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md",
+   "evidence": "masking only changes what a query returns"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/dynamic-data-masking-in-data-360.md",
+   "id": "kt:dynamic-data-masking-in-data-360",
+   "title": "Dynamic Data Masking in Data 360",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "a6847670eea3d7f2ee2d76622b0c409584cfa5b9"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

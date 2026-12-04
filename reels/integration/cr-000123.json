@@ -1,0 +1,158 @@
+{
+ "id": "cr-000123",
+ "title": "The subscriber that ordered everything twice",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Replay can redeliver events, so my receivers de-duplicate on message IDs and upsert, and I build retries for Apex callouts.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex's subscriber inserts a brand new order for every event it receives.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 28,
+     "anim": "fly-left"
+    },
+    {
+     "id": "box",
+     "x": 66
+    }
+   ],
+   "sign": "TRAP: INSERT EACH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Event replay can redeliver messages. Suddenly Penny has duplicate orders.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 46
+    },
+    {
+     "id": "box",
+     "x": 56
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: receivers de-duplicate on unique message IDs, and prefer upserts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 24,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: DEDUPE+UPSERT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And Apex callouts have no native reliable messaging, so build your retries.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 78
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Receivers should de-duplicate on unique message IDs and prefer upserts.",
+   "source": "articles/integration/integration-patterns.md",
+   "evidence": "receivers should de-duplicate on unique message IDs and prefer upserts"
+  },
+  {
+   "claim": "Event replay can redeliver messages.",
+   "source": "articles/integration/integration-patterns.md",
+   "evidence": "because event replay can redeliver messages"
+  },
+  {
+   "claim": "Apex callouts have no native reliable messaging, so retries must be built.",
+   "source": "articles/integration/integration-patterns.md",
+   "evidence": "Apex callouts have no native reliable messaging, so retries must be built"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/integration-patterns.md",
+   "id": "kt:integration-patterns",
+   "title": "Integration Patterns",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "f5d23498dc815cdeb03706bf4834f75447d31527"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

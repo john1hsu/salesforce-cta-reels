@@ -1,0 +1,165 @@
+{
+ "id": "cr-000108",
+ "title": "Who owns it versus who has room",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd use assignment rules for attribute-based ownership, and Omni-Channel for push routing by availability and capacity.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny: new billing cases need an owner. Just a quick one.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "desk",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: routing on region, product or priority? Assignment rules. First match wins.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 24
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "1ST MATCH WINS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Pushing work by agent availability and capacity? That belongs to Omni-Channel.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "RULES VS OMNI",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips: rules fill the queue, Omni-Channel pushes by capacity.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "coffee",
+     "x": 38,
+     "y": 40
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Assignment rules suit simple attribute-based ownership such as region, product, priority or record type.",
+   "source": "articles/automation/assignment-rules.md",
+   "evidence": "simple, attribute-based ownership: region, product, priority or record type"
+  },
+  {
+   "claim": "Rule entries are evaluated in order and evaluation stops at the first match.",
+   "source": "articles/automation/assignment-rules.md",
+   "evidence": "Evaluation stops at the first match, so the order is the logic"
+  },
+  {
+   "claim": "Push-based routing by agent availability and capacity is Omni-Channel's job, and it works off queued records.",
+   "source": "articles/automation/assignment-rules.md",
+   "evidence": "availability and capacity is Omni-Channel's job, which works off queued records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/assignment-rules.md",
+   "id": "kt:assignment-rules",
+   "title": "Assignment Rules",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "d5ec5dbb14dec7a218b9588f0af47bdd52ab5fd7"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

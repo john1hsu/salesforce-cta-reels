@@ -1,0 +1,156 @@
+{
+ "id": "cr-000113",
+ "title": "Base class or interface for shared Apex behaviour",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Shared code gets a base class; a bare contract gets an interface, because an Apex class can extend only one parent.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex has three payment handlers. Base class or interface?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: sharing real code, like one execute skeleton? A virtual or abstract base class.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 48
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Only a contract, or several contracts? Interfaces. A class extends just one parent.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BASE VS INTERFACE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Packaging it? Stay shallow: released base classes are hard to evolve.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 24,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 78
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose a virtual or abstract base class when several implementations need to share real code.",
+   "source": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "evidence": "when several implementations need to share real code"
+  },
+  {
+   "claim": "Prefer an interface when callers only need a contract or a class must satisfy several contracts.",
+   "source": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "evidence": "Prefer an interface when callers only need a contract"
+  },
+  {
+   "claim": "An Apex class can implement many interfaces but extend only one class.",
+   "source": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "evidence": "a class can implement many interfaces but extend only one class"
+  },
+  {
+   "claim": "In packaged code, restrictions on changing released classes make a published base class hard to evolve.",
+   "source": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "evidence": "make a published base class hard to evolve"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "id": "kt:apex-inheritance-and-virtual-classes",
+   "title": "Apex Inheritance and Virtual Classes",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "222714b2e22fc3946cabb6fa24610c3c1ced5973"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

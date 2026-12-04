@@ -1,0 +1,156 @@
+{
+ "id": "cr-000114",
+ "title": "The integration that never said thanks",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Cases inserted by Apex only send auto-responses when the DML email header says so, so I set it explicitly.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex's new integration inserts cases with Apex. Penny expects the usual acknowledgement.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex assumes the auto-response rules fire anyway. Customers hear nothing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: NO HEADER",
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: Apex DML needs the email header, with trigger auto-response email set to true.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 76,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: EMAIL HEADER",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It fires once per save, so use it for acknowledgements, not follow-ups.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 30,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex callers need the email header set to trigger auto-responses; don't assume integrations send them.",
+   "source": "articles/automation/auto-response-rules.md",
+   "evidence": "Apex callers need the email header set to trigger auto-responses"
+  },
+  {
+   "claim": "The DML email header's triggerAutoResponseEmail flag says whether auto-response rules fire for leads and cases.",
+   "source": "articles/automation/auto-response-rules.md",
+   "evidence": "flag says whether auto-response rules fire for leads and cases"
+  },
+  {
+   "claim": "Auto-response rules run once in the save and are skipped on recursive saves, so they suit acknowledgements, not follow-ups.",
+   "source": "articles/automation/auto-response-rules.md",
+   "evidence": "The rules run once in the save and are skipped on recursive saves"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/auto-response-rules.md",
+   "id": "kt:auto-response-rules",
+   "title": "Auto-Response Rules",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "0a16165610f5ffede5c7ecdfd4f08c2fc1de27cf"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

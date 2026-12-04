@@ -1,0 +1,162 @@
+{
+ "id": "cr-000118",
+ "title": "The gallery diagram is not the design",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "A reference diagram is a starting point, not a design; my solution architecture names the specific tools we'll use.",
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex presents a reference diagram straight from the gallery. Design done!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 32,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: REF = DESIGN",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: a reference is a starting point, not a design decision.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 80,
+     "y": 32
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It shows what's recommended, not why this option fits this customer.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 22,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Scope and licensing fixed? Switch to a solution architecture diagram naming the actual tools.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 80,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: SOLUTION ARCH",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A reference diagram is a starting point, not a design decision.",
+   "source": "articles/architecture-practice/reference-architectures.md",
+   "evidence": "A reference diagram is a starting point, not a design decision"
+  },
+  {
+   "claim": "Reference diagrams show what is recommended, not why one option was chosen for this customer.",
+   "source": "articles/architecture-practice/reference-architectures.md",
+   "evidence": "Reference diagrams show what is recommended, not why one option was chosen for this customer"
+  },
+  {
+   "claim": "Move to solution architecture diagrams once scope and licensing are fixed.",
+   "source": "articles/architecture-practice/reference-architectures.md",
+   "evidence": "once scope and licensing are fixed"
+  },
+  {
+   "claim": "A solution architecture diagram is more prescriptive and names the specific tools a delivery team will use.",
+   "source": "articles/architecture-practice/reference-architectures.md",
+   "evidence": "names the specific tools and resources a delivery team will use"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/reference-architectures.md",
+   "id": "kt:reference-architectures",
+   "title": "Reference Architectures",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "c296224890136bfa7e366de435b5ac1e6f7ca4ef"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "cr-000116",
+ "title": "The fault connector that could not save the flow",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "An autolaunched flow shares its caller's transaction and limits, and a breach rolls back everything, even past a fault connector.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex calls an autolaunched flow from Apex. Fresh limits, he thinks, and a fault path.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 64,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: OWN LIMITS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. The flow runs inside the caller's transaction, on the same governor limits.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 28,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Breach one and everything rolls back, fault connector or not.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: so budget the flow inside the caller's limits.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "gus",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 22,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: ONE BUDGET",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An autolaunched flow runs inside the transaction that launched it, such as an Apex call.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "runs inside the transaction that launched it"
+  },
+  {
+   "claim": "An autolaunched flow draws on the same governor limits as its caller.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "and draws on the same governor limits"
+  },
+  {
+   "claim": "If an element exceeds a limit, the whole transaction rolls back, even when that element has a fault connector.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "the whole transaction rolls back, even when that element has a fault connector"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/autolaunched-flow.md",
+   "id": "kt:autolaunched-flow",
+   "title": "Autolaunched Flow",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "ea98172e34e148609a13fd8ba0047c706771f289"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

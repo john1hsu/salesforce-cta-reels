@@ -1,0 +1,164 @@
+{
+ "id": "cr-000110",
+ "title": "Why encode data that is already inside the org",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I treat org data as untrusted and encode output per context; platform layers like Lightning Web Security add depth, not a substitute.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno: that field already lives in your org. Why encode it?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 48
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: a low-privilege user can plant script that fires when an admin views the record.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 48,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "That sidesteps the role hierarchy and audit trail.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 30,
+     "anim": "fly-left"
+    },
+    {
+     "id": "key",
+     "x": 56,
+     "y": 40
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: I encode output per context. Platform layers add depth, not a substitute.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A low-privilege user can plant script in org data that runs when an administrator views the record.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "a low-privilege user can plant script that runs when an administrator views the record"
+  },
+  {
+   "claim": "That stored script subverts the role hierarchy and audit trail.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "subverting the role hierarchy and audit trail"
+  },
+  {
+   "claim": "The primary control against cross-site scripting is context-aware output encoding.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "The primary control is context-aware output encoding"
+  },
+  {
+   "claim": "Platform layers such as Lightning Web Security add depth but are not substitutes for encoding.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "Platform layers add depth but are not substitutes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/cross-site-scripting.md",
+   "id": "kt:cross-site-scripting",
+   "title": "Cross-Site Scripting",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "236eae567cdecfb9158d356e4e12b322dcbc78ca"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

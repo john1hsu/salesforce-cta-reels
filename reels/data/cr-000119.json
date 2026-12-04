@@ -1,0 +1,168 @@
+{
+ "id": "cr-000119",
+ "title": "Lookup or master-detail is a sharing decision",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I pick master-detail when the child can't exist alone and needs roll-ups; a lookup when it needs its own owner and sharing.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny: inspections hang off each site, with totals on the site.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: child meaningless without the parent, same security, declarative roll-ups? Master-detail.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 48
+    },
+    {
+     "id": "key",
+     "x": 48,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Optional link, or the child needs its own owner and sharing? A lookup.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 44,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LOOKUP VS M-D",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips: details inherit access from the parent. It's a sharing decision.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 40
+    },
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose master-detail when the child has no meaning without its parent.",
+   "source": "articles/data-model/lookup-vs-master-detail.md",
+   "evidence": "Choose master-detail when the child has no meaning without its parent"
+  },
+  {
+   "claim": "Master-detail also fits when the child should share the parent's security and you need declarative roll-ups.",
+   "source": "articles/data-model/lookup-vs-master-detail.md",
+   "evidence": "should share the parent's security, and you need declarative roll-ups"
+  },
+  {
+   "claim": "Choose a lookup when the relationship is optional or the child needs its own owner and sharing.",
+   "source": "articles/data-model/lookup-vs-master-detail.md",
+   "evidence": "when the relationship is optional, the child needs its own owner and sharing"
+  },
+  {
+   "claim": "The choice is effectively a sharing model decision: detail records inherit access from the parent while lookups keep it independent.",
+   "source": "articles/data-model/lookup-vs-master-detail.md",
+   "evidence": "master-detail detail records inherit access from the parent while lookups keep it independent"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/lookup-vs-master-detail.md",
+   "id": "kt:lookup-vs-master-detail",
+   "title": "Lookup vs. Master-Detail Relationships",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "a4c58ed6d5cd847270520ae8008b7a81993ceb90"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

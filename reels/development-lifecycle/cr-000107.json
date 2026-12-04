@@ -1,0 +1,166 @@
+{
+ "id": "cr-000107",
+ "title": "Acceptance criteria are not the finish line",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Acceptance criteria prove one story does the right thing; our Definition of Done is the quality bar every story must meet.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "myth": "If a story meets its acceptance criteria, it is done and ready to release.",
+ "beats": [
+  {
+   "say": "Penny: it passed its acceptance criteria, so it's done. Ship it Friday!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: AC = DONE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: acceptance criteria only say this one story does the right thing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 32
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The Definition of Done is the quality bar for every story: tests, coverage, security scans.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 32,
+     "anim": "drop"
+    },
+    {
+     "id": "shield",
+     "x": 50
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Fall short? Back to the backlog. No demo.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "penny",
+     "x": 60,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 84,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Acceptance criteria say whether a single story does the right thing.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "acceptance criteria say whether this story does the right thing"
+  },
+  {
+   "claim": "The Definition of Done says whether any story was built to the team's quality bar.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "the DoD says whether any story was built to the team's quality bar"
+  },
+  {
+   "claim": "Typical DoD criteria include unit-test coverage targets, automated tests and security scans with no critical vulnerabilities.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "security scans showing no critical vulnerabilities"
+  },
+  {
+   "claim": "An item that falls short of the DoD cannot be released or shown at the Sprint Review and goes back to the Product Backlog.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "cannot be released or even shown at the Sprint Review"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/definition-of-done.md",
+   "id": "kt:definition-of-done",
+   "title": "Definition of Done",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "fe2a8bb7534a7620a592491c94a9e5f86945ae6b"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

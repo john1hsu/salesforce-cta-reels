@@ -1,0 +1,165 @@
+{
+ "id": "cr-000117",
+ "title": "An empty field is not an unused field",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "An empty field can still be wired into automation, so I deprecate first: off layouts and permissions, then delete after feedback.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny: that field is empty. Just a quick delete?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "sign": "TRAP: EMPTY = DEAD",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: empty isn't unreferenced. Blank fields can still be wired into automation.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Check references and ask integration owners; no single tool sees everything.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "phone",
+     "x": 40
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then deprecate first: pull it from layouts and permissions, wait for feedback, then delete.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: DEPRECATE 1ST",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A field can be empty but still wired into automation.",
+   "source": "articles/data-model/field-usage-analysis.md",
+   "evidence": "a field can be empty but still wired into automation"
+  },
+  {
+   "claim": "Treat any single tool's answer as partial and confirm with integration owners as well as checking metadata.",
+   "source": "articles/data-model/field-usage-analysis.md",
+   "evidence": "confirm with integration owners as well as checking metadata"
+  },
+  {
+   "claim": "No single tool sees every reference: treat any single tool's answer as partial.",
+   "source": "articles/data-model/field-usage-analysis.md",
+   "evidence": "Treat any single tool's answer as partial"
+  },
+  {
+   "claim": "Deprecate first: remove the field from layouts and permissions, wait for feedback, then delete.",
+   "source": "articles/data-model/field-usage-analysis.md",
+   "evidence": "remove the field from layouts and permissions, wait for feedback, then delete"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/field-usage-analysis.md",
+   "id": "kt:field-usage-analysis",
+   "title": "Field Usage Analysis",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "c0274da56e31d0381c05efdd42c08e1788774175"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

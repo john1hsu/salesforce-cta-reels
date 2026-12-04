@@ -1,0 +1,161 @@
+{
+ "id": "cr-000115",
+ "title": "The Trust Layer will mask it for the agent",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Trust Layer masking is disabled for agents, so I secure agents with permissions and grounding scope.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "myth": "The Einstein Trust Layer masks sensitive data for agents, so an agent can't over-share.",
+ "beats": [
+  {
+   "say": "Dex: our agent is safe. The Trust Layer masks everything!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: IT MASKS ALL",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Bolt, announcing: masking is disabled for agents.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: retrieval follows the user's permissions. If sharing lets them over-see, grounding over-shares too.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "float",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 22,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So the real controls are permissions and grounding scope.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 78,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trust Layer masking is disabled for agents, so agent designs must rely on permissions and grounding scope.",
+   "source": "articles/data-cloud-and-ai/einstein-trust-layer.md",
+   "evidence": "it is disabled for agents, so agent designs must rely on permissions and grounding scope"
+  },
+  {
+   "claim": "Trust Layer retrieval follows the running user's permissions.",
+   "source": "articles/data-cloud-and-ai/einstein-trust-layer.md",
+   "evidence": "retrieval follows the user's permissions"
+  },
+  {
+   "claim": "If a user can over-see data through sharing, grounding will over-share it too.",
+   "source": "articles/data-cloud-and-ai/einstein-trust-layer.md",
+   "evidence": "if a user can over-see data through sharing, grounding will faithfully over-share it too"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/einstein-trust-layer.md",
+   "id": "kt:einstein-trust-layer",
+   "title": "Einstein Trust Layer",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ef070e152c93350d4c3aa1ccea4a1f1cfba27792"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

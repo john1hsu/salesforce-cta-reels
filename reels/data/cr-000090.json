@@ -152,11 +152,12 @@
    "title": "Data Management",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "1c520311fa260562e11d4368b40b7a4b2a17c00d"
+   "blob": "bf64209293cc82ec766597cd4cdd021419f20ce9"
   }
  ],
- "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-04"
 }

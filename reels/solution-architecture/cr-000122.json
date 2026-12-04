@@ -1,0 +1,170 @@
+{
+ "id": "cr-000122",
+ "title": "Batch engine or personal path in Marketing Cloud",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I'd run set-based batch data work in Automation Studio and individual contact paths in Journey Builder, fed by Fire Event.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants nightly imports and segments, then a welcome path for each customer.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: recurring set-based data work? Automation Studio, the batch engine.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 46,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "database",
+     "x": 46
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Each contact needs their own path, with waits and decision splits? Journey Builder.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 46,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STUDIO VS JOURNEY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips: the automation feeds the journey through Fire Event.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 80,
+     "y": 30,
+     "anim": "rise"
+    },
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 40
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use Automation Studio for recurring, set-based data work inside Marketing Cloud Engagement.",
+   "source": "articles/clouds-and-products/automation-studio.md",
+   "evidence": "Use Automation Studio for recurring, set-based data work inside Marketing Cloud Engagement"
+  },
+  {
+   "claim": "Automation Studio is the batch engine behind Journey Builder.",
+   "source": "articles/clouds-and-products/automation-studio.md",
+   "evidence": "Automation Studio is the batch engine behind it"
+  },
+  {
+   "claim": "Use Journey Builder when each contact needs an individual, multi-step path with waits and decision splits.",
+   "source": "articles/clouds-and-products/automation-studio.md",
+   "evidence": "each contact needs an individual, multi-step path with waits and decision splits"
+  },
+  {
+   "claim": "Automation Studio often feeds journeys through Fire Event or Journey Entry Audience.",
+   "source": "articles/clouds-and-products/automation-studio.md",
+   "evidence": "Automation Studio often feeds those journeys through Fire Event or Journey Entry Audience"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/automation-studio.md",
+   "id": "kt:automation-studio",
+   "title": "Automation Studio",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "dffda8bf62a9c8b32c0dda923ea15c4e1f3d1f53"
+  }
+ ],
+ "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}
