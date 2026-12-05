@@ -1,0 +1,160 @@
+{
+ "id": "cr-000142",
+ "title": "A bypass switch without profile names",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I gate bypasses with a custom permission, not profile names, so access changes in permission sets without a deployment.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a bypass switch so data loads skip validation.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex writes the profile name straight into the validation rule.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PROFILE VS CUSTOM",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie prefers a custom permission, which the formula checks for the running user.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Assignment lives in permission sets, so access changes without a deployment.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 80
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Bypass Validation switch for data loads is a typical use of a custom permission.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "switch for data loads"
+  },
+  {
+   "claim": "A custom permission beats checking profile names in formulas or code.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "It beats checking profile names in formulas or code"
+  },
+  {
+   "claim": "Formulas and validation rules reference a custom permission through the $Permission global, true for users who hold it.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "Formulas and validation rules reference it as"
+  },
+  {
+   "claim": "Assignment stays in permission sets and can change without a deployment.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "assignment stays in permission sets and can change without a deployment"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/custom-permissions.md",
+   "id": "kt:custom-permissions",
+   "title": "Custom Permissions",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "f406fff60f0a37ce189c43e3b236ce7cabe357ad"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

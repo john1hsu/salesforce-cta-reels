@@ -1,0 +1,155 @@
+{
+ "id": "cr-000135",
+ "title": "The component that deletes on load",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "In my design nothing writes on page load; every state change sits behind an explicit user action.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex's component deletes a record the moment it loads, straight from connected callback.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 60
+    },
+    {
+     "id": "recycle-bin",
+     "x": 84,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: DML ON LOAD",
+   "sfx": "blip"
+  },
+  {
+   "say": "No user action, no token check. CSRF protection doesn't apply to writes on load.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: lifecycle hooks only read. Move the write behind an explicit click.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: USER CLICKS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt approves. Now nothing changes until someone actually clicks.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "nod",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 80,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "CSRF protection does not apply to state-changing logic that runs automatically while a page or component loads.",
+   "source": "articles/security-and-sharing/csrf-protection.md",
+   "evidence": "CSRF protection does not apply to state-changing logic that runs automatically"
+  },
+  {
+   "claim": "Calling an update from connectedCallback or other lifecycle hooks has the same flaw; lifecycle hooks should only read data.",
+   "source": "articles/security-and-sharing/csrf-protection.md",
+   "evidence": "lifecycle hooks should only read data"
+  },
+  {
+   "claim": "The fix is to move the state change behind an explicit user action, such as a click handler.",
+   "source": "articles/security-and-sharing/csrf-protection.md",
+   "evidence": "move the state change behind an explicit user action"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/csrf-protection.md",
+   "id": "kt:csrf-protection",
+   "title": "CSRF Protection",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "1c911a798a7d2fb53d750673a9aea9fb63dd9bd5"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

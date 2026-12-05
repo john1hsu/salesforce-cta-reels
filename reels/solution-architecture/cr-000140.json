@@ -1,0 +1,149 @@
+{
+ "id": "cr-000140",
+ "title": "Switching forecast periods mid-year",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "Changing forecast period type or fiscal year purges quotas and adjustments, so I settle both before quotas load.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Mid-year, Penny wants forecasts switched from quarterly to monthly. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex flips the period type in Setup.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 80
+    }
+   ],
+   "sign": "TRAP: FLIP PERIODS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips her coffee. That purges every quota and every adjustment.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 44,
+     "y": 36
+    },
+    {
+     "id": "recycle-bin",
+     "x": 88,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: settle the period type and fiscal year before anyone loads a quota.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: DECIDE FIRST",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Forecast periods are monthly or quarterly.",
+   "source": "articles/clouds-and-products/collaborative-forecasts.md",
+   "evidence": "Periods are monthly or quarterly"
+  },
+  {
+   "claim": "Changing the period type or the standard fiscal year purges all quotas and adjustments.",
+   "source": "articles/clouds-and-products/collaborative-forecasts.md",
+   "evidence": "Changing the period type or the standard fiscal year purges all quotas and adjustments"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/collaborative-forecasts.md",
+   "id": "kt:collaborative-forecasts",
+   "title": "Collaborative Forecasts",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "dde9496c495f5b4c22db5a318c133815dc8df389"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

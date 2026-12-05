@@ -1,0 +1,163 @@
+{
+ "id": "cr-000127",
+ "title": "Summer hours the milestone never saw",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Milestone hours beat process hours, so to change hours on an active entitlement process I create a new version.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "ada",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants summer hours, so Ada edits the active entitlement process.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: EDIT ACTIVE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt proudly reports the milestone ignored it. It has its own hours.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 80,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 22
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "The most specific level wins: milestone hours beat process hours.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie's fix: a new version with new hours, plus an update rule pointing to it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 32,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: NEW VERSION",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce uses the most specific level of business hours that is set: milestone, then process, then case.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "Salesforce uses the most specific level that is set"
+  },
+  {
+   "claim": "A milestone with its own hours ignores later edits to the process's hours.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "a milestone with its own hours ignores later edits to the process's hours"
+  },
+  {
+   "claim": "Changing hours on an active entitlement process requires entitlement versioning.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "Changing hours on an active process requires entitlement versioning"
+  },
+  {
+   "claim": "Versioning means creating a new version, editing its hours, then adding an update rule on the original version pointing at the new one.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "create a new version, edit its hours, then add an update rule"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/business-hours.md",
+   "id": "kt:business-hours",
+   "title": "Business Hours",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "bd7a639f0fc1442f4dc284ef3de80d188f794944"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

@@ -1,0 +1,160 @@
+{
+ "id": "cr-000125",
+ "title": "Prove the tech or prove the value",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "If the doubt is user value rather than feasibility, I ship a narrow usable MVP, not a disposable proof of concept.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the whole portal by Friday. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "enter-left",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex offers a proof of concept: a disposable build proving feasibility.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: if user value is the doubt, ship an MVP, a usable release.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "POC VS MVP",
+   "sfx": "coin"
+  },
+  {
+   "say": "Real usage data comes sooner. The cost: breadth waits for later increments.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A proof of concept tests technical feasibility in a disposable build.",
+   "source": "articles/architecture-practice/minimum-viable-product.md",
+   "evidence": "which tests technical feasibility in a disposable build"
+  },
+  {
+   "claim": "An MVP is a usable release that tests user value.",
+   "source": "articles/architecture-practice/minimum-viable-product.md",
+   "evidence": "an MVP is a usable release that tests user value"
+  },
+  {
+   "claim": "A narrow first release gets real usage data sooner.",
+   "source": "articles/architecture-practice/minimum-viable-product.md",
+   "evidence": "a narrow first release gets real usage data sooner"
+  },
+  {
+   "claim": "The cost of a narrow first release is deferring breadth to later increments.",
+   "source": "articles/architecture-practice/minimum-viable-product.md",
+   "evidence": "at the cost of deferring breadth to later increments"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/minimum-viable-product.md",
+   "id": "kt:minimum-viable-product",
+   "title": "Minimum Viable Product",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "cf6615ed033b53e5652e8fcbe6e9bbd7db7fb225"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

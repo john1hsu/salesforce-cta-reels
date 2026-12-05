@@ -1,0 +1,162 @@
+{
+ "id": "cr-000126",
+ "title": "One more relationship field than the object allows",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Near the fifty relationship-field hard maximum, I redesign with reports or a child object instead of filing another case.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "penny",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex has forty-nine lookups on one object, and plans to ask Support for more.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: ASK FOR MORE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: fifty is the hard maximum, and it cannot be raised.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 80
+    }
+   ],
+   "sign": "HARD MAX: 50",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie redesigns: summaries go to reports, extra attributes to a child object.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: REDESIGN",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada checks Object Limits in design review and before installs.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 26,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 74
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Lookup plus master-detail fields default to 40 per object with a hard maximum of 50.",
+   "source": "articles/data-model/object-limits-and-allocations.md",
+   "evidence": "Lookup plus master-detail fields default to 40 per object with a hard maximum of 50"
+  },
+  {
+   "claim": "Hard limits cannot be raised, so an object nearing them is a signal to redesign rather than file another case.",
+   "source": "articles/data-model/object-limits-and-allocations.md",
+   "evidence": "Because hard limits cannot be raised"
+  },
+  {
+   "claim": "Redesign options include moving summaries to reports or splitting attributes into a child object.",
+   "source": "articles/data-model/object-limits-and-allocations.md",
+   "evidence": "moving summaries to reports or splitting attributes into a child object"
+  },
+  {
+   "claim": "Check the Object Limits page during design review and before installing packages.",
+   "source": "articles/data-model/object-limits-and-allocations.md",
+   "evidence": "Check the Object Limits page as part of design review and before installing packages"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/object-limits-and-allocations.md",
+   "id": "kt:object-limits-and-allocations",
+   "title": "Object Limits and Allocations",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "3361a1a568bf6ba6dc937aa89f96a1cf4769d4c6"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "cr-000143",
+ "title": "Slow in one region before redesigning pages",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Before redesigning pages, I check whether slowness is regional, browser or org-wide, then fix Scale Center's worst pages.",
+ "backdrop": "mountain",
+ "cast": [
+  "juno",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Juno: users in one region call Lightning slow. Do you redesign the pages?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: not yet. Lightning builds pages on the user's device, so network counts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Performance Trends tells me if it's regional, browser-specific or org-wide.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "sign": "REGION? BROWSER?",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then I fix only the slow, high-impact pages Scale Center names.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Lightning Experience assembles pages on the user's device.",
+   "source": "articles/platform-architecture/lightning-experience-performance.md",
+   "evidence": "Lightning Experience assembles pages on the user's device"
+  },
+  {
+   "claim": "That makes the user's browser, device and network latency direct inputs to perceived speed.",
+   "source": "articles/platform-architecture/lightning-experience-performance.md",
+   "evidence": "makes the user's browser, device and network latency"
+  },
+  {
+   "claim": "Use the Performance Trends view to tell whether a slowdown is regional, browser-specific or org-wide before blaming page design.",
+   "source": "articles/platform-architecture/lightning-experience-performance.md",
+   "evidence": "tell whether a slowdown is regional, browser-specific or org-wide before blaming page design"
+  },
+  {
+   "claim": "Start with Scale Center's slow, high-impact pages and fix what it names rather than refactoring broadly.",
+   "source": "articles/platform-architecture/lightning-experience-performance.md",
+   "evidence": "Start with Scale Center's slow, high-impact pages"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/lightning-experience-performance.md",
+   "id": "kt:lightning-experience-performance",
+   "title": "Lightning Experience Performance",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "60ca4c02fcf29eea30cd73311cfc5241a2b5de6e"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

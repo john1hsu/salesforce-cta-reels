@@ -1,0 +1,162 @@
+{
+ "id": "cr-000141",
+ "title": "Why invent your own exception types",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I throw custom exceptions so callers can tell business-rule failures from platform failures, with the root cause wrapped inside.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno: why invent your own exception types? Apex has plenty.",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: callers must tell a business-rule failure from a platform failure.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "So the service layer catches low-level errors and throws one well-named type.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ONE CLEAR TYPE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The original rides along as its cause, so the root failure still shows.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a custom exception when callers need to distinguish a business-rule failure from a platform failure.",
+   "source": "articles/development/custom-exceptions.md",
+   "evidence": "when callers need to distinguish a business-rule failure from a platform failure"
+  },
+  {
+   "claim": "A service layer can translate many low-level errors into one well-named custom exception type.",
+   "source": "articles/development/custom-exceptions.md",
+   "evidence": "a service layer should translate many low-level errors into one well-named type"
+  },
+  {
+   "claim": "The common idiom is to catch a low-level exception and throw your own with the original as its cause.",
+   "source": "articles/development/custom-exceptions.md",
+   "evidence": "throw your own exception with the original as its cause"
+  },
+  {
+   "claim": "With the cause wrapped, the stack trace still shows the root failure.",
+   "source": "articles/development/custom-exceptions.md",
+   "evidence": "the stack trace still show the root failure"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/custom-exceptions.md",
+   "id": "kt:custom-exceptions",
+   "title": "Custom Exceptions",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "70b406f2fb7dc6062ea1a3ee13bb2d6e41d75765"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

@@ -1,0 +1,159 @@
+{
+ "id": "cr-000136",
+ "title": "We will tune the database later",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Large data volume is a design input, not a tuning job, so I settle ownership, indexing and archiving before data lands.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "A Salesforce org that slows down at scale can be fixed later by tuning the database.",
+ "beats": [
+  {
+   "say": "Dex says: launch now, and we'll tune the database when it gets slow.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    }
+   ],
+   "sign": "MYTH: TUNE LATER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: nobody tunes SQL here. The platform generates it.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 82
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Speed comes from the data model, the filters and how processing is designed.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie decides ownership, indexing, archiving and load order before data arrives.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Customers cannot tune the SQL the platform generates.",
+   "source": "articles/platform-architecture/large-data-volumes.md",
+   "evidence": "customers cannot tune the SQL the platform generates"
+  },
+  {
+   "claim": "Performance comes from how the data model, filters and processing are designed.",
+   "source": "articles/platform-architecture/large-data-volumes.md",
+   "evidence": "performance comes instead from how the data model, filters and processing are designed"
+  },
+  {
+   "claim": "Treat large data volumes as a design input, not a tuning exercise.",
+   "source": "articles/platform-architecture/large-data-volumes.md",
+   "evidence": "Treat LDV as a design input, not a tuning exercise"
+  },
+  {
+   "claim": "Decide record ownership, parent distribution, indexing, archiving and load sequencing before data arrives.",
+   "source": "articles/platform-architecture/large-data-volumes.md",
+   "evidence": "decide record ownership, parent distribution, indexing, archiving and load sequencing before data arrives"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/large-data-volumes.md",
+   "id": "kt:large-data-volumes",
+   "title": "Large Data Volumes",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "9f572399c388483719453c9b72cb423de92731a9"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

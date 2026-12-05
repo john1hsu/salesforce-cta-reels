@@ -1,0 +1,162 @@
+{
+ "id": "cr-000129",
+ "title": "When the org moves to a new instance",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I point everything at My Domain, let API clients use the login response URL, and make writers retry during a refresh.",
+ "backdrop": "space",
+ "cast": [
+  "juno",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Juno: your org moves to a new instance. What breaks?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: anything naming the old host, so links and clients use My Domain.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "USE MY DOMAIN",
+   "sfx": "coin"
+  },
+  {
+   "say": "API clients take the server URL from the login response.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 22
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 78,
+     "y": 34,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "And during a refresh the org is read-only, so writers retry or pause.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "sign": "READ ONLY",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In an instance refresh or org migration, the instance-specific hostname of the org changes.",
+   "source": "articles/platform-architecture/instance-refresh-and-org-migration.md",
+   "evidence": "the instance-specific hostname of the org changes"
+  },
+  {
+   "claim": "A stable My Domain hostname outlives instance changes.",
+   "source": "articles/platform-architecture/instance-refresh-and-org-migration.md",
+   "evidence": "a stable My Domain hostname outlives instance changes"
+  },
+  {
+   "claim": "API clients should use the server URL returned at login rather than a stored host name.",
+   "source": "articles/platform-architecture/instance-refresh-and-org-migration.md",
+   "evidence": "use the server URL returned at login rather than a stored host name"
+  },
+  {
+   "claim": "A refresh puts the org in read-only mode, so integrations that write must retry or pause until it ends.",
+   "source": "articles/platform-architecture/instance-refresh-and-org-migration.md",
+   "evidence": "integrations that write to Salesforce must retry or pause until it ends"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/instance-refresh-and-org-migration.md",
+   "id": "kt:instance-refresh-and-org-migration",
+   "title": "Instance Refresh and Org Migration",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "d7f7458153b69958f09b2f5fc2b17fc8c59e6218"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

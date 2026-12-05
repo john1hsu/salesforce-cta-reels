@@ -1,0 +1,158 @@
+{
+ "id": "cr-000131",
+ "title": "ERP orders as children of the account",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "When external records are children of my accounts, keyed by an external ID, I use an indirect lookup.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants ERP orders on each account, but they stay in the ERP.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: an external lookup needs an external parent. These orders are children.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "EXT VS INDIRECT",
+   "sfx": "coin"
+  },
+  {
+   "say": "So, an indirect lookup, matching the account's unique external ID, not Salesforce IDs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Orders appear in the related list, still living outside.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An external lookup links to an external object whose data lives outside Salesforce.",
+   "source": "articles/data-model/object-relationships.md",
+   "evidence": "An external lookup links to an external object whose data lives outside Salesforce"
+  },
+  {
+   "claim": "An indirect lookup lets an external object act as the child of a standard or custom object.",
+   "source": "articles/data-model/object-relationships.md",
+   "evidence": "lets an external object act as the child of a standard or custom object"
+  },
+  {
+   "claim": "An indirect lookup matches on a unique external ID field on the parent rather than Salesforce record IDs.",
+   "source": "articles/data-model/object-relationships.md",
+   "evidence": "matching on a unique external ID field on the parent"
+  },
+  {
+   "claim": "An indirect lookup can show ERP sales orders in an account's related list.",
+   "source": "articles/data-model/object-relationships.md",
+   "evidence": "showing ERP sales orders in an account's related list"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/object-relationships.md",
+   "id": "kt:object-relationships",
+   "title": "Object Relationships",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e6061c22ce16d4431dd6b37b49734cb7f067c323"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

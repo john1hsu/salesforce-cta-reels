@@ -1,0 +1,161 @@
+{
+ "id": "cr-000139",
+ "title": "A number for the sponsor before any design",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Early on I give a rough order of magnitude as a range, not a price; only the statement of work commits to costs.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Juno: the sponsor wants a cost today, before design. What do you give?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: a rough order of magnitude, a range leaning on similar past projects.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "sign": "RANGE, NOT PRICE",
+   "sfx": "coin"
+  },
+  {
+   "say": "It isn't budget quality, and I say so out loud.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 34
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Only the statement of work commits to costs and deliverables.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A rough order of magnitude estimate is a range, not a price.",
+   "source": "articles/architecture-practice/rough-order-of-magnitude-estimate.md",
+   "evidence": "A ROM is a range, not a price"
+  },
+  {
+   "claim": "A ROM typically leans on historical data from similar past projects rather than detailed design.",
+   "source": "articles/architecture-practice/rough-order-of-magnitude-estimate.md",
+   "evidence": "leans on historical data from similar past projects rather than detailed design"
+  },
+  {
+   "claim": "A ROM should never be considered a budget-quality cost estimate.",
+   "source": "articles/architecture-practice/rough-order-of-magnitude-estimate.md",
+   "evidence": "should never be considered a budget-quality cost estimate"
+  },
+  {
+   "claim": "Only the statement of work commits to activities, timelines, costs and deliverables.",
+   "source": "articles/architecture-practice/rough-order-of-magnitude-estimate.md",
+   "evidence": "only the statement of work commits to activities, timelines, costs and deliverables"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/rough-order-of-magnitude-estimate.md",
+   "id": "kt:rough-order-of-magnitude-estimate",
+   "title": "Rough Order of Magnitude Estimate",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "6e9dd805ea552b3cc7ea009ba0985760336c15a7"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

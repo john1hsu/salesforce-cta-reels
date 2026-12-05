@@ -1,0 +1,159 @@
+{
+ "id": "cr-000144",
+ "title": "A mortgage approval across three teams",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For a long-running process handed between teams, I'd orchestrate it in Flow Orchestration, no middleware needed.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's mortgage approval hops between three teams over several days.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Orchestration: one controller directs each step. Choreography: parts react on their own.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ORCH VS CHOREO",
+   "sfx": "coin"
+  },
+  {
+   "say": "Archie picks Flow Orchestration: stages and steps, with no middleware.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "It suits processes that hand off between teams, and the whole behaviour lives in one place.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In orchestration a central controller directs each service and the orchestration describes the whole behaviour.",
+   "source": "articles/integration/process-integration.md",
+   "evidence": "In orchestration a central controller directs each service and the orchestration describes the whole behaviour"
+  },
+  {
+   "claim": "In choreography the participating processes act autonomously, with no central authority.",
+   "source": "articles/integration/process-integration.md",
+   "evidence": "the participating processes act autonomously, with no central authority"
+  },
+  {
+   "claim": "Flow Orchestration can run long-running, multi-step processes without middleware, grouping flows into stages and steps.",
+   "source": "articles/integration/process-integration.md",
+   "evidence": "Flow Orchestration can run long-running, multi-step processes without middleware"
+  },
+  {
+   "claim": "Flow Orchestration suits processes that hand off between teams, such as mortgage approval.",
+   "source": "articles/integration/process-integration.md",
+   "evidence": "which suits processes that hand off between teams such as mortgage approval"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/process-integration.md",
+   "id": "kt:process-integration",
+   "title": "Process Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "347e3fc6442068c2cad53064ac34096fa71901ae"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

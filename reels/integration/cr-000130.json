@@ -1,0 +1,157 @@
+{
+ "id": "cr-000130",
+ "title": "Three integrations sharing one superuser",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Each integration gets its own API-only user, with access built up from zero in permission sets.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex runs three integrations through one shared user with Modify All Data.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 58,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "server",
+     "x": 82
+    }
+   ],
+   "sign": "TRAP: SHARED USER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie flags it: that shared superuser is a listed anti-pattern.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, one API-only user per integration, on the Integration license, with no UI.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 20
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 80,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: ONE PER APP",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Its access comes from permission sets, built up from zero in a sandbox.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 24
+    },
+    {
+     "id": "box",
+     "x": 76,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A single shared API user with Modify All Data serving several integrations is listed as an anti-pattern.",
+   "source": "articles/integration/integration-security.md",
+   "evidence": "serving several integrations is listed as an anti-pattern"
+  },
+  {
+   "claim": "Well-Architected patterns call for one unique, API-only user for each integration.",
+   "source": "articles/integration/integration-security.md",
+   "evidence": "one unique, API-only user for each integration"
+  },
+  {
+   "claim": "Users on the Salesforce Integration license cannot reach the user interface.",
+   "source": "articles/integration/integration-security.md",
+   "evidence": "users on it cannot reach the user interface"
+  },
+  {
+   "claim": "Access is granted with permission sets, built up from zero in a sandbox before production.",
+   "source": "articles/integration/integration-security.md",
+   "evidence": "building the permission set up from zero in a sandbox before production"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/integration-security.md",
+   "id": "kt:integration-security",
+   "title": "Integration Security",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "2fabd04b46923ced7b84a0d0baa53c7bb92741c0"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

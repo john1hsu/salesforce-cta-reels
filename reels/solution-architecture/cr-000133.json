@@ -1,0 +1,162 @@
+{
+ "id": "cr-000133",
+ "title": "One matching row or every matching row",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "For several matches or range operators I'd use a decision table; a decision matrix returns only one row.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's discounts use greater-than tiers and can match several offers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex loads a decision matrix. It returns one row, even when several match.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MATRIX VS TABLE",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie picks a decision table: comparison operators, and multiple matching outcomes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 32,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Its rows come from Salesforce records, so it refreshes when the data changes.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 80,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A decision matrix returns one output row even if several rows match.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "A decision matrix returns one output row even if several rows match"
+  },
+  {
+   "claim": "If you need several results or comparison operators, use a decision table.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "if you need several results or comparison operators, use a decision table"
+  },
+  {
+   "claim": "Decision tables read their rows from Salesforce records.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "read their rows from Salesforce records"
+  },
+  {
+   "claim": "Decision tables refresh automatically when the underlying data changes.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "refresh automatically when the underlying data changes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/business-rules-engine.md",
+   "id": "kt:business-rules-engine",
+   "title": "Business Rules Engine",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "dd8ab3418803277f5083ebde436b3863330a1946"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

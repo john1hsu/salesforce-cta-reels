@@ -1,0 +1,159 @@
+{
+ "id": "cr-000134",
+ "title": "Why not Gitflow for a small fast team",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "With a small team shipping fast, I'd use short-lived feature branches; Gitflow pays off only on a batched release schedule.",
+ "backdrop": "classroom",
+ "cast": [
+  "juno",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno: you chose simple feature branches. Why not Gitflow?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: Gitflow pays off only when releases are batched on a predictable schedule.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GITFLOW: BATCHES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Our small team values speed, so feature branches are cut from main and merged back.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Keep them short; long-running branches breed stale code and needless conflicts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Gitflow pays off only when releases are batched on a predictable schedule.",
+   "source": "articles/devops-and-alm/branching-strategy.md",
+   "evidence": "Gitflow pays off only when releases are batched on a predictable schedule"
+  },
+  {
+   "claim": "Small teams that value speed usually start with feature branching.",
+   "source": "articles/devops-and-alm/branching-strategy.md",
+   "evidence": "Small teams that value speed usually start with feature branching"
+  },
+  {
+   "claim": "In feature branching, short-lived feature branches are cut from main and merged back.",
+   "source": "articles/devops-and-alm/branching-strategy.md",
+   "evidence": "short-lived feature branches are cut from it and merged back"
+  },
+  {
+   "claim": "Long-running branches tend to cause stale code and needless conflicts.",
+   "source": "articles/devops-and-alm/branching-strategy.md",
+   "evidence": "long-running branches tend to cause stale code and needless conflicts"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/branching-strategy.md",
+   "id": "kt:branching-strategy",
+   "title": "Branching Strategy",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "14c3e9d7b224cd3b15e923bbcc05e9ad3abba86b"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "cr-000138",
+ "title": "TYPEOF in a bulk activity extract",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Bulk API queries can't use TYPEOF, so my large activity extracts filter on the Type qualifier instead.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex pulls millions of activities through Bulk API, with TYPEOF picking fields.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 60
+    },
+    {
+     "id": "box",
+     "x": 84,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: BULK TYPEOF",
+   "sfx": "blip"
+  },
+  {
+   "say": "The query is rejected: TYPEOF can't be used in Bulk API queries.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: large extracts filter on the Type qualifier instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: USE TYPE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Type comes back as a plain string, so equals and LIKE both work.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 24
+    },
+    {
+     "id": "scroll",
+     "x": 76,
+     "y": 34,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "TYPEOF picks different fields per type inside SELECT.",
+   "source": "articles/data-model/polymorphic-relationships.md",
+   "evidence": "picks different fields per type inside"
+  },
+  {
+   "claim": "TYPEOF cannot be used in Bulk API queries.",
+   "source": "articles/data-model/polymorphic-relationships.md",
+   "evidence": "cannot be used in Bulk API queries"
+  },
+  {
+   "claim": "Because TYPEOF is unsupported in Bulk API queries, large extracts have to filter by Type instead.",
+   "source": "articles/data-model/polymorphic-relationships.md",
+   "evidence": "large extracts have to filter by Type instead"
+  },
+  {
+   "claim": "The Type qualifier returns the referenced object's type as a string, so operators such as equals and LIKE work.",
+   "source": "articles/data-model/polymorphic-relationships.md",
+   "evidence": "Because it is a string, operators such as"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/polymorphic-relationships.md",
+   "id": "kt:polymorphic-relationships",
+   "title": "Polymorphic Relationships",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e33c365926c1bd2f7e83ca466f461b721267cca7"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

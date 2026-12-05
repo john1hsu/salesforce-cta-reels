@@ -1,0 +1,153 @@
+{
+ "id": "cr-000132",
+ "title": "Why a workshop for the process map",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I map processes in live workshops chaired by the process owner, so the group validates the map as it is drawn.",
+ "backdrop": "ballroom",
+ "cast": [
+  "juno",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Juno: why workshops for the process map, and not one-to-one interviews?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the group validates the map as it's drawn and settles disagreements on the spot.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The process owner chairs and settles disputes.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 24,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Everyone from input to outcome must attend, or most of the value is lost.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead's process-mapping guidance prefers live workshops to questionnaires or one-to-one interviews.",
+   "source": "articles/architecture-practice/requirements-gathering.md",
+   "evidence": "prefers live workshops to questionnaires or one-to-one interviews"
+  },
+  {
+   "claim": "In a workshop the group can validate the map as it is drawn and settle disagreements on the spot.",
+   "source": "articles/architecture-practice/requirements-gathering.md",
+   "evidence": "validate the map as it is drawn and settle disagreements on the spot"
+  },
+  {
+   "claim": "The end-to-end process owner chairs the workshop and resolves disputes.",
+   "source": "articles/architecture-practice/requirements-gathering.md",
+   "evidence": "The end-to-end process owner chairs and resolves disputes"
+  },
+  {
+   "claim": "A process workshop loses most of its value if anyone from input to outcome is absent.",
+   "source": "articles/architecture-practice/requirements-gathering.md",
+   "evidence": "loses most of its value if anyone from input to outcome is absent"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/requirements-gathering.md",
+   "id": "kt:requirements-gathering",
+   "title": "Requirements Gathering",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a28879490db2d88f06365942ec5b21b2c34f4c21"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

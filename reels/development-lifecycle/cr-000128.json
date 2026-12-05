@@ -1,0 +1,161 @@
+{
+ "id": "cr-000128",
+ "title": "Where the truth lives when five teams ship",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "With several teams shipping in parallel, I'd go package-based for independent releases, and plan how to carve the org.",
+ "backdrop": "forest",
+ "cast": [
+  "juno",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno: five teams at once. Where does your truth live?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Org-based: production holds the truth, and every project waits for one shared release.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ORG VS PACKAGE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Package-based: the repository holds the truth, and teams release independently.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "drop"
+    },
+    {
+     "id": "tree",
+     "x": 86
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: the price is carving the org into packages; with parallel teams, it pays.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the org-based model the production org is the authoritative record of all code and customisation.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "the production org is the authoritative record of all code and customisation"
+  },
+  {
+   "claim": "In the org-based model every project waits for one shared release.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "every project waits for one shared release"
+  },
+  {
+   "claim": "In the package-based model the source control repository becomes the source of truth.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "the source control repository becomes the source of truth"
+  },
+  {
+   "claim": "As several teams ship in parallel, the package-based model pays off with independent releases, at the price of planning how to carve the org into packages.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "independent releases, at the price of planning how to carve the org into packages"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/application-lifecycle-management.md",
+   "id": "kt:application-lifecycle-management",
+   "title": "Application Lifecycle Management",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "2a48e1af828a9b147034e9b12c8bc6b6500671b7"
+  }
+ ],
+ "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}
