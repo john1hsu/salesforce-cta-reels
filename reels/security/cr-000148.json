@@ -1,0 +1,155 @@
+{
+ "id": "cr-000148",
+ "title": "An integration app with full scope",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I give integration connected apps minimum scopes and IP restrictions, because a token is a standing credential.",
+ "backdrop": "city-night",
+ "cast": [
+  "bolt",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt, the new integration, asks for full scope. Dex says sure, why not.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: FULL SCOPE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Its token is now a standing credential with the integration user's full reach.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "float",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    },
+    {
+     "id": "chest",
+     "x": 86
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie trims it: minimum scopes, and IP restrictions on the connected app.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 34,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: MIN SCOPE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And API Enabled goes only through permission sets.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 66,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A connected app's token is effectively a standing credential with the integration user's full reach.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "token is effectively a standing credential with the integration user's full reach"
+  },
+  {
+   "claim": "Keep connected app scopes to the minimum.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "keep connected app scopes to the minimum"
+  },
+  {
+   "claim": "Enforce IP restrictions on the connected app.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "enforce IP restrictions on the connected app"
+  },
+  {
+   "claim": "Grant API Enabled only through permission sets.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "grant API Enabled only through permission sets"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/data-breach-risk.md",
+   "id": "kt:data-breach-risk",
+   "title": "Data Breach Risk",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "3e24baf5a8744603eed47cc5d1ba908d80b8d483"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "cr-000149",
+ "title": "Centralized or federated Center of Excellence",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I match the CoE model to the org strategy: centralized for a single org, federated for multi-org or multi-region estates.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Who governs Salesforce: one central team, or each business unit?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie matches the org strategy. Single org? Centralized, with a veto on poor designs.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 58,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "stop",
+     "x": 84
+    }
+   ],
+   "sign": "CENTRAL VS FED",
+   "sfx": "coin"
+  },
+  {
+   "say": "Many orgs or regions? Federated: units keep control, the CoE advises.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 30,
+     "y": 18,
+     "anim": "bob"
+    },
+    {
+     "id": "cloud",
+     "x": 70,
+     "y": 22,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Wildly different units, like B2B and B2C? Hybrid: central standards, local enforcement.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The CoE model has to match the org strategy.",
+   "source": "articles/architecture-practice/salesforce-center-of-excellence.md",
+   "evidence": "The model also has to match the org strategy"
+  },
+  {
+   "claim": "A centralized CoE controls all Salesforce work, can veto poor designs and suits single-org environments.",
+   "source": "articles/architecture-practice/salesforce-center-of-excellence.md",
+   "evidence": "can veto poor designs; suits single-org environments"
+  },
+  {
+   "claim": "In a federated model business units keep control and the CoE advises; it suits multi-org or multi-region estates.",
+   "source": "articles/architecture-practice/salesforce-center-of-excellence.md",
+   "evidence": "business units keep control and the CoE advises; suits multi-org or multi-region estates"
+  },
+  {
+   "claim": "In a hybrid model the CoE sets standards centrally and groups enforce them; it suits units with very different needs such as B2B and B2C.",
+   "source": "articles/architecture-practice/salesforce-center-of-excellence.md",
+   "evidence": "groups enforce them; suits units with very different needs, such as B2B and B2C"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-center-of-excellence.md",
+   "id": "kt:salesforce-center-of-excellence",
+   "title": "Salesforce Center of Excellence",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "fb91eeda88f9fbc8692e2ad2934b340a44e47123"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

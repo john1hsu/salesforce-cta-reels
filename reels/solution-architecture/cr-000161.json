@@ -1,0 +1,158 @@
+{
+ "id": "cr-000161",
+ "title": "Email address as the Marketing Cloud contact key",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I key Marketing Cloud contacts on the CRM Lead or Contact ID, not email, so the key is stable and tied to no channel.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny keys every Marketing Cloud contact on email address. Simple!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 80,
+     "y": 34
+    }
+   ],
+   "sign": "TRAP: EMAIL AS KEY",
+   "sfx": "blip"
+  },
+  {
+   "say": "But keying on email stops a family sharing one inbox from being separate records.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "emote": "?"
+    },
+    {
+     "id": "ada",
+     "x": 50
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 22,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: choose a contact key that belongs to no single channel and won't change.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 64
+    }
+   ],
+   "sign": "FIX: CRM ID KEY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "With Marketing Cloud Connect, that's the CRM Lead or Contact ID.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Keying on Subscriber Key rather than email address lets one address belong to several records, such as a family sharing an inbox.",
+   "source": "articles/clouds-and-products/contact-builder.md",
+   "evidence": "Keying on Subscriber Key rather than email address lets one address belong to several records"
+  },
+  {
+   "claim": "Choose a contact key value unrelated to any single channel.",
+   "source": "articles/clouds-and-products/contact-builder.md",
+   "evidence": "use a value unrelated to any single channel"
+  },
+  {
+   "claim": "Choose a contact key value that won't change as the customer behaves.",
+   "source": "articles/clouds-and-products/contact-builder.md",
+   "evidence": "use a value that won't change as the customer behaves"
+  },
+  {
+   "claim": "With Marketing Cloud Connect, Trailhead recommends the CRM Lead or Contact ID as the contact key.",
+   "source": "articles/clouds-and-products/contact-builder.md",
+   "evidence": "With Marketing Cloud Connect it recommends the CRM Lead or Contact ID"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/contact-builder.md",
+   "id": "kt:contact-builder",
+   "title": "Contact Builder",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "5ad58c6b19c9a1c88743e53ca42b7014823bb07c"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

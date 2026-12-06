@@ -1,0 +1,151 @@
+{
+ "id": "cr-000155",
+ "title": "SFRA or headless storefront",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I pick SFRA or headless by team maturity: SFRA is fastest to market, headless means owning front-end security and DevOps.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a new online store. SFRA, or the headless Composable Storefront?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: it's team maturity, not company size.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 60,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SFRA VS HEADLESS",
+   "sfx": "coin"
+  },
+  {
+   "say": "SFRA cartridges cover front and back end, the fastest route to market.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 66,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Headless gives a React front end, but you own its security, DevOps, hosting and compliance.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "gus",
+     "x": 74,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 30
+    },
+    {
+     "id": "server",
+     "x": 60
+    }
+   ],
+   "sfx": "boing"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead frames the SFRA versus headless choice as one of team maturity rather than company size.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "frames the choice as one of team maturity rather than company size"
+  },
+  {
+   "claim": "With SFRA, cartridges supply both front-end and back-end behaviour, so it is the fastest route to market.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "supply both front-end and back-end behaviour, so it is the fastest route to market"
+  },
+  {
+   "claim": "With headless, the merchant owns the front end and must staff security, DevOps, hosting and compliance.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "the merchant owns the front end and must staff security, DevOps, hosting and compliance"
+  },
+  {
+   "claim": "Composable Storefront suits merchants who want a React front end.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "who want a React front end"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/composable-storefront.md",
+   "id": "kt:composable-storefront",
+   "title": "Composable Storefront",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "119d91f5a5ec4f89ebc88941bfc81713f73803e8"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

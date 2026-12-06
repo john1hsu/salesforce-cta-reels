@@ -1,0 +1,160 @@
+{
+ "id": "cr-000160",
+ "title": "A non-unique external ID as the upsert key",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I make each upsert key a unique, case-insensitive external ID, so the integration needs no View All Data.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex makes a plain external ID for the nightly sync. Unique? Why bother.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 82
+    }
+   ],
+   "sign": "TRAP: NOT UNIQUE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Two records share a key, so that row fails. Upsert on it also needs View All Data.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: mark the external ID unique, treating values case-insensitively.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: UNIQUE ID",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Matching then ignores case, and no extra permission is needed.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 44,
+     "y": 38
+    },
+    {
+     "id": "lock",
+     "x": 56,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In an upsert, more than one match is an error for that record, which is neither inserted nor updated.",
+   "source": "articles/data-model/upsert.md",
+   "evidence": "more than one match is an error for that record"
+  },
+  {
+   "claim": "Upserting on a non-unique external ID requires View All Data.",
+   "source": "articles/data-model/upsert.md",
+   "evidence": "a non-unique one requires View All Data"
+  },
+  {
+   "claim": "A unique external ID needs no extra permission.",
+   "source": "articles/data-model/upsert.md",
+   "evidence": "A unique external ID needs no extra permission"
+  },
+  {
+   "claim": "Upsert matching is case-sensitive unless the field is Unique and treats values as duplicates regardless of case.",
+   "source": "articles/data-model/upsert.md",
+   "evidence": "unless the field is Unique and set to treat values as duplicates regardless of case"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/upsert.md",
+   "id": "kt:upsert",
+   "title": "Upsert",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "3fd62a60eea7eca1be20734db46364739b122d4a"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

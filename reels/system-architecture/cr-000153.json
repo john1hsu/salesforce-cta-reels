@@ -1,0 +1,161 @@
+{
+ "id": "cr-000153",
+ "title": "Why bulkify on a shared platform",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Governor limits keep runaway code from monopolizing a shared platform and can't be caught, so I design set-based.",
+ "backdrop": "server-room",
+ "cast": [
+  "juno",
+  "archie",
+  "gus",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: why bulkify everything? Couldn't each record run on its own?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: we share the platform. Limits stop runaway code hogging shared resources.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 60
+    },
+    {
+     "id": "server",
+     "x": 76
+    },
+    {
+     "id": "server",
+     "x": 92
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus adds: a synchronous transaction gets one hundred queries, and a blown limit can't be caught.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 48
+    }
+   ],
+   "sign": "SOQL: 100",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "So Archie designs set-based, not row by row.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The runtime enforces limits so that runaway code can't monopolize shared resources.",
+   "source": "articles/platform-architecture/multitenancy.md",
+   "evidence": "so that runaway code can't monopolize shared resources"
+  },
+  {
+   "claim": "Exceeding a governor limit throws an exception that can't be handled.",
+   "source": "articles/platform-architecture/multitenancy.md",
+   "evidence": "exceeding a limit throws an exception that can't be handled"
+  },
+  {
+   "claim": "A synchronous transaction gets 100 SOQL queries.",
+   "source": "articles/platform-architecture/multitenancy.md",
+   "evidence": "a synchronous transaction gets 100 SOQL queries"
+  },
+  {
+   "claim": "Limits push developers toward set-based patterns rather than row-by-row loops.",
+   "source": "articles/platform-architecture/multitenancy.md",
+   "evidence": "Limits push developers toward set-based patterns"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/multitenancy.md",
+   "id": "kt:multitenancy",
+   "title": "Multitenancy",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "ef21718d84575e6f8cea665a527acfa88c07b663"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

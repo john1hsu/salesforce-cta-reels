@@ -1,0 +1,150 @@
+{
+ "id": "cr-000152",
+ "title": "Keeping the Technical Architect credential current",
+ "style": "fact",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "After the board I keep CTA current yearly with the Platform App Builder, Platform Developer and Architect badges.",
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Archie reaches the summit with a shiny credential. Now, how does he keep it?",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 66,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Every certification needs one maintenance badge a year, done on Trailhead.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Technical Architect stacks three: Platform App Builder, Platform Developer and Architect.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "coin",
+     "x": 64,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "coin",
+     "x": 78,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "CTA: 3 BADGES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Miss the deadline, and the certification expires.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 66,
+     "y": 32,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Every certification needs one maintenance badge per year, completed on Trailhead.",
+   "source": "articles/architecture-practice/salesforce-certification-program.md",
+   "evidence": "one maintenance badge per year"
+  },
+  {
+   "claim": "Technical Architect needs the Platform App Builder, Platform Developer and Architect maintenance badges.",
+   "source": "articles/architecture-practice/salesforce-certification-program.md",
+   "evidence": "Technical Architect each need the Platform App Builder, Platform Developer and Architect badges"
+  },
+  {
+   "claim": "A missed maintenance deadline expires the certification.",
+   "source": "articles/architecture-practice/salesforce-certification-program.md",
+   "evidence": "A missed deadline expires the certification"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-certification-program.md",
+   "id": "kt:salesforce-certification-program",
+   "title": "Salesforce Certification Program",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "37b81e9d802df45effeaff8a80229f424fbe5487"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

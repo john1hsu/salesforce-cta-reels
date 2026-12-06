@@ -1,0 +1,145 @@
+{
+ "id": "cr-000158",
+ "title": "Named credential or remote site setting",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I default to named credentials to keep endpoint and auth out of code; a remote site only allowlists the destination.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex registers a remote site, then hand-builds auth headers in Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "computer",
+     "x": 82
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: a remote site only allowlists the destination. It authenticates nothing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 60,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NC VS REMOTE SITE",
+   "sfx": "coin"
+  },
+  {
+   "say": "A named credential keeps endpoint and auth outside code, and each org sets its own endpoint.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Remote sites still fit simple, unauthenticated endpoints and legacy code.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 66
+    }
+   ],
+   "sfx": "whoosh"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A remote site entry only authorizes the destination; Apex must still build any credentials itself.",
+   "source": "articles/integration/remote-site-settings.md",
+   "evidence": "A remote site entry only authorizes the destination"
+  },
+  {
+   "claim": "Named credentials keep the endpoint and authentication outside the code.",
+   "source": "articles/integration/remote-site-settings.md",
+   "evidence": "they keep the endpoint and authentication outside the code"
+  },
+  {
+   "claim": "Each org can hold a same-named credential pointing at its own endpoint.",
+   "source": "articles/integration/remote-site-settings.md",
+   "evidence": "each org can hold a same-named credential pointing at its own endpoint"
+  },
+  {
+   "claim": "Remote Site Settings remains appropriate for simple or unauthenticated endpoints and legacy code that builds full URLs.",
+   "source": "articles/integration/remote-site-settings.md",
+   "evidence": "appropriate for simple or unauthenticated endpoints, for legacy code that builds full URLs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/remote-site-settings.md",
+   "id": "kt:remote-site-settings",
+   "title": "Remote Site Settings",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "75441c96155e900a95d2243c9d180ad593bccc4e"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

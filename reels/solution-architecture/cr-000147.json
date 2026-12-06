@@ -1,0 +1,151 @@
+{
+ "id": "cr-000147",
+ "title": "Filter in Get Records or with Collection Filter",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I filter in Get Records when criteria are known at query time, and use Collection Filter when they arrive later.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex has fetched the cases. Where should the filtering happen?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 66
+    },
+    {
+     "id": "bucket",
+     "x": 84
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Criteria known at query time? Filter, sort and limit in Get Records.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 60,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GET VS FILTER",
+   "sfx": "coin"
+  },
+  {
+   "say": "But if the criteria only show up later, say from a screen, use Collection Filter.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No extra query, and no loop full of assignments.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 38
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If the criteria are known when the data is fetched, do the filtering, sorting and limiting in Get Records.",
+   "source": "articles/automation/collection-filter-and-sort.md",
+   "evidence": "do the filtering, sorting and limiting in Get Records"
+  },
+  {
+   "claim": "Use Collection Filter and Sort when the criteria only become known later in the flow, such as from screen input.",
+   "source": "articles/automation/collection-filter-and-sort.md",
+   "evidence": "Use these elements when the criteria only become known later in the flow"
+  },
+  {
+   "claim": "The criteria can come later from a Decision or from screen input.",
+   "source": "articles/automation/collection-filter-and-sort.md",
+   "evidence": "for example from a Decision or from screen input"
+  },
+  {
+   "claim": "These elements narrow an existing collection without another query or a loop.",
+   "source": "articles/automation/collection-filter-and-sort.md",
+   "evidence": "narrow an existing collection without another query or a loop"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/collection-filter-and-sort.md",
+   "id": "kt:collection-filter-and-sort",
+   "title": "Collection Filter and Collection Sort Elements",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "f65ae5df7d07ec1a0df727680817c98d76deeac0"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

@@ -1,0 +1,156 @@
+{
+ "id": "cr-000156",
+ "title": "Data residency does not mean nothing leaves",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "public-sector-and-compliance"
+ ],
+ "board_line": "Residency means data at rest in-country, not that nothing leaves, so I check each service's sub-processor documentation.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt",
+  "ada"
+ ],
+ "myth": "Picking a Hyperforce country means no customer data ever leaves it.",
+ "beats": [
+  {
+   "say": "Penny picks a Hyperforce country and relaxes. Nothing will ever leave, right?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "float",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 66,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: NONE LEAVES",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: residency means customer data stored at rest in that country.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Some may still be accessed abroad for support, and your own integrations can move it.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So check each service's sub-processor documentation before promising anything.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 54,
+     "y": 32,
+     "anim": "pulse"
+    },
+    {
+     "id": "scroll",
+     "x": 74,
+     "y": 36
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Local storage means customer data held at rest in the org's country.",
+   "source": "articles/public-sector-and-compliance/data-residency.md",
+   "evidence": "customer data held at rest in the org's country"
+  },
+  {
+   "claim": "Even on Hyperforce, some customer data may be stored or accessed outside the country for support.",
+   "source": "articles/public-sector-and-compliance/data-residency.md",
+   "evidence": "some customer data may be stored or accessed outside the country for support"
+  },
+  {
+   "claim": "Salesforce does not stop customers moving their own data, for example through integrations.",
+   "source": "articles/public-sector-and-compliance/data-residency.md",
+   "evidence": "Salesforce also doesn't stop customers from moving their own data"
+  },
+  {
+   "claim": "Before committing, check the Infrastructure and Sub-processors documentation for every service in scope.",
+   "source": "articles/public-sector-and-compliance/data-residency.md",
+   "evidence": "check the I&S documentation for every service in scope"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/data-residency.md",
+   "id": "kt:data-residency",
+   "title": "Data Residency",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "6f5b6bd27b20b7f7bccb8dc333d2c003dce3132e"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

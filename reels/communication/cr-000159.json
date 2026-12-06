@@ -1,0 +1,147 @@
+{
+ "id": "cr-000159",
+ "title": "Making guiding principles enforceable",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I enforce guiding principles with a checkpoint in design, approval, reviews and release, each with an owner and review date.",
+ "backdrop": "office",
+ "cast": [
+  "juno",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: lovely guiding principles. But how do you make anyone follow them?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: a principle checkpoint, added to design, approval, architecture reviews and release.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 62
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Each principle gets an owner, a version, a status and a review date.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Juno writes a note. A good one, this time.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 34
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Guiding principles become enforceable by adding a principle checkpoint to existing governance steps.",
+   "source": "articles/architecture-practice/salesforce-governance.md",
+   "evidence": "adding a principle checkpoint to existing governance steps"
+  },
+  {
+   "claim": "The checkpoints are solution design, solution approval, architecture reviews and change management before release.",
+   "source": "articles/architecture-practice/salesforce-governance.md",
+   "evidence": "solution design, solution approval, architecture reviews, and change management before a release is approved"
+  },
+  {
+   "claim": "Principles should carry an owner, version, status and review date.",
+   "source": "articles/architecture-practice/salesforce-governance.md",
+   "evidence": "Principles should carry an owner, version, status (Draft, Final or Retired) and review date"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-governance.md",
+   "id": "kt:salesforce-governance",
+   "title": "Salesforce Governance",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "73d694b30d699076edacfbac2eee68dce7b2b82f"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

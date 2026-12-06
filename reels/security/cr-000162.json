@@ -1,0 +1,161 @@
+{
+ "id": "cr-000162",
+ "title": "Bring Your Own Key or Cache-Only Keys",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "public-sector-and-compliance"
+ ],
+ "board_line": "BYOK gives revocable control of key material; Cache-Only Keys keep it external but make our key service an org dependency.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "gus",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's customer must hold its own keys.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bring Your Own Key: generate key material outside Salesforce, revoke its access on demand.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 58,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 84,
+     "y": 36
+    }
+   ],
+   "sign": "BYOK VS CACHE-ONLY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Cache-Only Keys live in your own key service. Field encryption only.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 62
+    },
+    {
+     "id": "lock",
+     "x": 80,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "The catch: refetches at least every seventy-two hours. Your key service becomes a dependency.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "72 HOURS",
+   "fx": "alarm",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bring Your Own Key lets the customer generate key material outside Salesforce and revoke Salesforce's access on demand.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "generate key material outside Salesforce and revoke Salesforce's access on demand"
+  },
+  {
+   "claim": "Cache-Only Keys keep the data encryption key in a customer-run key service.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "Cache-Only Keys keep the data encryption key in a customer-run key service"
+  },
+  {
+   "claim": "Cache-Only Keys apply to field-level encryption only, not Database Encryption.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "they apply to field-level encryption only, not Database Encryption"
+  },
+  {
+   "claim": "Cache-Only Keys are re-fetched after cache flushes at least every 72 hours, so the customer's key service becomes an org dependency.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "at least every 72 hours, so the customer's key service becomes a dependency"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "id": "kt:data-sovereignty",
+   "title": "Data Sovereignty",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "432ac81c0da236bb3ca3abb7bd34cf6f63d1def4"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "cr-000157",
+ "title": "Flow trigger order one does not jump the queue",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Flow trigger order only ranks flows against each other; it never moves an after-save flow ahead of a before trigger.",
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Giving an after-save flow trigger order 1 makes it run before everything else in the save.",
+ "beats": [
+  {
+   "say": "Dex gives his after-save flow trigger order one. Now it runs first!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 64,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: ORDER 1 WINS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: that number, one to two thousand, only ranks flows against each other.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "It never moves a flow across the platform sequence. No after-save flow beats a before trigger.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Administrators can assign a trigger order from 1 to 2,000 to before-save or after-save flows on the same object.",
+   "source": "articles/platform-architecture/order-of-execution.md",
+   "evidence": "trigger order from 1 to 2,000 to before-save or after-save flows"
+  },
+  {
+   "claim": "A trigger order never moves a flow across the platform sequence.",
+   "source": "articles/platform-architecture/order-of-execution.md",
+   "evidence": "A trigger order never moves a flow across the platform sequence"
+  },
+  {
+   "claim": "An after-save flow cannot run ahead of a before trigger.",
+   "source": "articles/platform-architecture/order-of-execution.md",
+   "evidence": "an after-save flow cannot run ahead of a before trigger"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/order-of-execution.md",
+   "id": "kt:order-of-execution",
+   "title": "Order of Execution",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "a753a212ed1580d3eaddc63c30d1033949d8833c"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

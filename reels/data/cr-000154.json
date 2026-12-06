@@ -1,0 +1,154 @@
+{
+ "id": "cr-000154",
+ "title": "A custom master over standard Accounts",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "A standard object can't be the detail of a custom master, so I use a lookup and accept no cascade delete or sharing.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a custom Franchise object as master-detail parent of Accounts.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50
+    }
+   ],
+   "sign": "TRAP: STD CHILD",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. A standard object can't be the detail when the master is custom.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, a lookup from Account to Franchise.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 64
+    }
+   ],
+   "sign": "INSTEAD: LOOKUP",
+   "sfx": "powerup"
+  },
+  {
+   "say": "But a lookup has no effect on deletion or sharing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "..."
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 44,
+     "y": 38
+    },
+    {
+     "id": "lock",
+     "x": 56,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A standard object cannot be on the detail side of a master-detail relationship whose master is a custom object.",
+   "source": "articles/data-model/standard-objects.md",
+   "evidence": "detail side of a master-detail relationship whose master is a custom object"
+  },
+  {
+   "claim": "A custom parent that must own Accounts or Cases has to use a lookup instead.",
+   "source": "articles/data-model/standard-objects.md",
+   "evidence": "a custom parent that must own Accounts or Cases has to use a lookup instead"
+  },
+  {
+   "claim": "A lookup has no effect on deletion or security.",
+   "source": "articles/data-model/standard-objects.md",
+   "evidence": "a lookup has no effect on deletion or security"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/standard-objects.md",
+   "id": "kt:standard-objects",
+   "title": "Standard Objects",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "430d3f4ae4b78b1962a23167de44c4109a2a499e"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

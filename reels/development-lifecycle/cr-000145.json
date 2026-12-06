@@ -1,0 +1,160 @@
+{
+ "id": "cr-000145",
+ "title": "Agile or waterfall depends on what you know",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd pick agile when little is known at the start: it suits feedback-driven, risky work and funds in phases.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "juno",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a product nobody has built before. Agile or waterfall?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie says it depends, and names on what: how much is known at the start.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Feedback, risk and invention point to agile.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 55,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "rocket",
+     "x": 84,
+     "anim": "rise"
+    }
+   ],
+   "sign": "AGILE VS WATERFALL",
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bonus: funding arrives in phases, so the team can course correct while budget remains.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "calendar",
+     "x": 86,
+     "y": 36
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choosing agile or waterfall depends on how much is known at the start.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "the choice depends on how much is known at the start"
+  },
+  {
+   "claim": "Agile fits work driven by feedback, risk and innovation.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "agile fits work driven by feedback, risk and innovation"
+  },
+  {
+   "claim": "Agile releases funding in phases so the team can learn and course-correct while budget remains.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "releases funding in phases so the team can learn and course-correct while budget remains"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/agile-delivery.md",
+   "id": "kt:agile-delivery",
+   "title": "Agile Delivery",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "569390f21c8dd248dc804a57707fb2da4ba2ad95"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

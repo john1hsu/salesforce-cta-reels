@@ -1,0 +1,147 @@
+{
+ "id": "cr-000151",
+ "title": "Budgeting streaming clients per event type",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I size one shared CometD client budget, because the concurrent-client cap spans every channel and event type.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex keeps the old PushTopic listeners, adds change event subscribers, and sizes each pool separately.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62
+    },
+    {
+     "id": "computer",
+     "x": 82
+    }
+   ],
+   "sign": "TRAP: 3 BUDGETS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. The concurrent client cap counts subscribers across every channel and event type.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Enterprise gets one thousand clients, Performance and Unlimited two thousand. Total.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 34,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "1,000 / 2,000",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie's fix: one shared connection budget for the whole estate.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: ONE BUDGET",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The concurrent-client cap counts subscribers across all channels and all event types.",
+   "source": "articles/integration/pushtopic-streaming-allocations.md",
+   "evidence": "The concurrent-client cap counts subscribers across all channels and all event types"
+  },
+  {
+   "claim": "Concurrent CometD clients across all channels and event types: 2,000 for Performance and Unlimited, 1,000 for Enterprise.",
+   "source": "articles/integration/pushtopic-streaming-allocations.md",
+   "evidence": "Concurrent CometD clients, all channels and event types 2,000 1,000"
+  },
+  {
+   "claim": "A CometD estate shares one connection budget with any platform-event or change-event clients.",
+   "source": "articles/integration/pushtopic-streaming-allocations.md",
+   "evidence": "a CometD estate shares one connection budget with any platform-event or change-event clients"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/pushtopic-streaming-allocations.md",
+   "id": "kt:pushtopic-streaming-allocations",
+   "title": "PushTopic Streaming Allocations",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "d426aae01f311636d2ed2ca25c1b28b394c69464"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

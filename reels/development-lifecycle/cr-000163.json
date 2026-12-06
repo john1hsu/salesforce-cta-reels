@@ -1,0 +1,151 @@
+{
+ "id": "cr-000163",
+ "title": "Custom permission or custom metadata as a flag",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I flag per-user pilots with custom permissions and org-wide switches with custom metadata, then delete flags once live.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex ships unfinished work dark. What flips it on?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "float",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 66,
+     "anim": "rise"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Per user, like a pilot group? A custom permission, granted through a permission set.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 58,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 84,
+     "y": 36
+    }
+   ],
+   "sign": "PERM VS METADATA",
+   "sfx": "coin"
+  },
+  {
+   "say": "Org-wide? A custom metadata record, which deploys right along with the code.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "And once it's fully live, Ada deletes the check and the permission.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 64
+    },
+    {
+     "id": "coffee",
+     "x": 44,
+     "y": 38
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Teams build flags mainly from custom permissions for per-user switches and custom metadata type records for org-wide configuration.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "custom permissions for per-user switches and custom metadata type records for org-wide configuration"
+  },
+  {
+   "claim": "Turning a feature on for a pilot group is just assigning a permission set.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "Turning the feature on for a pilot group is then just assigning a permission set"
+  },
+  {
+   "claim": "A custom metadata flag record travels with the code in packages, change sets or the Metadata API.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "a flag record travels with the code in packages, change sets or the Metadata API"
+  },
+  {
+   "claim": "Once a feature is fully live, delete the check and the permission.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "delete the check and the permission once the feature is fully live"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/feature-flags.md",
+   "id": "kt:feature-flags",
+   "title": "Feature Flags",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "dc76809c1c9ece9d0cec2a9449cd59bed94f1c27"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

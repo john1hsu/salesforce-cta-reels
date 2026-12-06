@@ -1,0 +1,146 @@
+{
+ "id": "cr-000150",
+ "title": "Why clicks-only changes need version control",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Layouts, permissions and automation are metadata, so I give them the same version control, review and testing as Apex.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your admins only click. Why put layouts and permissions through version control?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: because layouts, permissions and automation are all metadata. Configuration is code.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 60
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "A production click takes effect immediately.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 66
+    },
+    {
+     "id": "flame",
+     "x": 82
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "So clicks get the same version control, review and testing as Apex.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Layouts, permissions and automation are all metadata.",
+   "source": "articles/platform-architecture/metadata-driven-architecture.md",
+   "evidence": "layouts, permissions and automation are all metadata"
+  },
+  {
+   "claim": "Configuration metadata needs the same version control, review and testing as Apex.",
+   "source": "articles/platform-architecture/metadata-driven-architecture.md",
+   "evidence": "they need the same version control, review and testing as Apex"
+  },
+  {
+   "claim": "Because metadata is served as soon as it is created, a production change takes effect immediately.",
+   "source": "articles/platform-architecture/metadata-driven-architecture.md",
+   "evidence": "a production change takes effect immediately"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/metadata-driven-architecture.md",
+   "id": "kt:metadata-driven-architecture",
+   "title": "Metadata-Driven Architecture",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "fcde4a3f42a701ec566ee7f2112e1d1c8659c70c"
+  }
+ ],
+ "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}
