@@ -1,0 +1,160 @@
+{
+ "id": "cr-000176",
+ "title": "Unversioned design document in a scope dispute",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd version-stamp the design and get customer sign-off before build, then route every later change through a change order.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Mid build, Penny insists the portal was always in scope.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "anger"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 32
+    }
+   ],
+   "speaker": "penny",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie's design document has no version and no sign-off. Nobody can settle it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 32,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: UNVERSIONED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Fix: version stamp it and get customer sign-off before build.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "anim": "grow"
+    },
+    {
+     "id": "key",
+     "x": 76,
+     "y": 30
+    }
+   ],
+   "speaker": "ada",
+   "sign": "FIX: VERSION IT",
+   "sfx": "coin"
+  },
+  {
+   "say": "After that, every change goes through a change order, against one official baseline.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An unversioned document can't settle scope disputes.",
+   "source": "articles/architecture-practice/solution-design-document.md",
+   "evidence": "An unversioned document can't settle scope disputes"
+  },
+  {
+   "claim": "Before build starts, the documents get a date and version stamp, and the customer signs off on them.",
+   "source": "articles/architecture-practice/solution-design-document.md",
+   "evidence": "Before build starts, the documents get a date and version stamp"
+  },
+  {
+   "claim": "Every later change is routed through a change order.",
+   "source": "articles/architecture-practice/solution-design-document.md",
+   "evidence": "route every later change through a change order"
+  },
+  {
+   "claim": "Version stamping keeps everyone working from the official baseline.",
+   "source": "articles/architecture-practice/solution-design-document.md",
+   "evidence": "Version stamping keeps everyone working from the official baseline"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/solution-design-document.md",
+   "id": "kt:solution-design-document",
+   "title": "Solution Design Document",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "30891eadd6edc49dedbc3cf4286132cb70dffcaa"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "cr-000170",
+ "title": "Context Service or SOQL in every step",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I'd use Context Service when an Industries engine needs a cached slice of related records; one-off logic stays in Flow or Apex.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "An Industries engine prices a quote. Every step needs the same related records.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex hand writes SOQL in each step. Query, query, query.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 62
+    },
+    {
+     "id": "database",
+     "x": 74
+    },
+    {
+     "id": "database",
+     "x": 86
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie maps them once in a context definition; later steps read the cached instance.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 62,
+     "anim": "grow"
+    }
+   ],
+   "sign": "CONTEXT VS SOQL",
+   "sfx": "powerup"
+  },
+  {
+   "say": "One-off logic outside the engines? Plain Flow or Apex stays simpler.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use Context Service when an Industries engine needs a curated, cached slice of related records.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "Use Context Service when an Industries engine needs a curated, cached slice of related records"
+  },
+  {
+   "claim": "Don't hand-build SOQL inside every step.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "Don't hand-build SOQL inside every step"
+  },
+  {
+   "claim": "Later steps read from the context instance instead of querying the database again.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "later steps read from it instead of querying the database again"
+  },
+  {
+   "claim": "For one-off record logic outside the Industries engines, ordinary Flow or Apex queries remain simpler.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "For one-off record logic outside the Industries engines, ordinary Flow or Apex queries remain simpler"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/context-service.md",
+   "id": "kt:context-service",
+   "title": "Context Service",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "6ef7ea14e5b51b02d14fa576a5f0849a9dd3af52"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "cr-000179",
+ "title": "Agent API or Models API for an outside app",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd use the Agent API when the agent lives outside Salesforce's channels, and the Models API for a single model call.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the agent inside her own mobile app.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: an agent outside Salesforce's channels? The Agent API.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Just one model call, no reasoning or actions? The Models API is simpler.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 62,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "AGENT VS MODELS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Mind the one hundred twenty second timeout, or calls fail with HTTP five hundred.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TIMEOUT: 120 S",
+   "fx": "alarm",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose the Agent API when an agent has to live outside Salesforce's own channels.",
+   "source": "articles/data-cloud-and-ai/agent-api.md",
+   "evidence": "Choose the Agent API when an agent has to live outside Salesforce's own channels"
+  },
+  {
+   "claim": "For a single model call with no agent reasoning, topics or actions, the lower-level Models API is the simpler fit.",
+   "source": "articles/data-cloud-and-ai/agent-api.md",
+   "evidence": "with no agent reasoning, topics or actions, the lower-level Models API is the simpler fit"
+  },
+  {
+   "claim": "A call running longer than the API's 120-second timeout fails with HTTP 500.",
+   "source": "articles/data-cloud-and-ai/agent-api.md",
+   "evidence": "A call that runs longer than the API's 120-second timeout fails with HTTP 500"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agent-api.md",
+   "id": "kt:agent-api",
+   "title": "Agent API",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "434d8eda714feff24e0537894b6d526bbc257742"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

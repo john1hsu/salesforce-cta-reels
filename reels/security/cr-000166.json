@@ -1,0 +1,165 @@
+{
+ "id": "cr-000166",
+ "title": "Why one integration user per external app",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd give each external app its own dedicated integration user, for clean access control and auditability.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: three external systems, three integration users. Why not share one?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: Salesforce recommends a dedicated integration user for each external application.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 44,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 52,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 60,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "That keeps access control and the audit trail separate per app.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "anim": "pulse"
+    },
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 30
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Each still needs API Enabled, and calls authenticate, normally through OAuth.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce recommends giving each external application its own dedicated integration user for access control and auditability.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "giving each external application its own dedicated integration user for access control and auditability"
+  },
+  {
+   "claim": "API access requires a user with the API Enabled permission.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "a user with the API Enabled permission"
+  },
+  {
+   "claim": "Every call except the SOAP login call must be authenticated, normally with an OAuth flow.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "must be authenticated, normally with an OAuth flow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/salesforce-apis.md",
+   "id": "kt:salesforce-apis",
+   "title": "Salesforce APIs",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "8916e92feff1d5269bd5032fc2877a7f98ac6bdd"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

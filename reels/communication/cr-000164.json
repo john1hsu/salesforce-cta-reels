@@ -1,0 +1,152 @@
+{
+ "id": "cr-000164",
+ "title": "Process map with forty boxes on one screen",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd keep each process map to eight to ten activity boxes and push the detail into drill-down levels.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny unrolls her process map. Just a quick one, she says.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Forty boxes on one screen. Crammed maps stop being readable.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "TRAP: 40 BOXES",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: eight to ten activity boxes per diagram, no more.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 40
+    }
+   ],
+   "sign": "FIX: 8-10 BOXES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Detail goes into drill downs. Executives read the top level, process owners the levels beneath.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Maps that cram too many boxes onto one screen stop being readable.",
+   "source": "articles/architecture-practice/business-process-mapping.md",
+   "evidence": "maps that cram too many boxes onto one screen stop being readable"
+  },
+  {
+   "claim": "A UPN principle is to keep each diagram to no more than 8 to 10 activity boxes.",
+   "source": "articles/architecture-practice/business-process-mapping.md",
+   "evidence": "keep each diagram to no more than 8–10 activity boxes"
+  },
+  {
+   "claim": "Detail should be pushed into drill-downs.",
+   "source": "articles/architecture-practice/business-process-mapping.md",
+   "evidence": "push detail into drill-downs"
+  },
+  {
+   "claim": "In the hierarchy an executive reads the top level while process owners work in the detailed levels beneath.",
+   "source": "articles/architecture-practice/business-process-mapping.md",
+   "evidence": "an executive can read the top level while process owners and admins work"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-process-mapping.md",
+   "id": "kt:business-process-mapping",
+   "title": "Business Process Mapping",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "b46e73871475a03f7410b4d9c5e008e4cfcc80fa"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

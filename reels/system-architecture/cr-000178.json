@@ -1,0 +1,147 @@
+{
+ "id": "cr-000178",
+ "title": "Hard-coding the instance host in an integration",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd point integrations at the My Domain URL, never an instance host, because an org's instance is not permanent.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex hard-codes the instance host into his integration.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 68
+    }
+   ],
+   "sign": "TRAP: HARD-CODED",
+   "sfx": "blip"
+  },
+  {
+   "say": "But instances change. Salesforce creates new cells and refreshes existing ones in place.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "speaker": "archie",
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "After a refresh, Dex's calls knock on an empty door.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 64
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Ada's fix: use the My Domain URL. It routes to wherever the org lives now.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: MY DOMAIN",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce creates new cells and refreshes existing ones in place.",
+   "source": "articles/platform-architecture/pod-and-instance-architecture.md",
+   "evidence": "Salesforce creates new cells and refreshes existing ones in place"
+  },
+  {
+   "claim": "An org's instance is not permanent.",
+   "source": "articles/platform-architecture/pod-and-instance-architecture.md",
+   "evidence": "an org's instance is not permanent"
+  },
+  {
+   "claim": "Customers reach their org through My Domain URLs, which route to wherever the org currently lives.",
+   "source": "articles/platform-architecture/pod-and-instance-architecture.md",
+   "evidence": "Customers reach their org through My Domain URLs"
+  },
+  {
+   "claim": "My Domain URLs route to wherever the org currently lives.",
+   "source": "articles/platform-architecture/pod-and-instance-architecture.md",
+   "evidence": "route to wherever the org currently lives"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/pod-and-instance-architecture.md",
+   "id": "kt:pod-and-instance-architecture",
+   "title": "Salesforce Instances and Pods",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "8d86d63c7cccb6323ed14becde6f51ee300adf6f"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

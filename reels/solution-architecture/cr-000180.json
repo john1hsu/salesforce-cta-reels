@@ -1,0 +1,154 @@
+{
+ "id": "cr-000180",
+ "title": "Flow or Apex trigger by automation density",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "By automation density: under 15 automations with light downstream DML I'd use Flow; over 30, an Apex trigger framework.",
+ "backdrop": "forest",
+ "cast": [
+  "juno",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: Flow or an Apex trigger for this object?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie measures automation density: automations, records per transaction, downstream DML.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 58,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Under fifteen automations with at most one downstream DML? Record-triggered Flow. Admins can maintain it.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 34
+    }
+   ],
+   "sign": "FLOW VS APEX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Over thirty, or five plus downstream DML? An Apex trigger framework.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Automation density is measured by number of automations, records per transaction and downstream DML.",
+   "source": "articles/architecture-practice/solution-design-tradeoffs.md",
+   "evidence": "number of automations, records per transaction, downstream DML"
+  },
+  {
+   "claim": "Fewer than 15 automations with 0 to 1 downstream DML points to record-triggered Flow.",
+   "source": "articles/architecture-practice/solution-design-tradeoffs.md",
+   "evidence": "fewer than 15 automations with 0–1 downstream DML points to record-triggered Flow"
+  },
+  {
+   "claim": "More than 30 automations, or 5 or more downstream DML, points to an Apex trigger framework.",
+   "source": "articles/architecture-practice/solution-design-tradeoffs.md",
+   "evidence": "more than 30, or 5+ downstream DML, to an Apex trigger framework"
+  },
+  {
+   "claim": "Flow is quicker to build, maintainable by admins and bulkifies automatically.",
+   "source": "articles/architecture-practice/solution-design-tradeoffs.md",
+   "evidence": "Flow is quicker to build, maintainable by admins and bulkifies automatically"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/solution-design-tradeoffs.md",
+   "id": "kt:solution-design-tradeoffs",
+   "title": "Solution Design Trade-offs",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1e5d33fe6dc6fcf3efd064ff1fba765be8ad99f1"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

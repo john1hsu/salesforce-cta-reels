@@ -1,0 +1,163 @@
+{
+ "id": "cr-000175",
+ "title": "One Slack post per record change during a load",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd send Slack digests from an async queue, since an app may post only one message per second per channel.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a Slack post for every opportunity change.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 64,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex wires a record-triggered flow: one post per record. Then the data load hits.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 56,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 84,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: 1 PER RECORD",
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles: one message per second per channel, then HTTP four twenty-nine.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "1/SEC PER CHANNEL",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead: send digests and queue posts asynchronously to absorb the four twenty-nines.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "speaker": "ada",
+   "sign": "INSTEAD: DIGEST",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A record-triggered flow or trigger posting one Slack message per record change can exceed one message per second per channel during a data load.",
+   "source": "articles/integration/slack-api-rate-limits.md",
+   "evidence": "can exceed one message per second per channel during a data load"
+  },
+  {
+   "claim": "An app may post no more than one message per second per channel.",
+   "source": "articles/integration/slack-api-rate-limits.md",
+   "evidence": "an app may post no more than one message per second per channel"
+  },
+  {
+   "claim": "Batch or digest notifications instead of firing one message per event.",
+   "source": "articles/integration/slack-api-rate-limits.md",
+   "evidence": "Batch or digest notifications instead of firing one message per event"
+  },
+  {
+   "claim": "Queue outbound posts asynchronously and let the queue absorb HTTP 429 responses.",
+   "source": "articles/integration/slack-api-rate-limits.md",
+   "evidence": "queue outbound posts asynchronously and let the queue absorb 429 responses"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/slack-api-rate-limits.md",
+   "id": "kt:slack-api-rate-limits",
+   "title": "Slack API Rate Limits",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "5a37eee789789a68d70555554fcc23dbf88c0ca8"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "cr-000165",
+ "title": "REST, Composite or Bulk API 2.0 by volume",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "It depends on volume: REST for single records, Composite for batches, and Bulk API 2.0 once jobs exceed 2,000 records.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs a record level integration. Juno waits for it depends.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 50
+    },
+    {
+     "id": "juno",
+     "x": 80,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 36,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: it depends on volume. Single records? REST sObject resources.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 66,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Tens to thousands? Composite resources, with fewer round trips.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "anim": "drop"
+    }
+   ],
+   "speaker": "archie",
+   "sfx": "boing"
+  },
+  {
+   "say": "Past two thousand records a job, Bulk API two point oh. Small jobs just pay its overhead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 54,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "REST VS BULK 2.0",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "REST sObject resources fit single records.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "REST sObject resources for single records"
+  },
+  {
+   "claim": "Composite resources fit tens to thousands of records in fewer round trips.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "Composite resources for tens to thousands of records in fewer round trips"
+  },
+  {
+   "claim": "Bulk API 2.0 is recommended once a job generally exceeds 2,000 records.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "Bulk API 2.0 once a job generally exceeds 2,000 records"
+  },
+  {
+   "claim": "Bulk API 2.0 carries job overhead and has no completion SLA, so it does not suit small jobs.",
+   "source": "articles/integration/salesforce-apis.md",
+   "evidence": "Bulk API 2.0 carries job overhead and has no completion SLA"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/salesforce-apis.md",
+   "id": "kt:salesforce-apis",
+   "title": "Salesforce APIs",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "8916e92feff1d5269bd5032fc2877a7f98ac6bdd"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,169 @@
+{
+ "id": "cr-000174",
+ "title": "Scrum or Kanban for production support",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "For production support with shifting priorities I'd run Kanban's continuous flow; Scrum fits planned work that can wait a sprint.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny's support team gets new priorities daily.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 66,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Scrum suits planned work whose stakeholders can wait for the sprint to finish.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "anim": "spin"
+    }
+   ],
+   "speaker": "archie",
+   "sfx": "blip"
+  },
+  {
+   "say": "Priorities that change mid sprint? Kanban's continuous flow fits better.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SCRUM VS KANBAN",
+   "sfx": "coin"
+  },
+  {
+   "say": "And Kanban teams can still keep Scrum roles, planning and retrospectives.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: it depends on how often priorities move.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Scrum suits planned work whose stakeholders can wait for a sprint to finish.",
+   "source": "articles/architecture-practice/scrum.md",
+   "evidence": "Scrum suits planned work whose stakeholders can wait for a sprint to finish"
+  },
+  {
+   "claim": "Teams whose priorities change mid-sprint, such as production support, often prefer Kanban's continuous flow.",
+   "source": "articles/architecture-practice/scrum.md",
+   "evidence": "Teams whose priorities change mid-sprint, such as production support, often prefer Kanban's continuous flow"
+  },
+  {
+   "claim": "Kanban teams can keep Scrum roles, planning and retrospectives.",
+   "source": "articles/architecture-practice/scrum.md",
+   "evidence": "Kanban teams can keep Scrum roles, planning and retrospectives"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/scrum.md",
+   "id": "kt:scrum",
+   "title": "Scrum",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f49fb0aa000c1249b45dbaf1e448ff024dc13459"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

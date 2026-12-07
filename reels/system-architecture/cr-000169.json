@@ -1,0 +1,149 @@
+{
+ "id": "cr-000169",
+ "title": "Tested once after the upgrade, then patches land",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd retest after the patches we rely on land, because bug fixes ship between seasonal releases and can change a process.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex tested after the seasonal upgrade. Done till next season!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: TEST ONCE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But bug fixes ship in patches between seasons, so a process can change weeks later.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 68,
+     "anim": "fly-left"
+    },
+    {
+     "id": "calendar",
+     "x": 75,
+     "y": 25
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Asia-Pacific usually gets each patch a day later.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 66,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "speaker": "archie",
+   "sfx": "blip"
+  },
+  {
+   "say": "Fix: retest when fixes you rely on land. Subscribe to patch events in My Trust Center.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 28,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: RETEST",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bug fixes arrive in patches between seasonal releases, so a process can change weeks after an upgrade.",
+   "source": "articles/platform-architecture/patch-releases.md",
+   "evidence": "arrive in patches between seasonal releases, so a process can change weeks after an upgrade"
+  },
+  {
+   "claim": "Asia-Pacific instances usually get a patch a day after other regions, which matters for global regression checks.",
+   "source": "articles/platform-architecture/patch-releases.md",
+   "evidence": "Asia-Pacific instances usually get a patch a day after other regions"
+  },
+  {
+   "claim": "Retest after fixes you rely on land.",
+   "source": "articles/platform-architecture/patch-releases.md",
+   "evidence": "retest after fixes you rely on land"
+  },
+  {
+   "claim": "Admins can subscribe to patch-release events in My Trust Center.",
+   "source": "articles/platform-architecture/patch-releases.md",
+   "evidence": "Admins can subscribe to patch-release events alongside incidents and maintenance windows"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/patch-releases.md",
+   "id": "kt:patch-releases",
+   "title": "Patch Releases",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "266d004dd8a5fd1ea594b415eabf2cf93b765279"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

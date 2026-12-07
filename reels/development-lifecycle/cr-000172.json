@@ -1,0 +1,154 @@
+{
+ "id": "cr-000172",
+ "title": "Static Boolean recursion guard meets a bulk load",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd test recursion guards against bulk loads, because a static flag isn't reset between chunks and can skip legitimate re-entry.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex guards his trigger with a static Boolean: first run only.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 66,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: STATIC FLAG",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then a Bulk API load runs in chunks. Limits reset between invocations; statics don't.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 58,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 72,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 86,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Bolt reads the flag literally: already ran, so later chunks get skipped.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 78
+    }
+   ],
+   "speaker": "bolt",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "The fix: prove the guard against a bulk load, not one record.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "speaker": "ada",
+   "sign": "FIX: TEST BULK",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A static Boolean recursion flag can suppress legitimate re-entry.",
+   "source": "articles/development/apex-static-and-instance-members.md",
+   "evidence": "a static Boolean recursion flag can suppress legitimate re-entry"
+  },
+  {
+   "claim": "For Bulk API loads, governor limits reset between trigger invocations of one HTTP request, but static variables do not.",
+   "source": "articles/development/apex-static-and-instance-members.md",
+   "evidence": "reset between the trigger invocations of one HTTP request, but static variables do not"
+  },
+  {
+   "claim": "Re-entry can be suppressed on later chunks of a bulk load.",
+   "source": "articles/development/apex-static-and-instance-members.md",
+   "evidence": "for example on later chunks of a bulk load"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-static-and-instance-members.md",
+   "id": "kt:apex-static-and-instance-members",
+   "title": "Apex Static and Instance Members",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "d2a2ac4843537168662b1b4044bd23bb36256496"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

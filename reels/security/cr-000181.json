@@ -1,0 +1,155 @@
+{
+ "id": "cr-000181",
+ "title": "Why gate the credit action with a variable",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd gate the action with a variable in an available-when filter, because instruction text alone can't guarantee it.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your instructions say issue one credit. What stops a second?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: instructions alone can't guarantee it. A Boolean variable flips once credit is issued.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "An available when filter hides the credit action from the model entirely.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 56,
+     "anim": "drop"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Nobody can talk Bolt into an action it can't see.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 80,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 22,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Instruction text alone cannot guarantee that an action is not repeated.",
+   "source": "articles/data-cloud-and-ai/agent-variables.md",
+   "evidence": "Instruction text alone cannot guarantee that"
+  },
+  {
+   "claim": "A Boolean isCreditIssued starting as False hides the credit action once it has been set to True.",
+   "source": "articles/data-cloud-and-ai/agent-variables.md",
+   "evidence": "hides the credit action once it has been set to"
+  },
+  {
+   "claim": "A filtered action is removed from the LLM's view entirely.",
+   "source": "articles/data-cloud-and-ai/agent-variables.md",
+   "evidence": "A filtered action is removed from the LLM's view entirely"
+  },
+  {
+   "claim": "A user cannot talk the model into calling an action it cannot see.",
+   "source": "articles/data-cloud-and-ai/agent-variables.md",
+   "evidence": "a user cannot talk the model into calling an action it cannot see"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agent-variables.md",
+   "id": "kt:agent-variables",
+   "title": "Agent Variables",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "525b49d936ef381f142af1b50925991076bf2e59"
+  }
+ ],
+ "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}
