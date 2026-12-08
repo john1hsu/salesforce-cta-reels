@@ -1,0 +1,152 @@
+{
+ "id": "cr-000189",
+ "title": "Cutting SOW hours to win on price",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "To lower the price I'd cut scope or the rate, or give an explicit discount, never shave estimated hours on the same scope.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny, the customer, wants the price down. Dex offers to shave the estimated hours.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: CUT HOURS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Same scope, fewer hours. The shortfall surfaces later, in delivery.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's real levers: less scope, a lower hourly rate, or an explicit discount.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "INSTEAD: 3 LEVERS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Later changes come as written change orders, keeping the signed baseline meaningful.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 26,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead warns against cutting estimated hours while keeping the same scope.",
+   "source": "articles/architecture-practice/statement-of-work.md",
+   "evidence": "against cutting estimated hours while keeping the same scope"
+  },
+  {
+   "claim": "Cutting hours on the same scope means the shortfall surfaces later in delivery.",
+   "source": "articles/architecture-practice/statement-of-work.md",
+   "evidence": "the shortfall surfaces later in delivery"
+  },
+  {
+   "claim": "The legitimate price levers are less scope, a lower hourly rate or an explicit discount.",
+   "source": "articles/architecture-practice/statement-of-work.md",
+   "evidence": "The legitimate levers are less scope, a lower hourly rate or an explicit discount"
+  },
+  {
+   "claim": "Every customer-requested change should arrive as a written change order, keeping the signed baseline meaningful.",
+   "source": "articles/architecture-practice/statement-of-work.md",
+   "evidence": "a written change order, which keeps the signed baseline meaningful"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/statement-of-work.md",
+   "id": "kt:statement-of-work",
+   "title": "Statement of Work",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "98f63237180ec5af98e4b243485bb545bffef220"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

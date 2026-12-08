@@ -1,0 +1,158 @@
+{
+ "id": "cr-000191",
+ "title": "Why observability after Testing Center",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Testing validates the agent before launch; I'd add observability with owned alerts to see live performance and drift.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Archie's agent rollout ends at Testing Center sign-off.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: testing passed. What tells you when the agent drifts in production?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: testing validates before launch. Observability shows live performance and drift over time.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52
+    }
+   ],
+   "sign": "TEST + OBSERVE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Every alert gets an owner and a playbook, and fixes are re-tested before redeploying.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Testing Center and Studio previews validate behavior before launch.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "Testing Center and Studio previews validate behavior before launch"
+  },
+  {
+   "claim": "Observability shows how the agent performs against live users and drifts over time.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "how the agent performs against live users and drifts over time"
+  },
+  {
+   "claim": "Trailhead recommends giving every alert an owner and a response playbook.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "giving every alert an owner and a response playbook"
+  },
+  {
+   "claim": "Trailhead advises re-testing a fix in Testing Center before redeploying.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "re-testing a fix in Testing Center before redeploying"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "id": "kt:agentforce-observability",
+   "title": "Agentforce Observability",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "14a509bb1e6e3b9155ff3495925974b77e5f5799"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

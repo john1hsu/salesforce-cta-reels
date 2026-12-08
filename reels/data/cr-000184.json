@@ -1,0 +1,149 @@
+{
+ "id": "cr-000184",
+ "title": "Data library or a custom retriever for grounding",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "If default chunking and retrieval are good enough, I'd use a data library; for tuned retrieval, a custom retriever behind one.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the agent answering from product manuals. By Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "jump"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: if default chunking and retrieval are good enough, a data library is fastest.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ADL VS CUSTOM",
+   "sfx": "coin"
+  },
+  {
+   "say": "Need tuned retrieval? Dex builds a custom retriever in Data three sixty.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "run",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 68,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "A retriever library hands it to agents, no upload step. Bolt declares himself grounded.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 22
+    },
+    {
+     "id": "envelope",
+     "x": 78,
+     "y": 38,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a data library when default chunking and retrieval are good enough.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "the default chunking and retrieval are good enough"
+  },
+  {
+   "claim": "A data library is the fastest path to grounded answers.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "It is the fastest path to grounded answers"
+  },
+  {
+   "claim": "When you need retrieval tuned beyond the defaults, build a custom retriever in Data 360 yourself.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "retrieval tuned beyond the defaults, build a custom retriever in Data 360"
+  },
+  {
+   "claim": "A RETRIEVER library can then expose the custom retriever to agents with no upload step.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "can then expose it to agents with no upload step"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "id": "kt:agentforce-data-library",
+   "title": "Agentforce Data Library",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "85d03669442afb7e8c5403582da9f1e6d406371e"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

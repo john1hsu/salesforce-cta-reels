@@ -1,0 +1,136 @@
+{
+ "id": "cr-000201",
+ "title": "When a custom index is selective enough",
+ "style": "fact",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "A custom index is only used if the filter matches under 10% of the first million records and under 5% beyond that.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex adds a custom index and expects every query to fly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 66
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: it's used only when the filter matches under ten percent of the first million records, five beyond.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 36,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CUSTOM: 10% / 5%",
+   "sfx": "coin"
+  },
+  {
+   "say": "Standard indexes get thirty, then fifteen.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 64
+    }
+   ],
+   "sign": "STANDARD: 30%/15%",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus: recycle bin rows count, so a big soft delete can fake selectivity.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 64,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 30
+    }
+   ],
+   "fx": "flash",
+   "sfx": "boing"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Custom indexes qualify when the filter matches under 10% of the first million records and under 5% beyond that.",
+   "source": "articles/platform-architecture/query-optimizer-selectivity.md",
+   "evidence": "the filter matches under 10% of the first million records and under 5% beyond that"
+  },
+  {
+   "claim": "Standard indexes qualify when the filter matches under 30% of the first million records and under 15% beyond that.",
+   "source": "articles/platform-architecture/query-optimizer-selectivity.md",
+   "evidence": "under 30% of the first million records and under 15% of records beyond that"
+  },
+  {
+   "claim": "The optimizer's record counts include Recycle Bin rows and records awaiting physical delete.",
+   "source": "articles/platform-architecture/query-optimizer-selectivity.md",
+   "evidence": "record counts include Recycle Bin rows and records awaiting physical delete"
+  },
+  {
+   "claim": "A large soft delete can make a filter look selective when it is not.",
+   "source": "articles/platform-architecture/query-optimizer-selectivity.md",
+   "evidence": "a large soft delete can make a filter look selective when it is not"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/query-optimizer-selectivity.md",
+   "id": "kt:query-optimizer-selectivity",
+   "title": "Query Optimizer Selectivity",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "bba9a2828b23bdc1881ba0170403adb3957bc830"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

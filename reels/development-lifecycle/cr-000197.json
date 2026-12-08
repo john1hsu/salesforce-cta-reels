@@ -1,0 +1,156 @@
+{
+ "id": "cr-000197",
+ "title": "Setup agent changes straight in production",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "The Setup agent makes a change faster, but I'd keep sandbox-and-deploy, because it's not a substitute for change management.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "bolt",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex asks the Setup agent to build objects straight in production.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sign": "TRAP: PROD BY CHAT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt confirms first, then does exactly what it was told.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "nod",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 24,
+     "y": 38,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Now production and sandboxes disagree. The audit trail is the only record.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 34
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: faster changes, yes, but not a substitute for change management. Sandbox, then deploy.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 54
+    }
+   ],
+   "sign": "INSTEAD: DEPLOY IT",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before it changes anything, the Setup agent asks for confirmation.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "Before it changes anything, the agent asks for confirmation"
+  },
+  {
+   "claim": "The agent's audit-trail entries are the record of what it did.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "its audit-trail entries are the record of what it did"
+  },
+  {
+   "claim": "The agent is a faster way to make a change, not a substitute for change management.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "a faster way to make a change, not a substitute for change management"
+  },
+  {
+   "claim": "For changes that must move between environments, keep the usual sandbox-and-deploy release process.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "keep your usual sandbox-and-deploy release process"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "id": "kt:agentforce-setup-agent",
+   "title": "Setup with Agentforce",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ad99447a61198218a42aa8de25bb8c0f0ddc1f1a"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

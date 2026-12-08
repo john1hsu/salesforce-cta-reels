@@ -1,0 +1,155 @@
+{
+ "id": "cr-000182",
+ "title": "Custom Lightning type built for one channel only",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd plan custom Lightning types per channel, because a desktop renderer must also be registered for Enhanced Chat or mobile.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds a gorgeous order card renderer, tested only in Lightning Experience.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68
+    }
+   ],
+   "sign": "TRAP: DESKTOP ONLY",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "The agent launches on chat and mobile. Customers see the plain default output.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: plan these types per channel. Each surface needs its renderer registered.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Fix: list every channel first. Experience Builder sites even skip renderers.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: PER CHANNEL",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A renderer built for Lightning Experience must also be registered for Enhanced Chat or mobile if the agent is deployed there.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "a renderer built for Lightning Experience must also be registered for Enhanced Chat or mobile"
+  },
+  {
+   "claim": "By default Agentforce renders action inputs and outputs with a generic UI.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "By default Agentforce renders action inputs and outputs with a generic UI"
+  },
+  {
+   "claim": "Custom Lightning types should be planned per channel.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "Plan per channel: a renderer built for Lightning Experience"
+  },
+  {
+   "claim": "Experience Builder sites don't support renderer.json; they support editors only.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "sites support editors only"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "id": "kt:agentforce-custom-lightning-types",
+   "title": "Custom Lightning Types",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "4ed0dab308f9ac0f7a1a1c76dccd3b08044364c5"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

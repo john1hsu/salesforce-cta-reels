@@ -1,0 +1,159 @@
+{
+ "id": "cr-000185",
+ "title": "Defending Lightning Locker over Lightning Web Security",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd keep Lightning Locker only for our Lightning Out dependency, which isn't supported when Lightning Web Security is enabled.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's design keeps the org on Lightning Locker.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: the newer security model has no wrappers and is faster. Why not the other option?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "LOCKER VS LWS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie answers: we depend on Lightning Out, which requires Locker.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "When that goes, we switch in a sandbox first. Juno's pen stays still.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 34
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Compared with Locker, LWS is faster because it has no wrappers.",
+   "source": "articles/development/lightning-locker.md",
+   "evidence": "is faster because it has no wrappers"
+  },
+  {
+   "claim": "The main reason to stay on Locker is a dependency on Lightning Out.",
+   "source": "articles/development/lightning-locker.md",
+   "evidence": "The main reason to stay on Locker is a dependency on Lightning Out"
+  },
+  {
+   "claim": "Lightning Out requires Locker and isn't supported when LWS is enabled.",
+   "source": "articles/development/lightning-locker.md",
+   "evidence": "Lightning Out requires Locker and isn't supported when LWS is enabled"
+  },
+  {
+   "claim": "Salesforce strongly recommends enabling LWS in a sandbox staging environment first.",
+   "source": "articles/development/lightning-locker.md",
+   "evidence": "strongly recommends enabling LWS in a sandbox staging environment first"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/lightning-locker.md",
+   "id": "kt:lightning-locker",
+   "title": "Lightning Locker",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "905fd196b5519740d1aca250f4d108e520174b35"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

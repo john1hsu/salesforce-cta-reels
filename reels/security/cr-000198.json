@@ -1,0 +1,157 @@
+{
+ "id": "cr-000198",
+ "title": "Guarding account data with a subagent instruction",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd enforce critical rules with filters, actions or Agent Script, not instructions, because instructions are non-deterministic.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex guards account data with one instruction: never discuss accounts before the customer is verified.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: PROMPT RULE",
+   "sfx": "blip"
+  },
+  {
+   "say": "But instructions are interpreted by the model. They're non-deterministic.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 24,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: critical business rules belong in actions, filters or Agent Script logic.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "A filter hides account subagents until the customer is authenticated. No guessing involved.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: USE A FILTER",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Instructions are interpreted by the LLM and are non-deterministic.",
+   "source": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "evidence": "Instructions are interpreted by the LLM and are non-deterministic"
+  },
+  {
+   "claim": "Put critical business rules in actions, filters or Agent Script logic rather than instructions.",
+   "source": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "evidence": "Put critical business rules in actions, filters or Agent Script logic"
+  },
+  {
+   "claim": "Filters make subagent availability deterministic.",
+   "source": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "evidence": "**Filters** make availability deterministic"
+  },
+  {
+   "claim": "A typical use of filters is hiding account-related subagents until the customer is authenticated.",
+   "source": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "evidence": "hiding account-related subagents until the customer is authenticated"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "id": "kt:agentforce-subagents",
+   "title": "Agentforce Subagents",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "f54fb4ae9e0df5c904d4ab8f117268ddbe6781b9"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

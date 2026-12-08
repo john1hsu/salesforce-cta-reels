@@ -1,0 +1,150 @@
+{
+ "id": "cr-000192",
+ "title": "Catching a governor limit myth",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "A LimitException can't be caught, so I'd check the Limits class first and defer, chunk or throw a clear custom exception.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "Wrapping code in try and catch lets you handle a governor limit when it is hit.",
+ "beats": [
+  {
+   "say": "Dex wraps his query loop in try and catch. Limits? He'll handle them.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 66
+    }
+   ],
+   "sign": "MYTH: CATCH IT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. Busted. A limit exception can't be caught. No catch, no finally.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "The transaction ends, and the earlier DML rolls back.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: check the Limits class first, then defer, chunk, or throw your own catchable exception.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 54,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "System.LimitException can't be caught.",
+   "source": "articles/development/limit-exception.md",
+   "evidence": "states plainly that it can't be caught"
+  },
+  {
+   "claim": "For these exceptions neither the catch block nor any finally block runs.",
+   "source": "articles/development/limit-exception.md",
+   "evidence": "neither the `catch` block nor any `finally` block runs"
+  },
+  {
+   "claim": "DML performed earlier in the transaction is rolled back.",
+   "source": "articles/development/limit-exception.md",
+   "evidence": "DML performed earlier in the transaction is rolled back"
+  },
+  {
+   "claim": "Using the Limits class, code can defer work, chunk it, or throw a catchable custom exception with a clear message.",
+   "source": "articles/development/limit-exception.md",
+   "evidence": "choose to defer work, chunk it, or throw a catchable custom exception"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/limit-exception.md",
+   "id": "kt:limit-exception",
+   "title": "LimitException",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "c369ae43dcbc10f497a4d2d91496245b6a3a35c5"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

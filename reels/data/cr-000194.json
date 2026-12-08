@@ -1,0 +1,143 @@
+{
+ "id": "cr-000194",
+ "title": "Rolling out Sales Coach on stale deal data",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Before rollout I'd check each coaching template's data access, because the coach cross-checks reps against opportunity fields.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny launches Sales Coach Friday. The deal fields haven't moved in months.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 66,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: STALE DEALS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "The coach checks what reps say against opportunity fields. Stale data, weak feedback.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada reviews each stage template's criteria. They show which CRM data the coach can see.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Fix: check that data before rollout.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 24
+    }
+   ],
+   "sign": "FIX: CHECK DATA",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Sales Coach cross-checks what the rep says against certain opportunity fields to test accuracy.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "cross-checks what the rep says against certain opportunity fields to test accuracy"
+  },
+  {
+   "claim": "Stale deal data weakens the coach's feedback.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "stale deal data weakens its feedback"
+  },
+  {
+   "claim": "Reviewing each template's criteria shows which CRM data the coach can access.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "Reviewing each template's criteria shows which CRM data the coach can access"
+  },
+  {
+   "claim": "Admins should check the template criteria before rollout.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "so admins should check it before rollout"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "id": "kt:agentforce-sales-coach",
+   "title": "Agentforce Sales Coach",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "9cb71d204cda0e57c973f76068c4d4516d9d86d8"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

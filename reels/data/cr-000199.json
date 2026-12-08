@@ -1,0 +1,143 @@
+{
+ "id": "cr-000199",
+ "title": "Build the model in Data 360 or bring your own",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "For a number or yes-no outcome on Data 360 data I'd build the model with clicks; if data scientists already train it elsewhere, BYOM.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants attrition predictions. Dex starts pricing data scientists.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: number or yes-no outcome, training data already in Data three sixty? Build it with clicks.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BUILD VS BYOM",
+   "sfx": "coin"
+  },
+  {
+   "say": "Scientists already training elsewhere? Bring your own model, pull in the scores.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 66,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Gus notes the builder does regression and binary classification only.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 28
+    }
+   ],
+   "sfx": "boing"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use the from-scratch builder when the outcome is a number or a yes/no.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "the outcome is a number or a yes/no"
+  },
+  {
+   "claim": "Use the builder when the training data already lives in Data 360.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "training data already lives in Data 360"
+  },
+  {
+   "claim": "Choose BYOM when a data-science team already trains models elsewhere and only needs the scores in Salesforce.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "trains models in SageMaker, Vertex AI or Databricks and only needs the scores"
+  },
+  {
+   "claim": "The no-code builder offers regression and binary classification only; other problem types need an external model.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "offers regression and binary classification only; other problem types need an external model"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/ai-models.md",
+   "id": "kt:ai-models",
+   "title": "AI Models",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "33028af48674c12a230d8f6e144abcb463675938"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

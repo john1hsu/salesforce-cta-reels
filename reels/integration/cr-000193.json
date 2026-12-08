@@ -1,0 +1,150 @@
+{
+ "id": "cr-000193",
+ "title": "Custom Apex REST endpoint or the standard REST API",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd build an Apex REST endpoint only to hide logic or replace several round trips; for plain CRUD, the standard REST API.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's app must create an order, lines and payment. Dex grins.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: replace several round trips, or hide logic from the client? That earns Apex REST.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "APEX REST VS REST",
+   "sfx": "coin"
+  },
+  {
+   "say": "Just CRUD or queries? Ada sips. Standard REST API, no custom code to maintain.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 40
+    }
+   ],
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Going custom? Version the URL mapping so callers don't break.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "/ORDERS/V1/*",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A custom endpoint is worth building when the logic should be hidden from the client.",
+   "source": "articles/integration/apex-rest-services.md",
+   "evidence": "when the logic should be hidden from the client"
+  },
+  {
+   "claim": "A custom endpoint is worth building when one call should replace several round trips through standard APIs.",
+   "source": "articles/integration/apex-rest-services.md",
+   "evidence": "one call should replace several round trips through standard APIs"
+  },
+  {
+   "claim": "When the client only needs record CRUD or queries, the standard REST API avoids custom code to maintain and test.",
+   "source": "articles/integration/apex-rest-services.md",
+   "evidence": "the standard REST API avoids custom code to maintain and test"
+  },
+  {
+   "claim": "Versioning the URL mapping lets the contract change without breaking callers.",
+   "source": "articles/integration/apex-rest-services.md",
+   "evidence": "so the contract can change without breaking callers"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/apex-rest-services.md",
+   "id": "kt:apex-rest-services",
+   "title": "Apex REST Services",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "a19880143f8b20b5e0cde864a99c382c83de6c5b"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

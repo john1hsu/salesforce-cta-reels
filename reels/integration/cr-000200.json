@@ -1,0 +1,150 @@
+{
+ "id": "cr-000200",
+ "title": "Apex SOAP web service left in system context",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Apex SOAP services run in system context by default, so I'd declare them with sharing and code object and field checks explicitly.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "gus",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex exposes a webservice method for a partner system. Ships it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 66,
+     "y": 34,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: DEFAULT MODE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "By default it runs in system context, regardless of object permissions, field security or sharing.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Any caller with access gets its full power.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 24
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada's fix: declare it with sharing, and code object and field checks explicitly.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 32,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: WITH SHARING",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Invoking a custom webservice method uses system context.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "Invoking a custom `webservice` method uses system context"
+  },
+  {
+   "claim": "A caller with access to the method gets its full power regardless of object permissions, field-level security or sharing.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "gets its full power regardless of object permissions, field-level security or sharing"
+  },
+  {
+   "claim": "Sharing is enforced only when the class is declared with sharing.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "Sharing is enforced only when the class is declared `with sharing`"
+  },
+  {
+   "claim": "Object and field checks have to be coded explicitly.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "object and field checks have to be coded explicitly"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/apex-soap-web-services.md",
+   "id": "kt:apex-soap-web-services",
+   "title": "Apex SOAP Web Services",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "b4ff424a85398751fcdacbc860149b593f8c36de"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

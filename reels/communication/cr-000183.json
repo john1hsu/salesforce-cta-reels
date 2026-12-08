@@ -1,0 +1,168 @@
+{
+ "id": "cr-000183",
+ "title": "Full traceability matrix or story IDs",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "For a regulated, fixed-scope programme I'd keep a traceability matrix; a small agile team can trace through consistent story IDs.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny: do we really need a traceability matrix?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: it depends on the programme. Regulated, fixed-scope work gains most.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "RTM VS STORY IDS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Read backward, it exposes orphaned work and gold-plating.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Small agile team? Carry story IDs through work items, branches and tests.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The cost is upkeep. A stale matrix gives false assurance.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 24,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Fixed-scope, regulated or formally assured programmes benefit most from an RTM.",
+   "source": "articles/architecture-practice/requirements-traceability-matrix.md",
+   "evidence": "Fixed-scope, regulated or formally assured programmes benefit most"
+  },
+  {
+   "claim": "Reading the matrix backward exposes orphaned work and gold-plating.",
+   "source": "articles/architecture-practice/requirements-traceability-matrix.md",
+   "evidence": "which exposes orphaned work and gold-plating"
+  },
+  {
+   "claim": "Small agile teams can often get enough traceability from consistent story IDs carried into work items, branch names and test cases.",
+   "source": "articles/architecture-practice/requirements-traceability-matrix.md",
+   "evidence": "Small agile teams can often get enough traceability from consistent story IDs"
+  },
+  {
+   "claim": "An RTM is only as good as its upkeep; a stale matrix gives false assurance.",
+   "source": "articles/architecture-practice/requirements-traceability-matrix.md",
+   "evidence": "a stale matrix gives false assurance"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/requirements-traceability-matrix.md",
+   "id": "kt:requirements-traceability-matrix",
+   "title": "Requirements Traceability Matrix",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "9f9b26661bbecf832a6d5d64455f11992910bf27"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

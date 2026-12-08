@@ -1,0 +1,162 @@
+{
+ "id": "cr-000186",
+ "title": "Employee agents and the shared-user myth",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Employee agents act as the logged-in user, so I'd keep least privilege: over-broad permission sets give the agent the same reach.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie",
+  "ada",
+  "gus"
+ ],
+ "myth": "An employee agent runs as one shared agent user, so everyone who asks it sees the same data.",
+ "beats": [
+  {
+   "say": "Penny fears the agent is one shared user, so her team sees everything.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MYTH: SHARED USER",
+   "sfx": "error"
+  },
+  {
+   "say": "Busted. It runs as the logged-in user, limited by their licenses and permissions.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Her direct report asks Bolt the same thing, and sees only what their access allows.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 22,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Catch: over-broad permission sets give the agent that reach.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 28
+    }
+   ],
+   "sfx": "boing"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An employee agent runs in the context of the currently logged-in user, not as a shared agent user.",
+   "source": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "evidence": "runs in the context of the currently logged-in user, not as a shared agent user"
+  },
+  {
+   "claim": "Its actions are limited by that person's licenses and permissions.",
+   "source": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "evidence": "limited by that person's licenses and permissions"
+  },
+  {
+   "claim": "A manager and a direct report asking the same agent see only what their own access allows.",
+   "source": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "evidence": "see only what their own access allows"
+  },
+  {
+   "claim": "Least privilege still matters: over-broad permission sets give the agent the same reach.",
+   "source": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "evidence": "over-broad permission sets give the agent the same reach"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "id": "kt:agentforce-employee-agents",
+   "title": "Agentforce Employee Agents",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "d141f11d337d8c291161e7be08bc7c337f0aacef"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

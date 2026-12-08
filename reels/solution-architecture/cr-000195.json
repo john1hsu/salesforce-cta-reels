@@ -1,0 +1,158 @@
+{
+ "id": "cr-000195",
+ "title": "Defending an SDR agent for inbound leads",
+ "style": "defend",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd use Agentforce SDR because inbound volume exceeds what human SDRs can follow up by email; qualified leads go to the owner.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie proposes Agentforce SDR for inbound lead nurturing.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why an agent, not more human reps?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: inbound volume outruns what our reps can follow up, and email is the main channel.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52
+    }
+   ],
+   "sign": "AGENT VS MORE REPS",
+   "sfx": "coin"
+  },
+  {
+   "say": "It covers first touches only. Qualified interest goes to the lead owner.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use Agentforce SDR when inbound lead volume exceeds what human SDRs can follow up on.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "when inbound lead volume exceeds what human SDRs can follow up on"
+  },
+  {
+   "claim": "Agentforce SDR fits when email is the main channel.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "and email is the main channel"
+  },
+  {
+   "claim": "It covers the first touches only.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "It covers the first touches only"
+  },
+  {
+   "claim": "Qualified interest is handed to the lead owner.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "qualified interest is handed to the lead owner"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "id": "kt:agentforce-sdr",
+   "title": "Agentforce SDR",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ac065c92dc576823951b9adc672cea363da23d36"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

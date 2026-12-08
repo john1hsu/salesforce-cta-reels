@@ -1,0 +1,155 @@
+{
+ "id": "cr-000190",
+ "title": "Slack or web chat for the agent channel",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd put the employee agent in Slack, where staff already work, and keep the customer-facing service agent on messaging or web.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants one Slack agent for staff and customers. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: Slack fits employees who already work there, for conversation, search or canvases.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SLACK VS WEB CHAT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Only employee agents can be built for Slack. Customer service agents stay on messaging or web.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt announces he is now two agents.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 22,
+     "y": 36,
+     "anim": "fly-left"
+    },
+    {
+     "id": "phone",
+     "x": 78,
+     "y": 36,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose Slack when the users are employees who already coordinate work in Slack.",
+   "source": "articles/data-cloud-and-ai/agentforce-in-slack.md",
+   "evidence": "when the users are employees who already coordinate work in Slack"
+  },
+  {
+   "claim": "Slack fits when the agent's value is in conversation, search or canvases.",
+   "source": "articles/data-cloud-and-ai/agentforce-in-slack.md",
+   "evidence": "the agent's value is in conversation, search or canvases"
+  },
+  {
+   "claim": "Only agents of the Agentforce Employee Agent type can be built for Slack.",
+   "source": "articles/data-cloud-and-ai/agentforce-in-slack.md",
+   "evidence": "Only agents of the Agentforce Employee Agent type can be built for Slack"
+  },
+  {
+   "claim": "Keep a customer-facing service agent on messaging or web channels.",
+   "source": "articles/data-cloud-and-ai/agentforce-in-slack.md",
+   "evidence": "Keep a customer-facing service agent on messaging or web channels"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-in-slack.md",
+   "id": "kt:agentforce-in-slack",
+   "title": "Agentforce in Slack",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "83ee0fd9829aeaeeea8b8301098544b69c551144"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

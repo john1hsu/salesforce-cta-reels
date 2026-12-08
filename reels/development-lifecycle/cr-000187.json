@@ -1,0 +1,151 @@
+{
+ "id": "cr-000187",
+ "title": "Giant Set inside a component under LWS",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Under Lightning Web Security I'd keep big collections in plain objects or process them server-side, since Set and Map are proxied.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex stuffs a hundred thousand Apex rows into a Set in his component.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 64,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TRAP: GIANT SET",
+   "sfx": "blip"
+  },
+  {
+   "say": "Under Lightning Web Security, Set and Map are host-owned and proxied.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 32,
+     "anim": "spin"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "A Set from a hundred thousand entries is very noticeable. The page crawls.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 34
+    }
+   ],
+   "sign": "100,000 = SLOW",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada's fix: plain objects for big collections, or do the heavy lifting server-side.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: PLAIN OBJECTS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Set, Map and typed arrays are host-owned and proxied under LWS.",
+   "source": "articles/development/lightning-web-security.md",
+   "evidence": "because those globals are host-owned and proxied"
+  },
+  {
+   "claim": "Building a Set from a 100,000-entry array is very noticeable.",
+   "source": "articles/development/lightning-web-security.md",
+   "evidence": "building a `Set` from a 100,000-entry array is very noticeable"
+  },
+  {
+   "claim": "For large collections Salesforce recommends plain JavaScript objects over Set, Map and typed arrays.",
+   "source": "articles/development/lightning-web-security.md",
+   "evidence": "plain JavaScript objects over `Set`, `Map` and typed arrays"
+  },
+  {
+   "claim": "Host-owned data from Apex should be cloned into the sandbox or processed server-side.",
+   "source": "articles/development/lightning-web-security.md",
+   "evidence": "clone it into the sandbox or process it server-side"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/lightning-web-security.md",
+   "id": "kt:lightning-web-security",
+   "title": "Lightning Web Security",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "57873258a4965a5fa3202d8d3e670197439e2090"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

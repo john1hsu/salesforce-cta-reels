@@ -1,0 +1,148 @@
+{
+ "id": "cr-000196",
+ "title": "Steering committee or design authority decides",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd route business trade-offs to the steering committee and technical trade-offs to the Design Authority.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny asks who decides: the budget cut, or the integration pattern?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the steering committee owns what gets done and why. Priorities, funding, scope.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STEERCO VS DA",
+   "sfx": "coin"
+  },
+  {
+   "say": "The Design Authority checks designs for best practice, security and compliance. Centralized, it can veto.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Business trade-offs to the committee. Technical ones to the design authority.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 22,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The steering committee owns what gets done and why: priorities, funding, scope and benefits.",
+   "source": "articles/architecture-practice/steering-committee.md",
+   "evidence": "*what* gets done and *why*: priorities, funding, scope and benefits"
+  },
+  {
+   "claim": "The Design Authority ensures designs meet best practice, security and compliance standards.",
+   "source": "articles/architecture-practice/steering-committee.md",
+   "evidence": "ensures designs meet best practice, security and compliance standards"
+  },
+  {
+   "claim": "In a centralized CoE model the Design Authority can veto designs.",
+   "source": "articles/architecture-practice/steering-committee.md",
+   "evidence": "in a centralized CoE model it can veto designs"
+  },
+  {
+   "claim": "A healthy model routes business trade-offs to the steering committee and technical trade-offs to the Design Authority.",
+   "source": "articles/architecture-practice/steering-committee.md",
+   "evidence": "routes business trade-offs to the steering committee and technical trade-offs to the Design Authority"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/steering-committee.md",
+   "id": "kt:steering-committee",
+   "title": "Steering Committee",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f3a94666c436ccb9256b7a51ce2399413d9cb13b"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

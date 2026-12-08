@@ -1,0 +1,155 @@
+{
+ "id": "cr-000188",
+ "title": "Bulk-loading cases straight into routed queues",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd stage large case migrations outside routed queues, because queued work items are capped at 45,000 per hour across the org.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "gus",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Launch night. Dex loads half a million legacy cases into routed queues.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60
+    },
+    {
+     "id": "box",
+     "x": 76,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: BULK LOAD",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles. Queued work items cap at forty-five thousand an hour, across every routed queue.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 48,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "45,000 / HOUR",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Past that, records aren't queued, and email cases hit limit errors.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 66,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: stage big migrations outside routed queues.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54
+    }
+   ],
+   "sign": "INSTEAD: STAGE IT",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Maximum queued work items is 45,000 records per hour, counted across all Omni-Channel-enabled queues in the org.",
+   "source": "articles/platform-architecture/omni-channel-limits.md",
+   "evidence": "45,000 records per hour, counted across all Omni-Channel-enabled queues"
+  },
+  {
+   "claim": "If the hourly allocation is used up, the record is not assigned to the queue.",
+   "source": "articles/platform-architecture/omni-channel-limits.md",
+   "evidence": "the record is not assigned to the queue"
+  },
+  {
+   "claim": "Breaching a limit surfaces a generic LIMIT_EXCEEDED error for Email-to-Case.",
+   "source": "articles/platform-architecture/omni-channel-limits.md",
+   "evidence": "a generic `LIMIT_EXCEEDED` error for Email-to-Case"
+  },
+  {
+   "claim": "Bulk-loading into routed queues counts against the hourly rate, so stage large migrations outside routed queues.",
+   "source": "articles/platform-architecture/omni-channel-limits.md",
+   "evidence": "so stage large migrations outside routed queues"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/omni-channel-limits.md",
+   "id": "kt:omni-channel-limits",
+   "title": "Omni-Channel Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "598d6f9e11e1d144389325e3f97eab0f72a4b65f"
+  }
+ ],
+ "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}
