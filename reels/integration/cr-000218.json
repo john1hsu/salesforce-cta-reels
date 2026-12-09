@@ -1,0 +1,170 @@
+{
+ "id": "cr-000218",
+ "title": "Composite or Composite Batch",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd chain dependent writes with Composite, and use Composite Batch only for independent calls where partial commits are fine.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's checkout creates an account, then a contact linked to it, in one call.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: Composite chains dependent steps, passing the new account ID along.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 48,
+     "y": 14,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "COMPOSITE VS BATCH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Batch can't share data between steps, and successes commit even if a later one fails.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 54,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Dependent? Composite. Independent, partial commits fine? Batch.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In one Composite round trip you can create an Account and then a Contact pointing at it.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "you can create an Account and then a Contact pointing at"
+  },
+  {
+   "claim": "Composite Batch subrequests can't pass data to each other.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "Subrequests can't pass data to each other"
+  },
+  {
+   "claim": "In Composite Batch each success commits at once and isn't rolled back if a later one fails.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "each success commits at once and isn't rolled back if a later one fails"
+  },
+  {
+   "claim": "Use Composite Batch only for genuinely independent calls where partial commits are acceptable.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "only for genuinely independent calls where partial commits are acceptable"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/composite-api.md",
+   "id": "kt:composite-api",
+   "title": "Composite API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "8e67578a881b2a48f8e1b948305fc3cefbec0b25"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

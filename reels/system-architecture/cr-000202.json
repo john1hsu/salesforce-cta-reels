@@ -1,0 +1,165 @@
+{
+ "id": "cr-000202",
+ "title": "A callout inside a FOR UPDATE lock",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd keep FOR UPDATE locks to short read-modify-write steps and keep callouts out of the locked window.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex locks a counter with for update, then calls a payment service before saving.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 62,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "phone",
+     "x": 78,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "That callout silently releases his lock. Another client overwrites the counter.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 62,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "bug",
+     "x": 74,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: LOCK+CALLOUT",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus whistles. Lock, call out, update: zero protection.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie's fix: lock only for short read, modify, write steps, and keep callouts outside that window.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 46,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: SHORT LOCKS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A callout releases FOR UPDATE locks, so a lock-then-callout-then-update pattern loses its protection.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "a lock-then-callout-then-update pattern silently loses its protection"
+  },
+  {
+   "claim": "A competing client's update after the lock is released can overwrite changes made from a stale copy.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "it can overwrite changes made from a stale copy"
+  },
+  {
+   "claim": "Use FOR UPDATE sparingly, for short read-modify-write sequences such as counters.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "for short read-modify-write sequences such as counters or allocation logic"
+  },
+  {
+   "claim": "Keep callouts out of the locked window.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "keep callouts out of the locked window"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/record-locking.md",
+   "id": "kt:record-locking",
+   "title": "Record Locking",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "9d2cbb847859b6e750e4764a25416d4e7c389219"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

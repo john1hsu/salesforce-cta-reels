@@ -1,0 +1,178 @@
+{
+ "id": "cr-000206",
+ "title": "Re-parent the asset or relate the upgrade",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd nest components in the asset hierarchy and record replacements as related-asset upgrades, not by changing the parent.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's solar customer upgrades an inverter. She wants to re-parent it in the tree.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 52
+    },
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 26,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the hierarchy nests parts serviced individually within one system.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 48,
+     "anim": "grow"
+    },
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 18,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TREE VS RELATED",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A swap is a different story: an upgrade relationship on primary and related assets.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "box",
+     "x": 56,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 22
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The tree shows what's installed; the relationship shows what replaced what.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a hierarchy when parts of an installed product are serviced or replaced individually but belong to one system.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "serviced, warrantied or replaced individually but belong to one system"
+  },
+  {
+   "claim": "Swapping one asset for another is tracked through the Primary Assets and Related Assets related lists, not by changing the parent.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "tracked through the Primary Assets and Related Assets related lists"
+  },
+  {
+   "claim": "An Upgrade relationship is an example of a related-asset link.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "for example, an Upgrade relationship"
+  },
+  {
+   "claim": "Replacement is tracked without changing the parent.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "not by changing the parent"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/asset-hierarchy.md",
+   "id": "kt:asset-hierarchy",
+   "title": "Asset Hierarchy",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e553927dae3a6858996ae42785dd0514f6888948"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

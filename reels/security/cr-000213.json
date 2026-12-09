@@ -1,0 +1,181 @@
+{
+ "id": "cr-000213",
+ "title": "DPoP or mutual TLS to bind tokens",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "I'd use DPoP for mobile and single-page apps, and mutual TLS for server-to-server feeds that already manage client certificates.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's mobile app and a server feed both need tokens a thief can't reuse.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 46,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "server",
+     "x": 58
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: both options bind tokens to the client, and both meet the OAuth guidance.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 48,
+     "y": 14,
+     "anim": "spin"
+    }
+   ],
+   "sign": "DPOP VS MTLS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "For mobile and browser apps, where transport binding is impractical: DPoP.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 46,
+     "y": 30,
+     "anim": "pulse"
+    },
+    {
+     "id": "key",
+     "x": 56,
+     "y": 26
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The server feed already manages certificates, so mutual TLS.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 48,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 16,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ordinary bearer tokens work for whoever holds them.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "Ordinary bearer tokens work for whoever holds them"
+  },
+  {
+   "claim": "DPoP and mutual TLS both satisfy RFC 9700's sender-constraining guidance.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "both satisfy RFC 9700's sender-constraining guidance"
+  },
+  {
+   "claim": "DPoP is meant for cases where transport-layer binding is impractical, such as browser single-page apps and native mobile apps.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "such as browser single-page apps and native mobile apps with protected key storage"
+  },
+  {
+   "claim": "Server-to-server integrations that already manage client certificates may prefer mutual TLS.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "Server-to-server integrations that already manage client certificates may prefer mutual TLS"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/demonstrating-proof-of-possession.md",
+   "id": "kt:demonstrating-proof-of-possession",
+   "title": "Demonstrating Proof of Possession (DPoP)",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "00df55ea56262ae2c9bce905ef8457e99b21811b"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,166 @@
+{
+ "id": "cr-000209",
+ "title": "Static flag or old-versus-new check",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd move same-record updates before save, and guard any recursive pass by comparing new and old values rather than a static flag.",
+ "backdrop": "dungeon",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your trigger re-fires on a recursive save. Why not just a static flag?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: same-record updates move before save. No second save at all.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 48,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BEFORE SAVE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And statics survive across one bulk request, so he checks whether the field really changed.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 48,
+     "y": 14
+    }
+   ],
+   "sign": "NEW VS OLD",
+   "sfx": "coin"
+  },
+  {
+   "say": "Juno writes a note. A good one.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 28,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The primary fix is to move same-record field updates into before-save logic.",
+   "source": "articles/platform-architecture/recursive-save.md",
+   "evidence": "move same-record field updates into before-save logic"
+  },
+  {
+   "claim": "Before-save logic changes the record in memory, so no second DML and no recursive save are needed.",
+   "source": "articles/platform-architecture/recursive-save.md",
+   "evidence": "so no second DML and no recursive save are needed"
+  },
+  {
+   "claim": "Static variables are not reset between invocations within one Bulk API request.",
+   "source": "articles/platform-architecture/recursive-save.md",
+   "evidence": "are not reset between invocations within one Bulk API request"
+  },
+  {
+   "claim": "Salesforce now prefers comparing new and old values and running only when the field actually changed.",
+   "source": "articles/platform-architecture/recursive-save.md",
+   "evidence": "Salesforce now prefers comparing new and old values"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/recursive-save.md",
+   "id": "kt:recursive-save",
+   "title": "Recursive Save",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "41000c70c873a8ac077af4f1c30687ddc7fcad3b"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

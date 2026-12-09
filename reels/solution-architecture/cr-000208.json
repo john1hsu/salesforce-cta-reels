@@ -1,0 +1,173 @@
+{
+ "id": "cr-000208",
+ "title": "Splitting signup across two transactions",
+ "style": "defend",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd create the user in a Queueable and add monitoring, because the two halves no longer roll back together.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: signup creates a contact and its portal user. Why two transactions?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 22,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: setup and business records can't share a transaction. The user moves to a Queueable.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 48,
+     "anim": "pulse"
+    },
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 26,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The cost: the two halves no longer roll back together.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "sweat"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NO JOINT ROLLBACK",
+   "sfx": "boing"
+  },
+  {
+   "say": "So he adds monitoring, and compensating logic if user creation fails.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 30,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 12
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The platform will not let DML on setup objects share a transaction with DML on ordinary business records.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "will not let DML on them share a transaction"
+  },
+  {
+   "claim": "When the setup change can be deferred, prefer a Queueable for new code.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "When the setup change can be deferred, prefer a Queueable for new code"
+  },
+  {
+   "claim": "Because the split moves work into another transaction, the two halves no longer roll back together.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "the two halves no longer roll back together"
+  },
+  {
+   "claim": "Design compensating logic or monitoring where consistency matters.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "design compensating logic or monitoring where consistency matters"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/mixed-dml-error.md",
+   "id": "kt:mixed-dml-error",
+   "title": "Mixed DML Error",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "f512f75ca11976828456c9b2be78124f2404d38f"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "cr-000220",
+ "title": "Sandboxes left on the old licenses",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "After an upgrade I'd run Match Production Licenses on sandboxes and assign the new licenses, or tests won't match production.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's org upgrades to Unlimited Edition. Testing starts Monday in the sandbox.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 26,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But the sandbox still has the old licenses, so tests can't reproduce production.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "?"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 48,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 48,
+     "y": 24,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: OLD LICENSES",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: Match Production Licenses syncs the counts without a refresh.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 46,
+     "y": 28,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: MATCH PROD",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then Ada assigns the new licenses, because buying them grants nobody access.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 56,
+     "y": 30
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Sandboxes do not follow production licensing automatically.",
+   "source": "articles/platform-architecture/salesforce-licensing.md",
+   "evidence": "Sandboxes do not follow production automatically"
+  },
+  {
+   "claim": "Forgetting to match licenses in sandboxes after an upgrade leaves test environments unable to reproduce production behaviour.",
+   "source": "articles/platform-architecture/salesforce-licensing.md",
+   "evidence": "leaves test environments unable to reproduce production behaviour"
+  },
+  {
+   "claim": "The Match Production Licenses tool syncs sandbox license counts without a refresh.",
+   "source": "articles/platform-architecture/salesforce-licensing.md",
+   "evidence": "the Match Production Licenses tool syncs sandbox license counts without a refresh"
+  },
+  {
+   "claim": "After an upgrade or add-on, the admin still has to assign the new licenses before anyone can use the features.",
+   "source": "articles/platform-architecture/salesforce-licensing.md",
+   "evidence": "the admin still has to assign the new licenses, profiles or permission sets"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/salesforce-licensing.md",
+   "id": "kt:salesforce-licensing",
+   "title": "Salesforce Licensing",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "764484cee25d6e683e3f39a916a65c54db713ed2"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

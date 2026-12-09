@@ -1,0 +1,171 @@
+{
+ "id": "cr-000203",
+ "title": "Serial mode or regroup the batches",
+ "style": "defend",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd group child rows by parent into the same batch and stay parallel; serial only if batches can't be reorganised.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your account team load hits lock errors. Why not just run it serially?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 22,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: serial costs throughput, so he groups rows by parent account first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Same parent, same batch. Parallel batches stop fighting over one lock.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 56,
+     "anim": "drop"
+    },
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 24,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "GROUP BY PARENT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Serial is the fallback, when batches can't be regrouped.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bulk API jobs default to parallel mode, which can produce lock contention.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "Bulk API jobs default to parallel mode, which can produce lock contention"
+  },
+  {
+   "claim": "For data loads, group records that reference the same parent into the same batch.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "group records that reference the same parent into the same batch"
+  },
+  {
+   "claim": "Fall back to serial mode only when batches cannot be reorganised.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "fall back to serial mode only when batches cannot be reorganised"
+  },
+  {
+   "claim": "Serial processing trades throughput for fewer lock timeouts.",
+   "source": "articles/platform-architecture/record-locking.md",
+   "evidence": "serial processing trades throughput for fewer lock timeouts"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/record-locking.md",
+   "id": "kt:record-locking",
+   "title": "Record Locking",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "9d2cbb847859b6e750e4764a25416d4e7c389219"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

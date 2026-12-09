@@ -1,0 +1,170 @@
+{
+ "id": "cr-000219",
+ "title": "Reading a 200 as composite success",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd have the client inspect every subrequest result, because a composite call can return 200 even when some items fail.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex's middleware sends a Composite request and gets HTTP two hundred. Ship it!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 66
+    },
+    {
+     "id": "envelope",
+     "x": 54,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "But two subrequests failed inside. Nobody checked.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 60,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "bug",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: 200 = OK?",
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus whistles. A well-formed request returns two hundred even when records fail.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 28,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie's fix: inspect every subrequest and record result, one by one.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 46,
+     "y": 30,
+     "anim": "pulse"
+    },
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 14
+    }
+   ],
+   "sign": "FIX: CHECK EACH",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Composite returns a top-level HTTP 200 whether or not allOrNone rolls the request back.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "the top-level HTTP status is 200 either way"
+  },
+  {
+   "claim": "A well-formed sObject Collections request returns 200 even when some records fail.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "A well-formed request returns 200 even when some records fail"
+  },
+  {
+   "claim": "Composite, Collections and Batch report errors per subrequest or per record.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "report errors per subrequest or per record"
+  },
+  {
+   "claim": "Clients must inspect each item.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "so clients must inspect each item"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/composite-api.md",
+   "id": "kt:composite-api",
+   "title": "Composite API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "8e67578a881b2a48f8e1b948305fc3cefbec0b25"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,171 @@
+{
+ "id": "cr-000217",
+ "title": "No big-bang refactor on the roadmap",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd log every debt item in the backlog with impact and effort, and pay it down each sprint instead of a big-bang refactor.",
+ "backdrop": "mountain",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: where's the refactoring project in your roadmap?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 24,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: unbudgeted debt becomes one every eighteen to twenty-four months anyway.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 48,
+     "anim": "grow"
+    }
+   ],
+   "sign": "18-24 MONTHS",
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, every debt item sits in the backlog with impact and effort.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "chart",
+     "x": 48,
+     "y": 12
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Small cleanups ride along each sprint; bigger rework gets its own backlog.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 26,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 42,
+     "anim": "drop"
+    },
+    {
+     "id": "chest",
+     "x": 56
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Teams that never budget for repayment see the backlog surface as a large refactoring project every 18 to 24 months.",
+   "source": "articles/architecture-practice/technical-debt-in-salesforce.md",
+   "evidence": "the backlog surfaces as a large refactoring project every 18 to 24 months"
+  },
+  {
+   "claim": "Track each debt item in the backlog with context, business impact and an effort estimate.",
+   "source": "articles/architecture-practice/technical-debt-in-salesforce.md",
+   "evidence": "Track each debt item in the backlog with context, business impact and an effort estimate"
+  },
+  {
+   "claim": "Plan small cleanups of about 30 to 60 minutes into every sprint, and keep a second backlog for larger rework.",
+   "source": "articles/architecture-practice/technical-debt-in-salesforce.md",
+   "evidence": "small cleanups of about 30 to 60 minutes that fit into every sprint"
+  },
+  {
+   "claim": "Fix debt during related feature work.",
+   "source": "articles/architecture-practice/technical-debt-in-salesforce.md",
+   "evidence": "Fix debt during related feature work"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/technical-debt-in-salesforce.md",
+   "id": "kt:technical-debt-in-salesforce",
+   "title": "Technical Debt in Salesforce",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "49b363441a77832e79e27c71a56a2e13cbc544af"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "cr-000215",
+ "title": "Patch version or new minor version",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd ship a patch when a fix must reach customers not ready for new features, accepting that patches can't add components.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A bug hits customers who aren't ready for Penny's shiny new features.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 52
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie weighs it: a patch ships just the fix, without dragging the features along.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PATCH VS MINOR",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The cost: patches can't add components or features, and Partner Support must enable them.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 46,
+     "y": 30,
+     "anim": "pulse"
+    },
+    {
+     "id": "phone",
+     "x": 58,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Fix only? Patch. New features? Minor.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a patch rather than a new minor when a fix must reach customers who are not ready for new features.",
+   "source": "articles/devops-and-alm/package-versioning-and-ancestry.md",
+   "evidence": "when a fix must reach customers who are not ready for new features"
+  },
+  {
+   "claim": "Patches are restricted to fixes.",
+   "source": "articles/devops-and-alm/package-versioning-and-ancestry.md",
+   "evidence": "Patches are restricted to fixes"
+  },
+  {
+   "claim": "Patches can't add or delete components or add new features.",
+   "source": "articles/devops-and-alm/package-versioning-and-ancestry.md",
+   "evidence": "No adding or deleting components, and no new features"
+  },
+  {
+   "claim": "Patch versioning must be requested from Partner Support for the namespace org.",
+   "source": "articles/devops-and-alm/package-versioning-and-ancestry.md",
+   "evidence": "must be requested from Partner Support for the namespace org"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/package-versioning-and-ancestry.md",
+   "id": "kt:package-versioning-and-ancestry",
+   "title": "Package Versioning and Ancestry",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "87d63151b83bf4688d7e9e544af79cdd3748a38d"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

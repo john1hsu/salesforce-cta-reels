@@ -1,0 +1,162 @@
+{
+ "id": "cr-000204",
+ "title": "A KPI with no baseline",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd baseline every KPI from the legacy system before cutover, because a KPI born at go-live has nothing to compare against.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Go-live went great. Then the sponsor asks Penny: did cases actually get faster?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex shows a shiny dashboard, but the KPI started at launch. Nothing to compare.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TRAP: NO BASELINE",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: capture pre-launch numbers from the legacy system before cutover.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 46,
+     "anim": "pulse"
+    },
+    {
+     "id": "calendar",
+     "x": 46,
+     "y": 18
+    }
+   ],
+   "sign": "FIX: BASELINE NOW",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Baseline first, then a target with a timeframe.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 46,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A KPI introduced after go-live has nothing to be compared against.",
+   "source": "articles/architecture-practice/success-metrics-and-kpis.md",
+   "evidence": "a KPI introduced after go-live has nothing to be compared against"
+  },
+  {
+   "claim": "Capture pre-launch numbers from the legacy system or a sample period before cutover.",
+   "source": "articles/architecture-practice/success-metrics-and-kpis.md",
+   "evidence": "capturing pre-launch numbers from the legacy system or a sample period before cutover"
+  },
+  {
+   "claim": "Target setting starts from a baseline and ends with an achievable target with a timeframe.",
+   "source": "articles/architecture-practice/success-metrics-and-kpis.md",
+   "evidence": "setting an achievable target with a timeframe"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/success-metrics-and-kpis.md",
+   "id": "kt:success-metrics-and-kpis",
+   "title": "Success Metrics and KPIs",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "b1632072c09417fe8b0d883590859a09dce01d68"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

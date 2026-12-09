@@ -1,0 +1,159 @@
+{
+ "id": "cr-000211",
+ "title": "Bulk API 2.0 upload size cap",
+ "style": "fact",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd keep each Bulk API 2.0 upload under 100 MB raw, since the 150 MB job cap counts base64-encoded data.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny hands Dex a two hundred megabyte file for one job. A quick one!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "scale": 5,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus whistles. The cap is one hundred fifty megabytes per job, base sixty-four encoded.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 24,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "150 MB / JOB",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Encoding adds about half, so keep raw files under one hundred megabytes.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 24,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "RAW < 100 MB",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex splits the file. Gus pockets the whistle.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 46,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 56,
+     "anim": "drop"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bulk API 2.0 allows 150 MB of base64-encoded CSV per ingest job.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "150 MB of base64-encoded CSV per ingest job"
+  },
+  {
+   "claim": "Base64 encoding inflates data by about 50%, so Salesforce recommends keeping raw uploads under 100 MB.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "base64 encoding inflates data by about 50%, Salesforce recommends keeping raw uploads under 100 MB"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-2.md",
+   "id": "kt:bulk-api-2",
+   "title": "Bulk API 2.0",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "459ea9ca158f7b5b11ff7265f013487dbef864bc"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "cr-000214",
+ "title": "Requiring DPoP before the apps are ready",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "I'd move every build to Mobile SDK 14 and migrate sessions before requiring DPoP, or Bearer users get logged out.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Security wants DPoP, so Dex flips the app to required on day one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "lock",
+     "x": 74,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Every Bearer session gets logged out, and apps that can't sign proofs can't get back in.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "sign": "TRAP: REQUIRE NOW",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: every build on Mobile SDK fourteen, flag on, old sessions migrated.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 46,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: SDK 14 FIRST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Only then require DPoP.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 26,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Switching an app to required logs out every user still on a Bearer session.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "logs out every user still on a Bearer session"
+  },
+  {
+   "claim": "Clients that can't produce proofs, such as apps below Mobile SDK 14.0, can't log back in.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "and clients that can't produce proofs"
+  },
+  {
+   "claim": "Recommended rollout: get every build onto Mobile SDK 14.0+ and ship with the flag on.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "get every build onto Mobile SDK 14.0+, ship with the flag on"
+  },
+  {
+   "claim": "Migrate older sessions, and only then require DPoP on the app.",
+   "source": "articles/identity/demonstrating-proof-of-possession.md",
+   "evidence": "migrate older sessions, and only then require DPoP on the app"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/demonstrating-proof-of-possession.md",
+   "id": "kt:demonstrating-proof-of-possession",
+   "title": "Demonstrating Proof of Possession (DPoP)",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "00df55ea56262ae2c9bce905ef8457e99b21811b"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

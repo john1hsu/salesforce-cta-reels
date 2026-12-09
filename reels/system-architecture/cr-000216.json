@@ -1,0 +1,175 @@
+{
+ "id": "cr-000216",
+ "title": "Designing before checking the edition",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd confirm the edition at the start of discovery, because it decides whether Apex, APIs and role hierarchy are even available.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex designs Apex triggers and a role hierarchy for Penny's org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Then he learns it's Professional Edition: no role hierarchy, and no Apex for his triggers.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "stop",
+     "x": 52,
+     "y": 12
+    }
+   ],
+   "sign": "TRAP: EDITION LAST",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: check the edition at discovery's start, and record it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "magnifier",
+     "x": 46,
+     "y": 14
+    }
+   ],
+   "sign": "FIX: EDITION FIRST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "If a requirement exceeds it: an edition upgrade, or a targeted add-on.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Role hierarchy is unavailable in both Starter and Professional.",
+   "source": "articles/platform-architecture/salesforce-editions.md",
+   "evidence": "role hierarchy is unavailable in both Starter and Professional"
+  },
+  {
+   "claim": "Starter and Professional orgs have no access to Apex or the APIs, with exceptions for approved AgentExchange apps.",
+   "source": "articles/platform-architecture/salesforce-editions.md",
+   "evidence": "Starter and Professional orgs have no access to Apex or the APIs"
+  },
+  {
+   "claim": "Check the edition at the start of discovery and record it in the solution design.",
+   "source": "articles/platform-architecture/salesforce-editions.md",
+   "evidence": "Check the edition at the start of discovery and record it in the solution design"
+  },
+  {
+   "claim": "When a requirement exceeds the edition, the choice is between an edition upgrade and a targeted add-on.",
+   "source": "articles/platform-architecture/salesforce-editions.md",
+   "evidence": "the choice is between an edition upgrade and a targeted add-on"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/salesforce-editions.md",
+   "id": "kt:salesforce-editions",
+   "title": "Salesforce Editions",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "19b37a752afe01edec0403eeba6f2f9143c4276e"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

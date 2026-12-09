@@ -1,0 +1,169 @@
+{
+ "id": "cr-000207",
+ "title": "Run-as is not a production fix",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Run-as only avoids mixed DML in tests; in production code I'd move the setup-object DML into a Queueable.",
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex's test creates an account and a user with a role. Mixed DML error.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 64,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "He wraps it in run as. Green! So he tries the same trick in production code.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 64
+    },
+    {
+     "id": "rocket",
+     "x": 80,
+     "anim": "rise"
+    }
+   ],
+   "sign": "TRAP: PROD RUNAS",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles: run as is test-only.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie's fix: in real code, hand the setup half to a Queueable.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 46,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "clock",
+     "x": 46,
+     "y": 14
+    }
+   ],
+   "sign": "FIX: ASYNC SPLIT",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The mixed DML error is thrown when a single transaction changes both setup and non-setup objects.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "what Apex throws when a single transaction changes both"
+  },
+  {
+   "claim": "Mixed DML is allowed in a test method when the DML sits inside System.runAs blocks.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "Mixed DML is allowed in a test method when the DML sits inside"
+  },
+  {
+   "claim": "System.runAs works only in test methods, so it is never a fix for production code.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "works only in test methods, so it is never a fix for production code"
+  },
+  {
+   "claim": "The setup DML can move to an asynchronous job; a Queueable can carry the second half.",
+   "source": "articles/development/mixed-dml-error.md",
+   "evidence": "so a Queueable can carry the second half"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/mixed-dml-error.md",
+   "id": "kt:mixed-dml-error",
+   "title": "Mixed DML Error",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "f512f75ca11976828456c9b2be78124f2404d38f"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

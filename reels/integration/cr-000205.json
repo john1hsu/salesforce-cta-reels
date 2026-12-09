@@ -1,0 +1,175 @@
+{
+ "id": "cr-000205",
+ "title": "Bulk API 1.0 or 2.0 for a new load",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For new ingest I'd use Bulk API 2.0, and keep 1.0 only for attachments, serial mode or PK chunking, which 2.0 lacks.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex starts a new nightly load with the original Bulk API, out of habit.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "drop"
+    },
+    {
+     "id": "envelope",
+     "x": 56,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: for new ingest, version two is simpler. Salesforce manages batches and retries.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BULK 1 VS BULK 2",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Version one earns its place for attachments, serial mode, or PK chunking on huge extracts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 46,
+     "anim": "pulse"
+    },
+    {
+     "id": "database",
+     "x": 30,
+     "y": 20
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Otherwise you own batching, retries and reconciliation.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 58,
+     "y": 60,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For most new ingest work Bulk API 2.0 is simpler.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "For most new ingest work Bulk API 2.0 is simpler"
+  },
+  {
+   "claim": "With Bulk API 2.0, Salesforce manages batches and retries.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "Salesforce manages batches and retries"
+  },
+  {
+   "claim": "Bulk API 1.0 fits when you need binary attachments, serial concurrency, per-batch control or PK chunking for very large extracts.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "features 2.0 does not offer, such as XML or JSON payloads, binary attachments, serial concurrency"
+  },
+  {
+   "claim": "With 1.0 the client owns batching, retries, result reconciliation and polling.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "it also owns retries, result reconciliation and polling discipline"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-1.md",
+   "id": "kt:bulk-api-1",
+   "title": "Bulk API 1.0",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "d7bb7537c0bf1fcd0b63f7fe730e7abae223558e"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

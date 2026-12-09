@@ -1,0 +1,162 @@
+{
+ "id": "cr-000212",
+ "title": "Heavy triggers during a bulk load",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For a big load I'd defer complex trigger logic to a batch Apex job afterwards, and rehearse the load in a sandbox first.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Migration night. Dex loads millions of contacts with every trigger switched on.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 66,
+     "anim": "drop"
+    },
+    {
+     "id": "gear",
+     "x": 66,
+     "y": 20,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Heavy trigger logic slows every chunk. The load crawls.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 60,
+     "y": 26,
+     "anim": "spin"
+    },
+    {
+     "id": "flame",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: TRIGGERS ON",
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: defer the complex logic to a batch Apex job after the load.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 46,
+     "y": 26,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: BATCH AFTER",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And rehearse the whole load in a sandbox first. Ada just sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "bucket",
+     "x": 54
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Heavy triggers and workflow slow Bulk API 2.0 processing.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "plus heavy triggers and workflow, slow processing"
+  },
+  {
+   "claim": "For complex trigger logic, defer it to a batch Apex job after the load.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "defer it to a batch Apex job after the load"
+  },
+  {
+   "claim": "Rehearse loads in a sandbox first.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "to rehearse loads in a sandbox first"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-2.md",
+   "id": "kt:bulk-api-2",
+   "title": "Bulk API 2.0",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "459ea9ca158f7b5b11ff7265f013487dbef864bc"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

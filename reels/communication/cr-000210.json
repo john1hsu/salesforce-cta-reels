@@ -1,0 +1,174 @@
+{
+ "id": "cr-000210",
+ "title": "A landscape that tries to show everything",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd keep the landscape at Level 1 and push sequences and payloads into lower-level diagrams, so it reads at a glance.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex presents his landscape: every payload, retry and sequence step on one slide.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Penny squints. Nobody can read the big picture anymore.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "shake",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 20
+    }
+   ],
+   "sign": "TRAP: ALL IN ONE",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: keep the landscape at level one, with products, systems and integration points.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 40,
+     "y": 22,
+     "anim": "bob"
+    },
+    {
+     "id": "server",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: LEVEL 1 ONLY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Sequences and payloads belong in lower levels.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A landscape shows the Salesforce products, the external systems around them and the integration points that connect them.",
+   "source": "articles/architecture-practice/system-landscape-diagrams.md",
+   "evidence": "the external systems around them, and the integration points that connect them"
+  },
+  {
+   "claim": "Level 1 deliberately leaves most detail out so the viewer is not overwhelmed.",
+   "source": "articles/architecture-practice/system-landscape-diagrams.md",
+   "evidence": "deliberately leaves most detail out so the viewer is not overwhelmed"
+  },
+  {
+   "claim": "Put time-based sequencing and detailed payloads in lower-level diagrams.",
+   "source": "articles/architecture-practice/system-landscape-diagrams.md",
+   "evidence": "Put time-based sequencing and detailed payloads in lower-level diagrams"
+  },
+  {
+   "claim": "The landscape should stay readable at a glance.",
+   "source": "articles/architecture-practice/system-landscape-diagrams.md",
+   "evidence": "the landscape should stay readable at a glance"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/system-landscape-diagrams.md",
+   "id": "kt:system-landscape-diagrams",
+   "title": "System Landscape Diagrams",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "b79ad5adcf44023de7226df48fff78f1285c97cb"
+  }
+ ],
+ "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}
