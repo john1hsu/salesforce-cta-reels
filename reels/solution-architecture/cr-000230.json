@@ -1,0 +1,152 @@
+{
+ "id": "cr-000230",
+ "title": "Archived forum answers can go stale",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I treat archived forum answers as possibly stale, and take design sanity checks to the live community in Slack.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex finds an old accepted forum answer and pastes it into the design.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRAP: OLD ANSWER",
+   "sfx": "jump"
+  },
+  {
+   "say": "But that forum is now an archive. Stale answers can't be updated in place.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "The fix: new conversations happen in Slack. Sanity-check the design there.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: ASK LIVE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips her coffee. Fresh answers beat archaeology.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Old forum threads are an archive, not a live forum.",
+   "source": "articles/clouds-and-products/trailblazer-community.md",
+   "evidence": "old forum threads are an archive, not a live forum"
+  },
+  {
+   "claim": "A stale accepted answer cannot be updated in place.",
+   "source": "articles/clouds-and-products/trailblazer-community.md",
+   "evidence": "a stale accepted answer cannot be updated in place"
+  },
+  {
+   "claim": "New conversations now happen in Slack.",
+   "source": "articles/clouds-and-products/trailblazer-community.md",
+   "evidence": "new conversations now happen in Slack"
+  },
+  {
+   "claim": "The community is the place for how-to questions and design sanity checks.",
+   "source": "articles/clouds-and-products/trailblazer-community.md",
+   "evidence": "Use the community for how-to questions, design sanity checks"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/trailblazer-community.md",
+   "id": "kt:trailblazer-community",
+   "title": "Trailblazer Community",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "c09f5f52cf7d116d77c9f06d56e868996c7697a7"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

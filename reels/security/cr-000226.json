@@ -1,0 +1,171 @@
+{
+ "id": "cr-000226",
+ "title": "DKIM key or Authorized Email Domain",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I'd create a DKIM key for every custom domain we send from, and use an Authorized Email Domain only where we just prove ownership.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's alerts vanish. Salesforce fails delivery from an unverified sending domain.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "stop",
+     "x": 78
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Two ways to verify. Archie weighs them.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DKIM VS AUTH EMAIL",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A DKIM key is preferred, because it also signs outbound mail.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "An Authorized Email Domain only proves ownership. Fine for rare senders.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 55,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Rule: a DKIM key per custom sending domain.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 78,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce fails delivery of email whose sending domain is not verified.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "Salesforce fails delivery of email whose sending domain is not verified"
+  },
+  {
+   "claim": "Verification by DKIM is preferred because it also signs outbound mail.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "verification by DKIM is preferred because it also signs outbound mail"
+  },
+  {
+   "claim": "An Authorized Email Domain entry is the lighter option when you only need to prove ownership, for example a rarely sending domain.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "when you only need to prove ownership, for example for a domain that sends rarely"
+  },
+  {
+   "claim": "Create a DKIM key for every custom domain your org sends from.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "Create a DKIM key for every custom domain your org sends from"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/dkim-keys.md",
+   "id": "kt:dkim-keys",
+   "title": "DKIM Keys",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "d03d191659c8d1ad5895e0ff9b03c80aa6b15d36"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

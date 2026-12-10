@@ -1,0 +1,140 @@
+{
+ "id": "cr-000233",
+ "title": "Auto-number is not an invoice sequence",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "For gap-free invoice numbers I'd use a Text field filled by our own logic, since auto-numbers aren't guaranteed consecutive.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs invoice numbers. Dex adds an auto-number field. Done by lunch.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 50
+    }
+   ],
+   "sign": "TRAP: AUTO INVOICE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But the values aren't guaranteed consecutive. One failed save burns a number.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 62,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Finance finds gaps, and Salesforce says it will never try to close them.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 62,
+     "y": 45
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, Archie uses a Text field filled by your own numbering logic.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 80
+    }
+   ],
+   "sign": "INSTEAD: OWN LOGIC",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Auto-number values increase but are not guaranteed to be consecutive.",
+   "source": "articles/data-model/auto-number-fields.md",
+   "evidence": "values increase but are not guaranteed to be consecutive"
+  },
+  {
+   "claim": "A failed save can burn an auto-number value.",
+   "source": "articles/data-model/auto-number-fields.md",
+   "evidence": "a failed save can burn a number"
+  },
+  {
+   "claim": "Salesforce will never attempt to make auto-numbers consecutive.",
+   "source": "articles/data-model/auto-number-fields.md",
+   "evidence": "Salesforce states it will never attempt to make the numbers consecutive"
+  },
+  {
+   "claim": "For a sequence you control, a Text field populated by your own logic is usually safer.",
+   "source": "articles/data-model/auto-number-fields.md",
+   "evidence": "a Text field populated by your own logic"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/auto-number-fields.md",
+   "id": "kt:auto-number-fields",
+   "title": "Auto-Number Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e728c002b2f816d18d37ac7216ceeed2d9eb1a3f"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

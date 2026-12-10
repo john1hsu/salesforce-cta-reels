@@ -1,0 +1,145 @@
+{
+ "id": "cr-000231",
+ "title": "Scripted steps or free reasoning for refunds",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "For a fixed-order process like refunds, I'd rely on Agent Script's deterministic execution, not pure LLM reasoning.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a refund agent. Bolt announces: I will reason it out freely!",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 48,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But purely model-driven chains proved brittle for fixed-order steps.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 30,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie weighs it. Atlas can mix LLM reasoning with deterministic execution.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LLM VS SCRIPT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So refund steps go in Agent Script, compiled to an Agent Graph. Bolt beams.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 50
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Purely model-driven chains proved brittle for processes that must run in a fixed order, such as refunds.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "brittle for processes that must run in a fixed order, such as refunds"
+  },
+  {
+   "claim": "Atlas combines probabilistic LLM reasoning with deterministic, rules-based execution.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "combines probabilistic LLM reasoning with deterministic, rules-based execution"
+  },
+  {
+   "claim": "Agent Script is a compiled language that produces the Agent Graph that Atlas consumes.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "a compiled language that produces a specification called the Agent Graph"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "id": "kt:atlas-reasoning-engine",
+   "title": "Atlas Reasoning Engine",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "905c7bd0e2a2d6b7b4671bbe1da6ca7e731515b2"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

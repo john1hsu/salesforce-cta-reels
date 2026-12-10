@@ -1,0 +1,146 @@
+{
+ "id": "cr-000235",
+ "title": "Refreshing the preview sandbox mid-window",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I keep at least one sandbox on preview and never refresh it after the cutoff, or it can lose the upgrade.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Preview has started. Dex wants fresh data, so he refreshes the preview sandbox.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 62
+    }
+   ],
+   "sign": "TRAP: MID REFRESH",
+   "sfx": "jump"
+  },
+  {
+   "say": "Poof. Refreshed mid-window, it moves to a non-preview instance.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 62,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a sandbox you keep on preview is never refreshed after the cutoff.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 40
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Ada checks the Sandbox Preview Guide for what needs action, and by when.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 50
+    },
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 58
+    }
+   ],
+   "sign": "FIX: CHECK CUTOFF",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A sandbox refreshed during the preview window moves to a non-preview instance.",
+   "source": "articles/platform-architecture/sandbox-preview.md",
+   "evidence": "a sandbox refreshed during the preview window moves to a non-preview instance"
+  },
+  {
+   "claim": "A sandbox you want to keep on the new release should not be refreshed after the cutoff, or it can lose the upgrade.",
+   "source": "articles/platform-architecture/sandbox-preview.md",
+   "evidence": "should not be refreshed after the cutoff, or it can lose the upgrade"
+  },
+  {
+   "claim": "The Sandbox Preview Guide tells you whether a sandbox needs action and by when.",
+   "source": "articles/platform-architecture/sandbox-preview.md",
+   "evidence": "which tells you whether that sandbox needs action and by when"
+  },
+  {
+   "claim": "Keep at least one sandbox on preview for regression testing.",
+   "source": "articles/platform-architecture/sandbox-preview.md",
+   "evidence": "at least one sandbox on preview for regression testing"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/sandbox-preview.md",
+   "id": "kt:sandbox-preview",
+   "title": "Sandbox Preview",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "b957652a35d536021b021336de6e2f6983c34c87"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

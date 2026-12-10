@@ -1,0 +1,145 @@
+{
+ "id": "cr-000234",
+ "title": "Silent bounces from unverified domains",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Apex, Flow and alerts can fail silently on unverified domains, so I'd search the email logs for the 550 bounce.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "No errors in the email composer, says Penny, so every domain must be fine.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 45
+    }
+   ],
+   "sign": "TRAP: QUIET = FINE",
+   "sfx": "blip"
+  },
+  {
+   "say": "But Apex, Flow and alerts can fail with no message at all.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 40,
+     "y": 35,
+     "anim": "fly-left"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 20
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The fix: Archie searches the email logs for the five fifty bounce.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 75,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: CHECK LOGS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And an unverified org-wide address quietly disappears from everyone's dropdowns.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex, Flow and alerts can fail with no UI message when a domain is unverified.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "but Apex, Flow and alerts can fail with no UI message"
+  },
+  {
+   "claim": "Admins should search email logs for the 550 5.7.1 bounce to find silent failures.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "Admins should search email logs for the 550 5.7.1"
+  },
+  {
+   "claim": "An unverified org-wide address quietly disappears from users' choices.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "an unverified org-wide address quietly disappears from users' choices"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-domain-verification.md",
+   "id": "kt:email-domain-verification",
+   "title": "Email Domain Verification",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "f843e9b6232c460bfe108861cc3bd0f3aec66f85"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

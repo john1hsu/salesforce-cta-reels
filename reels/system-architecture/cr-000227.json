@@ -1,0 +1,152 @@
+{
+ "id": "cr-000227",
+ "title": "Nobody skips a seasonal release",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "The upgrade isn't optional, so I regression-test in a preview sandbox and catch conflicts weeks before production.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "A busy org can skip or opt out of a Salesforce seasonal release.",
+ "beats": [
+  {
+   "say": "Penny has a plan: we're busy, so let's just skip the Winter release.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 62,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH: SKIP IT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie shakes his head. Every org is upgraded automatically, all on one version.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So the only real choice is how early you look.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 72,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada regression-tests in a preview sandbox and catches conflicts weeks early.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 58
+    },
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Every customer is upgraded automatically, so all orgs run the same version.",
+   "source": "articles/platform-architecture/salesforce-seasonal-releases.md",
+   "evidence": "Every customer is upgraded automatically, so all orgs run the same version"
+  },
+  {
+   "claim": "Because the upgrade is not optional, the realistic choice is how early to look.",
+   "source": "articles/platform-architecture/salesforce-seasonal-releases.md",
+   "evidence": "Because the upgrade is not optional, the realistic choice is how early to look"
+  },
+  {
+   "claim": "Teams that regression-test in a preview sandbox and read the release notes catch conflicts weeks before production.",
+   "source": "articles/platform-architecture/salesforce-seasonal-releases.md",
+   "evidence": "in a preview sandbox and read the notes for their clouds catch conflicts weeks"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/salesforce-seasonal-releases.md",
+   "id": "kt:salesforce-seasonal-releases",
+   "title": "Salesforce Seasonal Releases",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6abb937193e8c5255138c0e8f5dff1abd7a5dacc"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

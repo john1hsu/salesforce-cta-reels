@@ -1,0 +1,145 @@
+{
+ "id": "cr-000239",
+ "title": "Looping the predict call for big volumes",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For large volumes I'd run an Einstein Discovery bulk scoring job instead of looping the predict call.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex must score millions of records, so he loops the predict call.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62,
+     "y": 58
+    }
+   ],
+   "sign": "TRAP: LOOP PREDICT",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles: two hundred IDs per request, and each call counts toward daily prediction usage.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "200 IDS",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Instead, Archie reaches for the bulk scoring job resources.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 78,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sign": "INSTEAD: BULK JOB",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Inside Salesforce, Ada adds, declarative routes often need no code.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 58
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Records request accepts up to 200 record IDs.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "A Records request accepts up to 200 record IDs"
+  },
+  {
+   "claim": "For larger volumes, use the bulk scoring resources instead of looping over the predict call.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "resources instead of looping over the predict call"
+  },
+  {
+   "claim": "Programmatic prediction requests are counted under the daily prediction API call usage.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "counted in Setup under the daily prediction API call usage"
+  },
+  {
+   "claim": "Inside Salesforce, declarative routes usually cover the need without code.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "the declarative routes usually cover the need without code"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/einstein-discovery-rest-api.md",
+   "id": "kt:einstein-discovery-rest-api",
+   "title": "Einstein Discovery REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "5fd38ab8d5181a3127e07dbc722bc5cb21df100a"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

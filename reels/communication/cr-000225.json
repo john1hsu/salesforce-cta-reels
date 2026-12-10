@@ -1,0 +1,145 @@
+{
+ "id": "cr-000225",
+ "title": "Why a business analyst on the team",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I staff a business analyst to elicit requirements and link business and IT, while I design how systems and data fit together.",
+ "backdrop": "classroom",
+ "cast": [
+  "juno",
+  "archie",
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: why a business analyst on your team? Isn't the architect enough?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: my job is how systems, data and agents fit together.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The analyst elicits and analyzes requirements, linking business and IT stakeholders.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 60
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 80,
+     "y": 55
+    }
+   ],
+   "sign": "BA: REQUIREMENTS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Right on cue, Penny bursts in with seven quick ones. Juno nods.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The architect designs how systems, data and AI agents fit together.",
+   "source": "articles/clouds-and-products/salesforce-ecosystem-roles.md",
+   "evidence": "designs how systems, data and AI agents fit together"
+  },
+  {
+   "claim": "The business analyst elicits and analyzes requirements and links business and IT stakeholders.",
+   "source": "articles/clouds-and-products/salesforce-ecosystem-roles.md",
+   "evidence": "elicits and analyzes requirements and links business and IT stakeholders"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/salesforce-ecosystem-roles.md",
+   "id": "kt:salesforce-ecosystem-roles",
+   "title": "Salesforce Ecosystem Roles",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "4d4a0069deec6c6e7feae14cab2047362b11550a"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

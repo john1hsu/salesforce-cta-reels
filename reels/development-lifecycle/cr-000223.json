@@ -1,0 +1,150 @@
+{
+ "id": "cr-000223",
+ "title": "Why release readiness is on the roadmap",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "Salesforce ships three releases a year, so I build release-readiness work into the roadmap for each one.",
+ "backdrop": "stage",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: why is release readiness on the roadmap three times a year?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: Salesforce ships three releases a year.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "3 RELEASES/YEAR",
+   "sfx": "coin"
+  },
+  {
+   "say": "Spring in February, Summer in June, Winter in October. Each gets readiness work.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40
+    }
+   ],
+   "sign": "FEB JUN OCT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno writes a note. Not about it depends, for once.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 68,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce ships three releases a year.",
+   "source": "articles/clouds-and-products/salesforce-ecosystem.md",
+   "evidence": "Salesforce ships three releases a year"
+  },
+  {
+   "claim": "Releases are typically Spring in February, Summer in June and Winter in October.",
+   "source": "articles/clouds-and-products/salesforce-ecosystem.md",
+   "evidence": "typically Spring in February, Summer in June and Winter in October"
+  },
+  {
+   "claim": "Because of the release rhythm, partners and admins plan regular release-readiness work.",
+   "source": "articles/clouds-and-products/salesforce-ecosystem.md",
+   "evidence": "so partners and admins plan regular release-readiness work"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/salesforce-ecosystem.md",
+   "id": "kt:salesforce-ecosystem",
+   "title": "Salesforce Ecosystem",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "27d6292d354c4b6ac9112510bbd0aceb5fde4224"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

@@ -1,0 +1,150 @@
+{
+ "id": "cr-000222",
+ "title": "Nobody approves their own org change",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "My change board weighs each change's risk and security impact, and nobody who builds a change gets to approve it.",
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds a sharing change, then stamps it approved himself.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "y": 55,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRAP: SELF-APPROVE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie winces. Whoever proposes a change must not approve it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "The fix: a change control board weighs risk and security impact, then approves, defers or rejects.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: CCB GATE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips coffee and logs it in the minutes.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 58
+    },
+    {
+     "id": "desk",
+     "x": 62
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Administrators and developers should not be able to both propose and approve their own changes.",
+   "source": "articles/architecture-practice/change-control-board.md",
+   "evidence": "administrators and developers should not be able to both propose and approve their own changes"
+  },
+  {
+   "claim": "The change control board weighs each org change's risk and security impact before release.",
+   "source": "articles/architecture-practice/change-control-board.md",
+   "evidence": "the gate that weighs each org change's risk and security impact before release"
+  },
+  {
+   "claim": "Each request is approved for implementation, deferred or rejected.",
+   "source": "articles/architecture-practice/change-control-board.md",
+   "evidence": "Each request is typically approved for implementation, deferred or rejected"
+  },
+  {
+   "claim": "Board deliberations are recorded in an archivable artifact such as minutes.",
+   "source": "articles/architecture-practice/change-control-board.md",
+   "evidence": "Deliberations are recorded in an archivable artifact such as CCB minutes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/change-control-board.md",
+   "id": "kt:change-control-board",
+   "title": "Change Control Board",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "939ed68a68aaa67eb6b461bcf0b8d98215cf3fb4"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

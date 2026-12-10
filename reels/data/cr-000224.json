@@ -1,0 +1,148 @@
+{
+ "id": "cr-000224",
+ "title": "Fifteen spans means simplify, not escalate",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I treat fifteen object references as logic too complex for formulas and simplify, rather than spend the org-wide bump to twenty.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "gus",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "New formula on Contact. Gus whistles: fifteen object references, maximum.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "?"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 48,
+     "y": 58
+    }
+   ],
+   "sign": "MAX: 15",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex grins and asks Support for twenty.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 60,
+     "y": 55
+    }
+   ],
+   "sign": "TRAP: ASK FOR 20",
+   "sfx": "jump"
+  },
+  {
+   "say": "But twenty is the hard ceiling, and it applies to every object in the org.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "shake"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, Archie reads fifteen as a warning: the logic is too complex. Simplify.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 78
+    }
+   ],
+   "sign": "INSTEAD: SIMPLIFY",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The save error says the object has reached the maximum of 15 object references.",
+   "source": "articles/data-model/spanning-relationships-limit.md",
+   "evidence": "the object has reached the maximum of 15 object references"
+  },
+  {
+   "claim": "Support can raise the limit to 20 per object, a hard maximum.",
+   "source": "articles/data-model/spanning-relationships-limit.md",
+   "evidence": "can raise the limit to 20 per object, which the article calls a hard maximum"
+  },
+  {
+   "claim": "The increase applies to every object in the org.",
+   "source": "articles/data-model/spanning-relationships-limit.md",
+   "evidence": "The increase applies to every object in the org"
+  },
+  {
+   "claim": "Reaching 15 is a sign the logic is too complex for the formula engine.",
+   "source": "articles/data-model/spanning-relationships-limit.md",
+   "evidence": "a sign that the logic is too complex for the formula engine"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/spanning-relationships-limit.md",
+   "id": "kt:spanning-relationships-limit",
+   "title": "Spanning Relationships Limit",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "1502933dd0cd265dfcab6324d0b674f3acfc6d50"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

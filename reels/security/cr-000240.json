@@ -1,0 +1,150 @@
+{
+ "id": "cr-000240",
+ "title": "A page layout is not field security",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I'd hide sensitive fields with field-level security in permission sets, because a page layout only shapes the experience.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a sensitive field hidden. Dex drags it off the page layout.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 45
+    }
+   ],
+   "sign": "TRAP: LAYOUT HIDE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: found it! Reports, list views, search and the API still reach it.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 75,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "The fix: field-level security in a permission set. The only reliable lock.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 78,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: FLS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Layouts just shape the experience. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A field removed from a page layout is still reachable through reports, list views, search and APIs.",
+   "source": "articles/security-and-sharing/field-level-security.md",
+   "evidence": "still leaves it reachable through reports, list views, search and APIs"
+  },
+  {
+   "claim": "Field permissions are the only reliable way to keep a user away from a field.",
+   "source": "articles/security-and-sharing/field-level-security.md",
+   "evidence": "field permissions are the only reliable way to keep a user away from a field"
+  },
+  {
+   "claim": "Trailhead recommends granting field permissions in permission sets and permission set groups.",
+   "source": "articles/security-and-sharing/field-level-security.md",
+   "evidence": "Trailhead recommends doing it in permission sets and permission set groups"
+  },
+  {
+   "claim": "Page layouts and record types should be used only to shape the user experience.",
+   "source": "articles/security-and-sharing/field-level-security.md",
+   "evidence": "Use page layouts and record types only to shape the user experience"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/field-level-security.md",
+   "id": "kt:field-level-security",
+   "title": "Field-Level Security",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "3210d62a2d22a4659f94ad378f4f294f38635fb3"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

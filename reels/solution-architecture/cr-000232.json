@@ -1,0 +1,139 @@
+{
+ "id": "cr-000232",
+ "title": "Keep branching in the flow, not the LWC",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "A custom screen component owns the special UI; I keep the logic, data and screen-skipping in the flow itself.",
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds a custom flow screen component and hides all the branching inside.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62,
+     "y": 58
+    }
+   ],
+   "sign": "TRAP: LOGIC IN LWC",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Now it skips screens on its own, and Ada can't see why.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 48
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "The fix: the component brings UI. The flow owns logic, data and navigation.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 80
+    }
+   ],
+   "sign": "FIX: FLOW BRANCHES",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Screen skipping lives in flow elements. Navigation events answer user clicks.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With a custom screen component, the flow itself keeps owning the logic, data and navigation.",
+   "source": "articles/automation/custom-flow-screen-components.md",
+   "evidence": "while the flow itself keeps owning the logic, data and navigation"
+  },
+  {
+   "claim": "Screen-skipping logic belongs in flow elements.",
+   "source": "articles/automation/custom-flow-screen-components.md",
+   "evidence": "screen-skipping logic belongs in flow elements"
+  },
+  {
+   "claim": "Navigation events belong in handlers for user actions.",
+   "source": "articles/automation/custom-flow-screen-components.md",
+   "evidence": "navigation events belong in handlers for user actions"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/custom-flow-screen-components.md",
+   "id": "kt:custom-flow-screen-components",
+   "title": "Custom Flow Screen Components",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "99b8bf04a55ddbd25e2e23dccbb83331b00c1848"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

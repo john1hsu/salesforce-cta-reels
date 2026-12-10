@@ -1,0 +1,140 @@
+{
+ "id": "cr-000228",
+ "title": "API-level tests over brittle UI tests",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd test at the API level, and keep UI tests for places like a managed package where the source isn't available.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex records two hundred click-through browser tests. Very proud.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 60,
+     "y": 58
+    },
+    {
+     "id": "trophy",
+     "x": 76
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Then a release changes the interface, and the suite turns red.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 60,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie weighs it: API-level tests are preferred. UI tests break when the interface moves.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "API VS UI TESTS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "UI tests earn their keep where the source isn't yours, like a managed package.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API-level tests are preferable to UI tests.",
+   "source": "articles/architecture-practice/testing-strategy.md",
+   "evidence": "API-level tests are preferable to UI tests"
+  },
+  {
+   "claim": "UI tests break when a release changes the interface.",
+   "source": "articles/architecture-practice/testing-strategy.md",
+   "evidence": "which break when a release changes the interface"
+  },
+  {
+   "claim": "UI tests make sense mainly where source code is unavailable, as with a managed package.",
+   "source": "articles/architecture-practice/testing-strategy.md",
+   "evidence": "where source code is unavailable, as with a managed package"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/testing-strategy.md",
+   "id": "kt:testing-strategy",
+   "title": "Testing Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "810f7295a5e611446f6a23c885d5c27d71eb8809"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

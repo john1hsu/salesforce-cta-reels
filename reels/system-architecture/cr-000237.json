@@ -1,0 +1,147 @@
+{
+ "id": "cr-000237",
+ "title": "Swallowed exception commits half a transfer",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "For a debit and credit I rely on all-or-none and never swallow the exception, because a handled error lets earlier work commit.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A transfer: debit one account, credit another. The credit fails.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 55,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "chest",
+     "x": 80
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Dex wraps it in a try-catch and swallows the error. No red!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 62
+    }
+   ],
+   "sign": "TRAP: SWALLOW IT",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "But rollback only happens when the request fails. Handled, the debit commits alone.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Fix: debit and credit only make sense together. Let all-or-none work.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 78,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: LET IT FAIL",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Avoid catching exceptions just to swallow them.",
+   "source": "articles/platform-architecture/transaction-control.md",
+   "evidence": "Avoid catching exceptions just to swallow them"
+  },
+  {
+   "claim": "The automatic rollback happens only when the request fails.",
+   "source": "articles/platform-architecture/transaction-control.md",
+   "evidence": "the automatic rollback happens only when the request fails"
+  },
+  {
+   "claim": "A handled error lets earlier work commit.",
+   "source": "articles/platform-architecture/transaction-control.md",
+   "evidence": "so a handled error lets earlier work commit"
+  },
+  {
+   "claim": "Rely on default all-or-none behaviour for operations whose parts only make sense together, like the debit and credit of a transfer.",
+   "source": "articles/platform-architecture/transaction-control.md",
+   "evidence": "whose parts only make sense together, such as the debit and credit of a transfer"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/transaction-control.md",
+   "id": "kt:transaction-control",
+   "title": "Transaction Control",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "9f5d3edf13d53faff365af442468518583147693"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

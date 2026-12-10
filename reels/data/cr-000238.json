@@ -1,0 +1,142 @@
+{
+ "id": "cr-000238",
+ "title": "Big object or external object for history",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd keep append-mostly history looked up by key in a big object, and use an external object to read data live where it lives.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants years of billing events per customer. A billion rows.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A big object stores it in Salesforce. An external object reads it live elsewhere.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BIG VS EXTERNAL",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Big objects suit append-mostly data looked up by a known key.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 45,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost, whistles Gus: no triggers or flows, and a fixed index.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 78
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Big objects store data inside Salesforce while external objects read it live from another system.",
+   "source": "articles/data-model/big-objects.md",
+   "evidence": "big objects store it inside Salesforce while external objects read it live from another system"
+  },
+  {
+   "claim": "Big objects suit append-mostly data looked up by a known key.",
+   "source": "articles/data-model/big-objects.md",
+   "evidence": "They suit append-mostly data you look up by a known key"
+  },
+  {
+   "claim": "Big objects have no transactions, triggers, flows, processes or mobile app support.",
+   "source": "articles/data-model/big-objects.md",
+   "evidence": "No transactions, triggers, flows, processes or Salesforce mobile app support"
+  },
+  {
+   "claim": "Once created, a big object index cannot be edited or deleted.",
+   "source": "articles/data-model/big-objects.md",
+   "evidence": "once created the index cannot be edited or deleted"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/big-objects.md",
+   "id": "kt:big-objects",
+   "title": "Big Objects",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "8bd64e51083da6f076e6e92d77d83a1ede35e72b"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

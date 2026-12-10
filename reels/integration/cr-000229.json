@@ -1,0 +1,152 @@
+{
+ "id": "cr-000229",
+ "title": "Connect API for display-ready feeds",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd use Connect API for a display-ready feed in the mobile app, and the general REST API for plain record work.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny's mobile app must show the Chatter feed. Dex starts stitching it from several objects.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 48,
+     "y": 50
+    },
+    {
+     "id": "database",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: Connect API returns localized, display-ready results, not raw records.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CONNECT VS REST",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "For plain record work or SOQL, the general REST API fits better.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Either way, Gus whistles: most Connect calls share the same API rate limits.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 75,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Connect API returns localized, display-ready JSON or XML rather than raw sObject records.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "returning localized, display-ready JSON or XML rather than raw sObject records"
+  },
+  {
+   "claim": "Salesforce singles out mobile feed display as a typical Connect API case.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "Salesforce singles out mobile feed display as a typical case"
+  },
+  {
+   "claim": "For plain record CRUD or SOQL queries, the general REST API or GraphQL API is the better fit.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "or for SOQL queries, the general REST API or GraphQL API is the better"
+  },
+  {
+   "claim": "Most Connect REST API requests share the rate limits of other Salesforce APIs.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "Most Connect REST API requests share the rate limits of other Salesforce APIs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/connect-api.md",
+   "id": "kt:connect-api",
+   "title": "Connect REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "366cfae652c549fa1c194d3a11d8e52ea0a6141c"
+  }
+ ],
+ "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}
