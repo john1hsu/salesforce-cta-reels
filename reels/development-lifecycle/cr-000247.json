@@ -1,0 +1,158 @@
+{
+ "id": "cr-000247",
+ "title": "Building the package inside the partner business org",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd make the partner business org our Dev Hub and build in scratch orgs or developer orgs created from it, never in the org itself.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex starts building the managed package inside the partner business org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68
+    },
+    {
+     "id": "rocket",
+     "x": 85,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: BUILD IN PBO",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Gus whistles: that's a production org for internal business use.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: it runs the business, and it should be your Dev Hub.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead, build in scratch orgs or partner developer orgs created from it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "INSTEAD: SCRATCH",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The partner business org is a production org for internal business use, not a development org.",
+   "source": "articles/devops-and-alm/partner-business-org.md",
+   "evidence": "The PBO is a production org for internal business use"
+  },
+  {
+   "claim": "Use the partner business org for everything that runs the partner business.",
+   "source": "articles/devops-and-alm/partner-business-org.md",
+   "evidence": "Use the PBO for everything that runs the partner business"
+  },
+  {
+   "claim": "Every ISV and OEM partner should designate the partner business org as its Dev Hub.",
+   "source": "articles/devops-and-alm/partner-business-org.md",
+   "evidence": "every ISV and OEM partner should designate the PBO as its Dev Hub"
+  },
+  {
+   "claim": "Build and test in scratch orgs or Partner Developer Edition orgs created from it, not in the PBO itself.",
+   "source": "articles/devops-and-alm/partner-business-org.md",
+   "evidence": "Build and test in scratch orgs or PDEs created from it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/partner-business-org.md",
+   "id": "kt:partner-business-org",
+   "title": "Partner Business Org",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "291aa06c8ed4c3671252f66afc6de8476f6f3358"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

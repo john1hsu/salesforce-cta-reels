@@ -1,0 +1,162 @@
+{
+ "id": "cr-000245",
+ "title": "Relay to AWS or build a subscriber",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Event Relay when the consumer lives in AWS, a Pub/Sub API client otherwise; both draw from the same delivery allocation.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny's events must reach a team that lives entirely in AWS.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "cloud",
+     "x": 80,
+     "y": 20,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie picks Event Relay. No subscriber client to build or host.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "RELAY VS PUB/SUB",
+   "sfx": "coin"
+  },
+  {
+   "say": "Consumer not on AWS, or needs fine control over replay? Then a Pub/Sub API client.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 30
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Either way, Gus counts every delivered event against one shared allocation.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 20,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 80,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SAME ALLOCATION",
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose Event Relay when the consumer lives in AWS.",
+   "source": "articles/integration/event-relay.md",
+   "evidence": "Choose Event Relay when the consumer lives in AWS"
+  },
+  {
+   "claim": "Event Relay removes the need to build and host a subscriber client.",
+   "source": "articles/integration/event-relay.md",
+   "evidence": "it removes the need to build and host a subscriber client"
+  },
+  {
+   "claim": "When the subscriber is not on AWS or needs fine control over flow and replay per client, a Pub/Sub API client is the usual alternative.",
+   "source": "articles/integration/event-relay.md",
+   "evidence": "needs fine control over flow and replay per client"
+  },
+  {
+   "claim": "Event Relay and Pub/Sub API clients both draw from the same delivery allocation.",
+   "source": "articles/integration/event-relay.md",
+   "evidence": "both draw from the same delivery allocation"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/event-relay.md",
+   "id": "kt:event-relay",
+   "title": "Event Relay",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "bdb715908cbd2e25352f1607faaadbcdece71998"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

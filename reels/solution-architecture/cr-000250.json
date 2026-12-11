@@ -1,0 +1,159 @@
+{
+ "id": "cr-000250",
+ "title": "New sales process or just a new layout",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd add a business process only when teams run truly different lifecycles; if just the fields differ, a record type and layout is enough.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Two teams, two sales lifecycles, one object. Dex reaches for code.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 50
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips her coffee: a sales process filters which Stage values a team sees.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 45,
+     "y": 45
+    },
+    {
+     "id": "scales",
+     "x": 55,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PROCESS VS LAYOUT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Only the fields differ? Then a record type and page layout is enough.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Stage entry rules? A process only filters values. Add validation or Flow.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 85,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "RULES: ADD FLOW",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Sales processes filter the opportunity Stage picklist.",
+   "source": "articles/data-model/business-processes.md",
+   "evidence": "sales processes filter the opportunity Stage picklist"
+  },
+  {
+   "claim": "Use multiple business processes when teams truly run different lifecycles on one object.",
+   "source": "articles/data-model/business-processes.md",
+   "evidence": "Use multiple business processes when teams truly run different lifecycles on one object"
+  },
+  {
+   "claim": "If the only difference is the fields or layout people see, a record type with its own page layout is enough.",
+   "source": "articles/data-model/business-processes.md",
+   "evidence": "If the only difference is the fields or layout people see"
+  },
+  {
+   "claim": "To enforce entry criteria between stages, pair the process with validation rules or Flow; the process itself only filters values.",
+   "source": "articles/data-model/business-processes.md",
+   "evidence": "pair the process with validation rules or Flow; the business process itself only filters values"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/business-processes.md",
+   "id": "kt:business-processes",
+   "title": "Business Processes",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e5fec6fd9ed26e469672aaae3c9dabf619dbffac"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

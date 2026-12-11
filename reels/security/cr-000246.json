@@ -1,0 +1,153 @@
+{
+ "id": "cr-000246",
+ "title": "The session cap checkbox that does not exist",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "No checkbox exists; I'd cap sessions with a login flow that counts them, keeping the limit above one for laptop-and-phone users.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "ada",
+  "archie",
+  "gus"
+ ],
+ "myth": "Salesforce has a single Setup checkbox that caps how many sessions one user can hold at once.",
+ "beats": [
+  {
+   "say": "Penny says capping sessions per user is just one checkbox in Setup.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 35
+    }
+   ],
+   "sign": "MYTH: ONE CHECKBOX",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada searches Setup. No such checkbox exists.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "anim": "shake",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 35,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie builds it: a login flow whose plug-in counts the user's existing sessions at login.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 72
+    },
+    {
+     "id": "door",
+     "x": 12
+    }
+   ],
+   "sign": "BUSTED: LOGIN FLOW",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Over the limit, the login never completes. Keep it above one for laptop-plus-phone users.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "LIMIT > 1",
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce has no single Setup checkbox that caps how many sessions a user may hold at the same time.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "Salesforce has no single Setup checkbox that caps how many sessions"
+  },
+  {
+   "claim": "The documented pattern is a login flow that counts the user's existing sessions at login.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "a login flow that counts the user's existing sessions at login"
+  },
+  {
+   "claim": "Over the limit, the flow forces a logout so the login never completes.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "so the login never completes"
+  },
+  {
+   "claim": "Keep the limit above 1 if users legitimately work from a laptop and a phone at once.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "Keep the limit above 1 if users legitimately work from a laptop"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/concurrent-session-limits.md",
+   "id": "kt:concurrent-session-limits",
+   "title": "Concurrent Session Limits",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "b451f5f480dd5d6772df84764fa8c5fd8f8431fe"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

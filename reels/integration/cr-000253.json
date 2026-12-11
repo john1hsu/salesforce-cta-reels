@@ -1,0 +1,163 @@
+{
+ "id": "cr-000253",
+ "title": "Why a spec and not hand-written callouts",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "External Services, because the API has an OpenAPI spec and flows, agents and Apex share one typed integration definition.",
+ "backdrop": "mailroom",
+ "cast": [
+  "juno",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno: why External Services, not hand-written Apex callouts?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "WHY NOT APEX?",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the API has an OpenAPI spec, and flows, agents and Apex all call it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "grow"
+    }
+   ],
+   "sign": "ONE SPEC",
+   "sfx": "coin"
+  },
+  {
+   "say": "One registration gives flow actions and typed Apex. Secrets stay in the named credential.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "No spec, simple JSON? Flow's HTTP Callout action generates it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "NO SPEC? HTTP CALL",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use External Services when the API has an OpenAPI description and the consumers are flows, agents or Apex that benefit from typed inputs and outputs.",
+   "source": "articles/integration/external-services.md",
+   "evidence": "the consumers are flows, agents or Apex that benefit from typed inputs and outputs"
+  },
+  {
+   "claim": "The same registration produces type-safe Apex, so code and clicks share one integration definition.",
+   "source": "articles/integration/external-services.md",
+   "evidence": "so code and clicks share one integration definition"
+  },
+  {
+   "claim": "A named credential holds the endpoint and authentication, so secrets never live in the spec or in flows.",
+   "source": "articles/integration/external-services.md",
+   "evidence": "so secrets never live in the spec or in flows"
+  },
+  {
+   "claim": "If no spec exists and the payloads are simple JSON, the Flow HTTP Callout action generates the registration for you.",
+   "source": "articles/integration/external-services.md",
+   "evidence": "If no spec exists and the payloads are simple JSON"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/external-services.md",
+   "id": "kt:external-services",
+   "title": "External Services",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "2001b6c1b536481ae8561bb61d375ead18543b91"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

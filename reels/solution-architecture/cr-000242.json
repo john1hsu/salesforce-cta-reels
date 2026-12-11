@@ -1,0 +1,165 @@
+{
+ "id": "cr-000242",
+ "title": "Flow-powered batches without writing Apex",
+ "style": "defend",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Batch Management, because our per-record logic is already a flow; I'd switch to Batch Apex for complex logic or no industry license.",
+ "backdrop": "office",
+ "cast": [
+  "juno",
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: why a flow-based batch job here, and not Batch Apex?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 50
+    }
+   ],
+   "sign": "WHY NOT APEX?",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada: our per-record logic is already a flow. This adds sized batches and retries, no code.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 45,
+     "y": 45
+    },
+    {
+     "id": "gear",
+     "x": 60,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "sign": "NO CODE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Failed records rerun on their own, not the whole job.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 60,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "chart",
+     "x": 82
+    }
+   ],
+   "sign": "RETRY FAILED ONLY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie's catch: complex logic, or no industry cloud license? Then Batch Apex.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NO LICENSE? APEX",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Batch Management suits admins who already express per-record logic as an autolaunched flow.",
+   "source": "articles/automation/batch-management.md",
+   "evidence": "already express per-record logic as an autolaunched flow"
+  },
+  {
+   "claim": "It adds sized batches, automatic retries, per-part monitoring and failed-record resubmission without code.",
+   "source": "articles/automation/batch-management.md",
+   "evidence": "sized batches, automatic retries, per-part monitoring and failed-record resubmission without code"
+  },
+  {
+   "claim": "The Submit Failed Records Batch Job action reruns only the chosen failed record IDs instead of the whole job.",
+   "source": "articles/automation/batch-management.md",
+   "evidence": "reruns only the chosen failed record IDs from a parent batch job"
+  },
+  {
+   "claim": "Batch Apex is the better fit for complex Apex logic or an org without an industry-cloud license.",
+   "source": "articles/automation/batch-management.md",
+   "evidence": "complex Apex logic or an org without an industry-cloud license"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/batch-management.md",
+   "id": "kt:batch-management",
+   "title": "Batch Management",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "6edd2a5903203b97573296d0bdc30d62269cb58a"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

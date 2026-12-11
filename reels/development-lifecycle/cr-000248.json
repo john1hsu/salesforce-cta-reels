@@ -1,0 +1,161 @@
+{
+ "id": "cr-000248",
+ "title": "Which sandbox hosts user acceptance testing",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd run UAT in a Full Copy where possible for realistic feedback, masking sensitive data, and give load tests their own sandbox.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Which sandbox hosts user acceptance testing? Penny calls it a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 25
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Partial Copy: metadata plus a data sample. Good enough for acceptance testing.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 45,
+     "y": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 25
+    }
+   ],
+   "sign": "PARTIAL VS FULL",
+   "sfx": "coin"
+  },
+  {
+   "say": "Full Copy: real business conditions, more realistic feedback. Mask the sensitive data.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "scale": 4,
+     "anim": "grow"
+    },
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "And load tests get their own sandbox, so testers aren't locked out.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sign": "LOAD: OWN SANDBOX",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Partial Copy sandbox holds metadata plus a sample of data and suits quality assurance work such as UAT.",
+   "source": "articles/architecture-practice/user-acceptance-testing.md",
+   "evidence": "metadata plus a sample of data, as suited to quality assurance work such as UAT"
+  },
+  {
+   "claim": "A Full Copy sandbox reproduces real business conditions and gives more realistic feedback.",
+   "source": "articles/architecture-practice/user-acceptance-testing.md",
+   "evidence": "a Full Copy sandbox reproduces real business conditions and gives more realistic feedback"
+  },
+  {
+   "claim": "Salesforce advises masking sensitive data in test environments.",
+   "source": "articles/architecture-practice/user-acceptance-testing.md",
+   "evidence": "advises masking sensitive data in test environments"
+  },
+  {
+   "claim": "Dedicate a sandbox to load testing, since a shared UAT sandbox is unavailable for functional testing while load tests run.",
+   "source": "articles/architecture-practice/user-acceptance-testing.md",
+   "evidence": "a shared UAT sandbox is unavailable for functional testing while load tests run"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/user-acceptance-testing.md",
+   "id": "kt:user-acceptance-testing",
+   "title": "User Acceptance Testing",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "7b5a22cdcd8b1459d6907e32a9b8fd7860bc85dc"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

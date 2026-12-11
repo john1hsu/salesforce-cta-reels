@@ -1,0 +1,158 @@
+{
+ "id": "cr-000244",
+ "title": "The sixty-page charter that never got signed",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I keep the charter under five pages, need, objectives and scope, and leave schedules and task lists for the plan after approval.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's charter is sixty pages, with every task and date mapped out.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 35,
+     "scale": 5,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TRAP: MEGA CHARTER",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Approval stalls. By the time anyone signs, it's already stale.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 60,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "calendar",
+     "x": 80
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips her coffee: schedules and task lists belong in the plan that follows approval.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead: under five pages. Business need, objectives, high-level scope. Then the plan.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "whiteboard",
+     "x": 85
+    }
+   ],
+   "sign": "FIX: UNDER 5 PAGES",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A long charter slows approval and goes stale.",
+   "source": "articles/architecture-practice/project-charter.md",
+   "evidence": "a long charter slows approval and goes stale"
+  },
+  {
+   "claim": "Detailed schedules and task lists belong in the project management plan that follows approval, not in the charter.",
+   "source": "articles/architecture-practice/project-charter.md",
+   "evidence": "detailed schedules and task lists belong in the plan that follows approval"
+  },
+  {
+   "claim": "A project-management text suggests keeping a charter under five pages.",
+   "source": "articles/architecture-practice/project-charter.md",
+   "evidence": "suggests keeping one under five pages"
+  },
+  {
+   "claim": "Core charter content includes the business need, objectives and high-level scope.",
+   "source": "articles/architecture-practice/project-charter.md",
+   "evidence": "the business need, objectives and success criteria, high-level in-scope and out-of-scope items"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/project-charter.md",
+   "id": "kt:project-charter",
+   "title": "Project Charter",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "4b0984ca61aeeafe4eefe317fd07a9084a18e6a8"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

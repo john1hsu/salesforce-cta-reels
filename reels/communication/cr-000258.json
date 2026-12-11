@@ -1,0 +1,146 @@
+{
+ "id": "cr-000258",
+ "title": "Acceptance criteria that prescribe a button",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "My acceptance criteria state intent, not a solution, and each one passes or fails on its own.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's acceptance criterion: the manager clicks a green Approve button.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: A SOLUTION",
+   "sfx": "blip"
+  },
+  {
+   "say": "That locks in a design before anyone has even discussed one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 65,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada: criteria describe intent, not a solution. Each one passes or fails on its own.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 45
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Instead: the manager can approve or reject a discounted price.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: STATE INTENT",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Acceptance criteria describe intent, not a solution.",
+   "source": "articles/architecture-practice/user-stories.md",
+   "evidence": "Criteria describe intent, not a solution"
+  },
+  {
+   "claim": "Each acceptance criterion has a clear pass/fail result that can be tested on its own.",
+   "source": "articles/architecture-practice/user-stories.md",
+   "evidence": "a clear pass/fail result that can be tested on its own"
+  },
+  {
+   "claim": "User stories give freedom from locking in specification details too early.",
+   "source": "articles/architecture-practice/user-stories.md",
+   "evidence": "freedom from locking in specification details too early"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/user-stories.md",
+   "id": "kt:user-stories",
+   "title": "User Stories",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "771bc33d654f6e4643955403a9628ea863d64d6d"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

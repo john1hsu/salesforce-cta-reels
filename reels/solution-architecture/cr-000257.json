@@ -1,0 +1,158 @@
+{
+ "id": "cr-000257",
+ "title": "Tap on the shoulder or an email",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Custom notifications for in-app nudges with one tap to the record; email alerts for anyone outside Salesforce or a templated body.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "An approval is waiting. Penny wants the approver pinged right now.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 60,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "phone",
+     "x": 80
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Inside Salesforce or the mobile app? A custom notification. One tap opens the record.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "phone",
+     "x": 48,
+     "y": 55,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NOTIFY VS EMAIL",
+   "sfx": "coin"
+  },
+  {
+   "say": "Recipient outside Salesforce, or needs a templated body? An email alert.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 40,
+     "y": 35,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada: send it asynchronously, so a failed ping can't roll back the save.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 45
+    }
+   ],
+   "sign": "SEND IT ASYNC",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Custom notifications fit when the recipient works in Lightning Experience or the mobile app.",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "a good fit when the recipient works in Lightning Experience or the mobile app"
+  },
+  {
+   "claim": "With a custom notification, one tap should take the recipient to the record.",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "one tap should take them to the record"
+  },
+  {
+   "claim": "Use email alerts when the message must reach someone outside Salesforce or needs a formatted, templated body.",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "when the message must reach someone outside Salesforce, or needs a formatted, templated body"
+  },
+  {
+   "claim": "Send on an asynchronous path so a failed notification doesn't roll back the record save that triggered it.",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "so a failed notification doesn't roll back the record save that triggered it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/custom-notifications.md",
+   "id": "kt:custom-notifications",
+   "title": "Custom Notifications",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "ee71cb6f2ef7c3f3e01d421384787773511320ee"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

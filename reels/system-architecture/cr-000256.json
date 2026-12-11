@@ -1,0 +1,155 @@
+{
+ "id": "cr-000256",
+ "title": "An index is a candidate, not a promise",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "An index is only a candidate, so I prove selectivity with the Query Plan and avoid null filters that force a full scan.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "Once a field has a custom index, every query filtering on it will use the index.",
+ "beats": [
+  {
+   "say": "Dex got Support to index his field. Now every query flies, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sign": "MYTH: INDEX = FAST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Gus: an index is just a candidate. The optimizer checks selectivity first.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Custom indexes face stricter thresholds. And a filter on null forces a full scan.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 65
+    },
+    {
+     "id": "hourglass",
+     "x": 82,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Busted: check the Query Plan before you promise speed.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 15
+    }
+   ],
+   "sign": "BUSTED: QUERY PLAN",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An index is only a candidate: the query optimizer still checks whether the filter is selective enough.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "the query optimizer still checks whether the filter is selective enough"
+  },
+  {
+   "claim": "Custom indexes face stricter selectivity thresholds than standard ones.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "custom indexes face stricter thresholds than standard ones"
+  },
+  {
+   "claim": "By default an index omits rows where the field is empty, so a filter on null forces a full scan.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "By default an index omits rows where the field is empty"
+  },
+  {
+   "claim": "The Query Plan tool compares the cost of each candidate path, where a table scan signals trouble.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "compare the cost of each candidate path, where a table scan signals trouble"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/custom-indexes.md",
+   "id": "kt:custom-indexes",
+   "title": "Custom Indexes",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "ac15df44223bc6dbf03ec731e1411f7c9b5437b9"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

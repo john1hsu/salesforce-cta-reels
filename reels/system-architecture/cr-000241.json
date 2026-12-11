@@ -1,0 +1,153 @@
+{
+ "id": "cr-000241",
+ "title": "Cursor chain or another batch job",
+ "style": "tradeoff",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd chain a Queueable over an Apex cursor to free batch slots, adding a finalizer since I give up batch's per-chunk error isolation.",
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Millions of rows tonight, and the batch queue is already jammed.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70
+    },
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus reminds everyone: only five active Batch Apex jobs per org.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 20,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 80
+    }
+   ],
+   "sign": "BATCH: 5 ACTIVE",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie chains a Queueable over a cursor. No batch slot, no flex queue.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 65,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CURSOR VS BATCH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The cost: batch gave fixed scope and built-in error isolation per chunk. Add a finalizer.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "+ FINALIZER",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Batch Apex allows only five active jobs per org.",
+   "source": "articles/platform-architecture/apex-cursors.md",
+   "evidence": "Batch Apex allows only five active jobs per org"
+  },
+  {
+   "claim": "A chained Queueable job over a cursor uses no batch slot and never enters the flex queue.",
+   "source": "articles/platform-architecture/apex-cursors.md",
+   "evidence": "uses no batch slot and never enters the flex queue"
+  },
+  {
+   "claim": "Batch Apex still offers a fixed scope size and built-in error isolation per chunk.",
+   "source": "articles/platform-architecture/apex-cursors.md",
+   "evidence": "fixed scope size, sequential execution and built-in error isolation per chunk"
+  },
+  {
+   "claim": "Pair the cursor chain with a Transaction Finalizer to isolate errors per Queueable transaction.",
+   "source": "articles/platform-architecture/apex-cursors.md",
+   "evidence": "Pair it with a Transaction Finalizer to isolate errors per Queueable transaction"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/apex-cursors.md",
+   "id": "kt:apex-cursors",
+   "title": "Apex Cursors",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "a5ae6d7ee6f4cb64029a78201c36cae7f7690e8a"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

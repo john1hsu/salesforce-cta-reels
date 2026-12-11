@@ -1,0 +1,158 @@
+{
+ "id": "cr-000251",
+ "title": "Six primary personas means no primary persona",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd name one primary persona, two at most, and rank features by value to them against technical difficulty.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the new console to delight all six personas equally. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 65,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: 6 PRIMARIES",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Scope balloons. Too many primary personas makes it far too broad.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: one primary persona, two at most. The rest are secondary.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead, rank features by value to that primary persona against technical difficulty.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: ONE PRIMARY",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Too many primary personas makes scope too broad.",
+   "source": "articles/architecture-practice/user-personas.md",
+   "evidence": "too many primary personas does the opposite and makes scope too broad"
+  },
+  {
+   "claim": "Pick one primary persona, two at most, whom the interface must satisfy.",
+   "source": "articles/architecture-practice/user-personas.md",
+   "evidence": "Pick one primary persona (two at most) whom the interface must satisfy"
+  },
+  {
+   "claim": "Other personas are secondary personas who use the interface less often.",
+   "source": "articles/architecture-practice/user-personas.md",
+   "evidence": "plus secondary personas who use it less often"
+  },
+  {
+   "claim": "Rank features on value to the primary persona against technical difficulty.",
+   "source": "articles/architecture-practice/user-personas.md",
+   "evidence": "rank features on value to the primary persona against technical difficulty"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/user-personas.md",
+   "id": "kt:user-personas",
+   "title": "User Personas",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "ba076f89c8b01c7515b731baeb8f2b893480fdfb"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

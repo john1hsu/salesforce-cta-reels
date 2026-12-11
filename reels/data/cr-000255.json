@@ -1,0 +1,154 @@
+{
+ "id": "cr-000255",
+ "title": "A synced checkbox or a checkbox formula",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "A derived flag becomes a checkbox formula so it never drifts, accepting it can't be search criteria; unknowns get a picklist.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex syncs a Hot Deal checkbox with a flow on every edit.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 65,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "flame",
+     "x": 85
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada: derived from other fields? Use a checkbox formula. It never drifts.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FORMULA VS STORED",
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost: calculated formulas can't be used as search criteria.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 25,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Might the answer be unknown? Then a picklist, not a checkbox.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 15,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "UNKNOWN? PICKLIST",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A checkbox formula is often better than a stored checkbox kept in sync by automation.",
+   "source": "articles/data-model/checkbox-fields.md",
+   "evidence": "better than a stored checkbox kept in sync by automation"
+  },
+  {
+   "claim": "If the flag can be derived from other fields, prefer a checkbox formula so it never drifts.",
+   "source": "articles/data-model/checkbox-fields.md",
+   "evidence": "prefer a checkbox formula so it never drifts"
+  },
+  {
+   "claim": "Formula fields are calculated and so cannot be used as search criteria.",
+   "source": "articles/data-model/checkbox-fields.md",
+   "evidence": "formula fields are calculated and so cannot be used as search criteria"
+  },
+  {
+   "claim": "If the answer can be unknown or might grow beyond two states, a picklist is a safer choice.",
+   "source": "articles/data-model/checkbox-fields.md",
+   "evidence": "If the answer can be unknown, or might grow beyond two states"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/checkbox-fields.md",
+   "id": "kt:checkbox-fields",
+   "title": "Checkbox Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "d387082ae082ae392b9aeba227e71eda254f4ef7"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

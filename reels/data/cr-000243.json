@@ -1,0 +1,167 @@
+{
+ "id": "cr-000243",
+ "title": "Cascade or restrict on a custom lookup",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd request Cascade only for custom children that may safely skip sharing checks, and Restrict when orphans would corrupt reporting.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants tracking records gone whenever their parent goes.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Cascade on a lookup? Only Salesforce Support can switch it on.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 35,
+     "y": 35,
+     "anim": "pulse"
+    },
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 35
+    }
+   ],
+   "sign": "CASCADE VS BLOCK",
+   "sfx": "coin"
+  },
+  {
+   "say": "It deletes children without checking the deleter's sharing access. Use it only when that's safe.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "shield",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Orphans would corrupt reports or integrations? Choose Restrict instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    },
+    {
+     "id": "chart",
+     "x": 42,
+     "y": 35
+    }
+   ],
+   "sign": "ORPHANS? RESTRICT",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Cascade option on lookups is disabled by default and an org gets it only through Salesforce Support.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "an org gets it only through Salesforce Support"
+  },
+  {
+   "claim": "A cascading delete removes child records without checking the deleting user's sharing access.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "removes child records without checking the deleting user's sharing access"
+  },
+  {
+   "claim": "Request Cascade only for custom child objects that should vanish with their parent and may safely skip sharing checks.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "should vanish with their parent and whose deletion may safely skip sharing checks"
+  },
+  {
+   "claim": "Use Restrict when orphaned children would corrupt reporting or integrations.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "use Restrict when orphaned children would corrupt reporting or integrations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/cascade-delete-behavior.md",
+   "id": "kt:cascade-delete-behavior",
+   "title": "Cascade Delete Behavior",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "4e9aaaf7dfb8d1aee23ebf246ad0207470e3003a"
+  }
+ ],
+ "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}
