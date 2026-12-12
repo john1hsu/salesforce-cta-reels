@@ -1,0 +1,156 @@
+{
+ "id": "cr-000277",
+ "title": "Console or standard, chosen up front",
+ "style": "tradeoff",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd give agents a console app and reps standard navigation, and decide up front, because switching later means building a new app.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "gus",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny: agents juggle many cases at once. Reps work one deal at a time.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "box",
+     "x": 50,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: agents get console navigation. Records open in workspace tabs, related ones in subtabs.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 30
+    },
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CONSOLE VS STD NAV",
+   "sfx": "coin"
+  },
+  {
+   "say": "Reps get standard navigation, record by record.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "y": 35
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: pick up front. Switching style later means building a new app.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 55
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Console navigation suits high-volume, multitasking work such as service agents juggling cases.",
+   "source": "articles/platform-architecture/lightning-apps.md",
+   "evidence": "console navigation for high-volume, multitasking work"
+  },
+  {
+   "claim": "A console app opens each record in a workspace tab and its related records in subtabs.",
+   "source": "articles/platform-architecture/lightning-apps.md",
+   "evidence": "opens each record in a workspace tab and its related records in subtabs"
+  },
+  {
+   "claim": "Standard navigation suits record-by-record work.",
+   "source": "articles/platform-architecture/lightning-apps.md",
+   "evidence": "standard navigation for record-by-record work"
+  },
+  {
+   "claim": "The navigation style is fixed after creation, so decide up front; switching later means building a new app.",
+   "source": "articles/platform-architecture/lightning-apps.md",
+   "evidence": "decide the style up front; switching later means building a new app"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/lightning-apps.md",
+   "id": "kt:lightning-apps",
+   "title": "Lightning Apps",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "2527bde75aa24c2840272fbc9e810bf6fc544baf"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

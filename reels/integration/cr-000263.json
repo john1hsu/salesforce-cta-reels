@@ -1,0 +1,176 @@
+{
+ "id": "cr-000263",
+ "title": "Why Canvas and not a plain iframe",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd use Canvas over a plain iframe because the app needs authentication and context, and I accept the third-party iframe limits.",
+ "backdrop": "office",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie embeds a shipping app on the account page with Canvas.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not just a plain iframe?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CANVAS VS IFRAME",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: a bare frame only shows it. Canvas adds authentication, context, and messaging back to Salesforce.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 55,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost: browsers may block cookies in its third-party frame.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 65,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Juno nods. No note.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Canvas is a richer option than framing a site with a Web tab or a plain HTML iframe.",
+   "source": "articles/integration/canvas-apps.md",
+   "evidence": "richer option than simply framing a site with a Web tab"
+  },
+  {
+   "claim": "A canvas app gets authentication, context and a messaging channel back to the org.",
+   "source": "articles/integration/canvas-apps.md",
+   "evidence": "the app gets authentication, context and a messaging channel back to the org"
+  },
+  {
+   "claim": "Because a canvas app runs in a third-party iframe, browsers may block its cookies and local storage.",
+   "source": "articles/integration/canvas-apps.md",
+   "evidence": "browsers may block its cookies and local storage"
+  },
+  {
+   "claim": "Canvas surfaces an existing third-party web application inside Salesforce.",
+   "source": "articles/integration/canvas-apps.md",
+   "evidence": "expose an existing third-party web application inside the Salesforce user interface"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/canvas-apps.md",
+   "id": "kt:canvas-apps",
+   "title": "Canvas Framework",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "28b645b0f6a83743233db731b1380df2cc74a055"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

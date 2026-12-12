@@ -1,0 +1,177 @@
+{
+ "id": "cr-000261",
+ "title": "Explore early, regression test in preview",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd explore in a pre-release org, but regression test in a preview sandbox, where my own metadata meets the new release.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Release day looms. Will Penny's setup survive?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex grabs a pre-release org: a very early build, weeks ahead!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "y": 35,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: it's stand-alone, not a copy of your org.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 45,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PRE-REL VS PREVIEW",
+   "sfx": "boing"
+  },
+  {
+   "say": "Regression goes to a preview sandbox: new release, your metadata.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 15
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Pre-release is for exploring. It isn't built for scale.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 20
+    },
+    {
+     "id": "coffee",
+     "x": 78,
+     "y": 60
+    }
+   ],
+   "sign": "EXPLORE ONLY",
+   "sfx": "whoosh"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A pre-release org runs a very early build of the next release, before the preview window.",
+   "source": "articles/devops-and-alm/pre-release-orgs.md",
+   "evidence": "a very early build of the latest version"
+  },
+  {
+   "claim": "A pre-release org is stand-alone, not a copy of your org, so testing customizations belongs in a preview sandbox.",
+   "source": "articles/devops-and-alm/pre-release-orgs.md",
+   "evidence": "It is a separate environment, not a copy of your org"
+  },
+  {
+   "claim": "For regression testing, a sandbox on a preview instance gets the release with your metadata in place.",
+   "source": "articles/devops-and-alm/pre-release-orgs.md",
+   "evidence": "a sandbox on a preview instance gets the release with your metadata in place"
+  },
+  {
+   "claim": "A pre-release build is not built to handle scale.",
+   "source": "articles/devops-and-alm/pre-release-orgs.md",
+   "evidence": "a pre-release build is not built to handle scale"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/pre-release-orgs.md",
+   "id": "kt:pre-release-orgs",
+   "title": "Pre-Release Orgs",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "075915cd1b761a52deea9b5636636b8cdb3c79db"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

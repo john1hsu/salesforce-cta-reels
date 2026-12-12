@@ -1,0 +1,147 @@
+{
+ "id": "cr-000264",
+ "title": "Compact layouts do not follow profiles",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Compact layouts can't be assigned by profile, so I'd vary key fields with record type overrides or a Dynamic Highlights Panel.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants reps and agents to see different key fields atop a record.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex beams: one compact layout per profile!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 25,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: BY PROFILE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Gus whistles. No profile assignment: one compact layout serves every user.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips coffee. Different record kinds? Record type overrides. One page? A Dynamic Highlights Panel.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "y": 55,
+     "anim": "bob"
+    },
+    {
+     "id": "whiteboard",
+     "x": 18
+    }
+   ],
+   "sign": "FIX: RT OVERRIDE",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "There is no assignment by profile: one compact layout applies to all users of the object.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "one compact layout applies to all users of the object"
+  },
+  {
+   "claim": "Record type overrides let each record type use a different compact layout.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "record type overrides let each record type use a different compact layout"
+  },
+  {
+   "claim": "For a specific record page, Dynamic Forms with the Dynamic Highlights Panel is the alternative to changing the compact layout.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "Dynamic Forms with the Dynamic Highlights Panel on that page is the alternative"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/compact-layouts.md",
+   "id": "kt:compact-layouts",
+   "title": "Compact Layouts",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "bfadd34590b19dbb9ba034380244c2cb0b37ff69"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

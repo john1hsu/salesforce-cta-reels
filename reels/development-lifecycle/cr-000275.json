@@ -1,0 +1,153 @@
+{
+ "id": "cr-000275",
+ "title": "Salesforce has no undo release button",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "A Salesforce rollback is a second, pre-built release: the previous metadata plus a destructive manifest for what the release added.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "If a release breaks production, Salesforce can simply roll the deployment back.",
+ "beats": [
+  {
+   "say": "Dex relaxes: if the release goes wrong, Salesforce just rolls it back.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "y": 35,
+     "anim": "rise"
+    }
+   ],
+   "sign": "MYTH: AUTO UNDO",
+   "sfx": "powerup"
+  },
+  {
+   "say": "That only covers failed deploys. A successful one has no undo.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 48
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: rollback is a second, pre-built release: old metadata plus a destructive manifest.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 55,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 25,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 82
+    }
+   ],
+   "sign": "BUSTED: PLAN B",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex starts writing one. Before launch, this time.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 20
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Metadata API deployment that hits an error fails as a whole and is rolled back.",
+   "source": "articles/devops-and-alm/rollback-plan.md",
+   "evidence": "fails the whole deploy and rolls it back"
+  },
+  {
+   "claim": "That atomic rollback does nothing once a deployment has succeeded.",
+   "source": "articles/devops-and-alm/rollback-plan.md",
+   "evidence": "it does nothing once a deployment has succeeded"
+  },
+  {
+   "claim": "A Salesforce rollback plan is a second, pre-built release carrying the previous metadata, not a switch you flip.",
+   "source": "articles/devops-and-alm/rollback-plan.md",
+   "evidence": "a Salesforce rollback plan is a second, pre-built release, not a switch you flip"
+  },
+  {
+   "claim": "A destructive manifest removes components the release introduced.",
+   "source": "articles/devops-and-alm/rollback-plan.md",
+   "evidence": "A destructive manifest removes components the release introduced"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/rollback-plan.md",
+   "id": "kt:rollback-plan",
+   "title": "Rollback Plan",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "a3a1e230d09a82867ad5193312503c0e9f555e6c"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

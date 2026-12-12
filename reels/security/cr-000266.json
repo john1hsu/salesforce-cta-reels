@@ -1,0 +1,150 @@
+{
+ "id": "cr-000266",
+ "title": "Hiding a button is not access control",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I treat Dynamic Actions filters as page design, not access control, because an unreadable filter field counts as a match.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's quick one: hide the Approve Discount button from interns.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex adds a Dynamic Actions filter on a field interns can't read. Done!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 25,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: HIDDEN FIELD",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Gus whistles: an unreadable filter field counts as a match. The button shows.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 55
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie sums up: filters tidy the page. They don't enforce access.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 15
+    }
+   ],
+   "sign": "FIX: TIDY ONLY",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If a user cannot access the field a filter checks, that criterion evaluates to true, so the action can still appear.",
+   "source": "articles/platform-architecture/dynamic-actions.md",
+   "evidence": "that criterion evaluates to true, so the action can still appear"
+  },
+  {
+   "claim": "Visibility filters shape the page rather than enforce access.",
+   "source": "articles/platform-architecture/dynamic-actions.md",
+   "evidence": "Visibility filters shape the page rather than enforce access"
+  },
+  {
+   "claim": "Because an unreadable filter field counts as a match, a rule on a hidden field is not a reliable way to keep an action from a user.",
+   "source": "articles/platform-architecture/dynamic-actions.md",
+   "evidence": "because an unreadable filter field counts as a match"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/dynamic-actions.md",
+   "id": "kt:dynamic-actions",
+   "title": "Dynamic Actions",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "4f84e91519850839b8d00ad0c2b5805f1b2b94e2"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

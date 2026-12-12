@@ -1,0 +1,190 @@
+{
+ "id": "cr-000265",
+ "title": "Consent lives in one place, per address",
+ "style": "defend",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd keep consent centrally in Data 360 per contact point, so an unsubscribe in one cloud stops messages from the others.",
+ "backdrop": "mailroom",
+ "cast": [
+  "archie",
+  "juno",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Archie keeps every opt-in and opt-out centrally in Data 360.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52
+    },
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not a checkbox on the Contact?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: one central record. Unsubscribe in one cloud, and the others stop too.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 55
+    },
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "ONE SOURCE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Each send checks that exact email address.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 80
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The cost: a new address needs fresh consent.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 53,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Marketing Cloud Next keeps all consent centrally in Data 360.",
+   "source": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "evidence": "Marketing Cloud Next keeps all consent centrally in Data 360"
+  },
+  {
+   "claim": "With Data 360 as the single source of truth, a customer who unsubscribes through one cloud does not keep receiving messages from another.",
+   "source": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "evidence": "a customer who unsubscribes through one cloud does not keep receiving messages from another"
+  },
+  {
+   "claim": "At send time, consent is checked for the recipient's exact email address or phone number.",
+   "source": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "evidence": "for the recipient's exact email address or phone number"
+  },
+  {
+   "claim": "Consent is anchored to the contact point: if an address changes, the old consent does not carry over.",
+   "source": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "evidence": "the old consent does not carry over and a new consent record is needed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "id": "kt:consent-management-in-data-cloud",
+   "title": "Consent Management in Data 360",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "e50cab0e2272af12bc9a7aa6e33180285276448f"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

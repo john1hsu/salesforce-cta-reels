@@ -1,0 +1,143 @@
+{
+ "id": "cr-000276",
+ "title": "Map the stream before the steps",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd start with a value stream map to find delays across hand-offs, then use a process map to specify one process for configuration.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny: orders take three weeks, and nobody knows why.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 70,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex starts drawing every click on one screen.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: wrong lens. To find delays and rework across hand-offs, map the whole value stream first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "VSM VS PROCESS MAP",
+   "sfx": "coin"
+  },
+  {
+   "say": "Found the bottleneck? Now a detailed process map specifies the fix for configuration.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 15
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Value stream mapping shows the big picture of a whole stream.",
+   "source": "articles/architecture-practice/value-stream-mapping.md",
+   "evidence": "VSM shows the big picture of a whole stream"
+  },
+  {
+   "claim": "To locate delays and rework across hand-offs, start with a value stream map.",
+   "source": "articles/architecture-practice/value-stream-mapping.md",
+   "evidence": "locate delays and rework across hand-offs, start with a value stream map"
+  },
+  {
+   "claim": "To specify a single process for configuration, a detailed process map is the better tool.",
+   "source": "articles/architecture-practice/value-stream-mapping.md",
+   "evidence": "a detailed process map is the better tool"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/value-stream-mapping.md",
+   "id": "kt:value-stream-mapping",
+   "title": "Value Stream Mapping",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "82d6e7a4bde321d2a59718642df6ec40a0b3a762"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

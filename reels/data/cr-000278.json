@@ -1,0 +1,149 @@
+{
+ "id": "cr-000278",
+ "title": "Indirect contacts vanish from reports",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd plan reports and duplicate rules before enabling Contacts to Multiple Accounts, since both ignore indirect links.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex enables Contacts to Multiple Accounts. One consultant, five clients, one record!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 70,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: JUST ENABLE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then Penny's account report runs. The indirect contacts are missing.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: standard account and contact reports skip indirect links. Duplicate matching sees only primary accounts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 42,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Instead, plan reporting and duplicate rules before you flip the switch.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 55
+    },
+    {
+     "id": "whiteboard",
+     "x": 58
+    }
+   ],
+   "sign": "FIX: PLAN FIRST",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Indirect contacts do not appear in reports built on the standard Accounts and Contacts report type.",
+   "source": "articles/data-model/contacts-to-multiple-accounts.md",
+   "evidence": "do not appear in reports built on the standard Accounts and Contacts report type"
+  },
+  {
+   "claim": "Duplicate matching compares only primary accounts.",
+   "source": "articles/data-model/contacts-to-multiple-accounts.md",
+   "evidence": "Duplicate matching compares only primary accounts"
+  },
+  {
+   "claim": "Plan reporting and duplicate rules before enabling, since standard report types and duplicate matching ignore indirect links.",
+   "source": "articles/data-model/contacts-to-multiple-accounts.md",
+   "evidence": "standard report types and duplicate matching ignore indirect links"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/contacts-to-multiple-accounts.md",
+   "id": "kt:contacts-to-multiple-accounts",
+   "title": "Contacts to Multiple Accounts",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "a5d0183cd6589f4abce51450671adf04d4afc1b0"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

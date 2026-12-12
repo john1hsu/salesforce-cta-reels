@@ -1,0 +1,151 @@
+{
+ "id": "cr-000269",
+ "title": "Dynamic highlights that vanish on phones",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "With a Dynamic Highlights Panel I'd turn on its mobile setting, or keep a mobile-only standard panel, so phones aren't left blank.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "penny",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex rebuilds the page with a Dynamic Highlights Panel. Desktop looks perfect.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70
+    }
+   ],
+   "sign": "TRAP: DESKTOP ONLY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny's field reps check their phones. No highlights at all.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 65,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus whistles: mobile needs the Dynamic Forms and Dynamic Highlights Panel on Mobile setting.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 55,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Can't enable it? Keep a standard Highlights Panel, filtered to mobile.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 55
+    },
+    {
+     "id": "phone",
+     "x": 58,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: MOBILE PANEL",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For the mobile app, an admin must turn on the Dynamic Forms and Dynamic Highlights Panel on Mobile setting.",
+   "source": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "evidence": "Dynamic Forms and Dynamic Highlights Panel on Mobile"
+  },
+  {
+   "claim": "Orgs without that setting need a standard Highlights Panel, typically filtered to mobile only, or mobile users get no highlights area at all.",
+   "source": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "evidence": "still need a standard Highlights Panel on the page, typically filtered to mobile only"
+  },
+  {
+   "claim": "Without the mobile setting or a standard panel, mobile users get no highlights area at all.",
+   "source": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "evidence": "mobile users get no highlights area at all"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "id": "kt:dynamic-highlights-panel",
+   "title": "Dynamic Highlights Panel",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "a7a0eab01d41e04e409d27bc67a559108afc4709"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

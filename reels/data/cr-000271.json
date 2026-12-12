@@ -1,0 +1,147 @@
+{
+ "id": "cr-000271",
+ "title": "Part on a deal or tie to the company",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I'd use opportunity contact roles for a person's part on one deal, and account-contact relationships for their tie to the organisation.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants to track who decides each deal, and who sits on client boards.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex reaches for one big custom object.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: a contact role is someone's part on one deal. Flag one primary for reports.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "OPP ROLE VS ACR",
+   "sfx": "coin"
+  },
+  {
+   "say": "A board seat is their tie to the organisation: an account-contact relationship.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 15,
+     "y": 35
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Contact roles describe a person's part on one transaction.",
+   "source": "articles/data-model/contact-roles.md",
+   "evidence": "contact roles describe a person's part on one transaction"
+  },
+  {
+   "claim": "The account-contact relationship describes a person's tie to an organisation, such as a board member.",
+   "source": "articles/data-model/contact-roles.md",
+   "evidence": "the account-contact relationship describes their tie to an organisation"
+  },
+  {
+   "claim": "Mark one primary contact per opportunity so downstream reports have a single person to attribute.",
+   "source": "articles/data-model/contact-roles.md",
+   "evidence": "so downstream reports have a single person to attribute"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/contact-roles.md",
+   "id": "kt:contact-roles",
+   "title": "Contact Roles",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "5add7bcc59a4ac3135aab6a4bdcd313a9eb13d8f"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

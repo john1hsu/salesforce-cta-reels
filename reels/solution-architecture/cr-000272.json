@@ -1,0 +1,146 @@
+{
+ "id": "cr-000272",
+ "title": "When a custom property editor pays off",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "I'd build a custom property editor only for widely reused, error-prone inputs; for a few simple ones the standard editor is less code.",
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's flow action has tangled inputs, and dozens of admins will use it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: that's when a custom property editor pays off. Admins pick valid values.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 30
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost: more code, and it must show its own error messages.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "A few simple inputs? Ada sticks with the standard editor.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "y": 55
+    },
+    {
+     "id": "scales",
+     "x": 20,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CPE VS STANDARD",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A custom property editor is worth building when a component or action is reused by many admins and its inputs are easy to get wrong.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "reused by many admins and its inputs are easy to get wrong"
+  },
+  {
+   "claim": "A custom property editor lets admins enter valid values without knowing the underlying parameter names.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "so admins enter valid values without knowing the underlying parameter names"
+  },
+  {
+   "claim": "Flow Builder shows only the number of errors, so the editor has to render the messages itself.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "so the editor has to render the messages itself"
+  },
+  {
+   "claim": "For a component with a few simple inputs, the standard property editor is less code to maintain.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "the standard property editor is less code to maintain"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/custom-property-editors.md",
+   "id": "kt:custom-property-editors",
+   "title": "Custom Property Editors",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "f260d8dcad1595587cd716a7613936ae681f5a37"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

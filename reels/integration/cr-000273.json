@@ -1,0 +1,181 @@
+{
+ "id": "cr-000273",
+ "title": "Whose permissions run the nightly job",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For nightly Heroku jobs I'd use AppLink's authorized-user mode with a dedicated integration user, so sharing and field security apply.",
+ "backdrop": "city-night",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie moves a heavy nightly computation to Heroku with AppLink.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    },
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 22,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: no one clicks at night. Whose permissions apply?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: authorized-user mode, the only one for Heroku-initiated jobs, running as a dedicated integration user.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 55,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "AUTHORIZED-USER",
+   "sfx": "coin"
+  },
+  {
+   "say": "Field-level security and sharing still apply to that user.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Juno nods. Archie exhales.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "AppLink is recommended for heavy computation and logic too complex for Flow.",
+   "source": "articles/integration/heroku-applink.md",
+   "evidence": "logic too complex for Flow, heavy computation, specialized libraries"
+  },
+  {
+   "claim": "Authorized-user mode is the only mode for Heroku-initiated work such as worker dynos and nightly jobs.",
+   "source": "articles/integration/heroku-applink.md",
+   "evidence": "the only mode for Heroku-initiated work such as worker dynos and nightly jobs"
+  },
+  {
+   "claim": "For authorized-user mode a dedicated integration user is recommended.",
+   "source": "articles/integration/heroku-applink.md",
+   "evidence": "a dedicated integration user is recommended"
+  },
+  {
+   "claim": "In named user mode, field-level security and sharing still apply through the OAuth-based user context.",
+   "source": "articles/integration/heroku-applink.md",
+   "evidence": "field-level security and sharing still apply through the OAuth-based user context"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/heroku-applink.md",
+   "id": "kt:heroku-applink",
+   "title": "Heroku AppLink",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "bac9bb9598e631baf139a9c2935e83413471be39"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

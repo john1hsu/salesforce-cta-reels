@@ -1,0 +1,151 @@
+{
+ "id": "cr-000280",
+ "title": "Slow Lightning pages are not just servers",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Lightning renders on the client, so I'd measure Experienced Page Time and trim crowded pages, not just read server timings.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "myth": "If a Lightning record page is slow, the cause is always on Salesforce's servers.",
+ "beats": [
+  {
+   "say": "Penny's reps say record pages crawl. Dex blames the servers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 48
+    }
+   ],
+   "sign": "MYTH: SERVER SLOW",
+   "sfx": "blip"
+  },
+  {
+   "say": "But in Lightning, the page builds on the user's device, component by component.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 65,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So browser, device and network latency all matter. And crowded pages render slower.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 70,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie measures Experienced Page Time, not just server timings. Busted.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 15
+    }
+   ],
+   "sign": "BUSTED: CHECK EPT",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Lightning Experience the page loads progressively on the user's device, component by component.",
+   "source": "articles/platform-architecture/lightning-experience.md",
+   "evidence": "the page loads progressively on the user's device, component by component"
+  },
+  {
+   "claim": "Page speed depends on the user's browser, device and network latency.",
+   "source": "articles/platform-architecture/lightning-experience.md",
+   "evidence": "page speed depends on the user's browser, device and network latency"
+  },
+  {
+   "claim": "Pages crowded with fields or components render more slowly.",
+   "source": "articles/platform-architecture/lightning-experience.md",
+   "evidence": "pages crowded with fields or components render more slowly"
+  },
+  {
+   "claim": "Measure real performance with Experienced Page Time rather than server timings alone.",
+   "source": "articles/platform-architecture/lightning-experience.md",
+   "evidence": "measure real performance with Experienced Page Time rather than server timings alone"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/lightning-experience.md",
+   "id": "kt:lightning-experience",
+   "title": "Lightning Experience",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "55d8eaefb2fc6d26bd5c670e99bac89396985b2b"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

@@ -1,0 +1,150 @@
+{
+ "id": "cr-000267",
+ "title": "Skip the merge org, meet the merge conflict",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd build each release in a shared Developer Pro sandbox first, because skipping integration fails on teammates' conflicting changes.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs it by Friday, so Dex deploys straight from his own sandbox to production.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 88,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: NO MERGE ORG",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada deployed her changes too. They collide.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 50
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: skip the integration stage and releases fail on teammates' conflicting changes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 55,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 20
+    },
+    {
+     "id": "cactus",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead, merge in a shared Developer Pro sandbox, then test in a partial copy.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 15
+    }
+   ],
+   "sign": "FIX: SHARED ORG",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A release that skips the integration stage often fails on conflicting changes from other team members.",
+   "source": "articles/devops-and-alm/release-management.md",
+   "evidence": "often fails on conflicting changes from other team members"
+  },
+  {
+   "claim": "Work is combined in a shared Developer Pro sandbox to build the release.",
+   "source": "articles/devops-and-alm/release-management.md",
+   "evidence": "combined in a shared Developer Pro sandbox to build the release"
+  },
+  {
+   "claim": "The release is then user-acceptance tested in a partial copy sandbox.",
+   "source": "articles/devops-and-alm/release-management.md",
+   "evidence": "user-acceptance tested in a partial copy sandbox"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/release-management.md",
+   "id": "kt:release-management",
+   "title": "Release Management",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "1d1f3c38e383c2b531fdd978834889f7610e7ab0"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

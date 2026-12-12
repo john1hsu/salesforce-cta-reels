@@ -1,0 +1,141 @@
+{
+ "id": "cr-000270",
+ "title": "A V2MOM measure is not a slogan",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd write programme measures as SMART outcomes, like a share target by a date, not slogans, so we can tell whether it worked.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny drafts the programme V2MOM. Her measure: dominate the market!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: SLOGAN",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Bolt announces it will now check whether the market is dominated. It waits. And waits.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 75,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: measures should be specific, measurable, achievable, relevant and time-bound. Outcomes, not activity.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead: thirty percent US market share by fiscal year-end.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 85
+    }
+   ],
+   "sign": "FIX: 30% BY FY END",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "V2MOM measures are expected to be SMART: specific, measurable, achievable, relevant and time-bound.",
+   "source": "articles/architecture-practice/v2mom.md",
+   "evidence": "specific, measurable, achievable, relevant to the manager's and company's measures, and time-bound"
+  },
+  {
+   "claim": "Trailhead contrasts a SMART measure such as reaching 30% US market share by fiscal year-end with a slogan like dominating the market.",
+   "source": "articles/architecture-practice/v2mom.md",
+   "evidence": "reaching 30% US market share by fiscal year-end"
+  },
+  {
+   "claim": "Measures are measurable outcomes rather than day-to-day activity.",
+   "source": "articles/architecture-practice/v2mom.md",
+   "evidence": "measurable outcomes rather than day-to-day activity"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/v2mom.md",
+   "id": "kt:v2mom",
+   "title": "V2MOM",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "7ee6eb03bc39b5702096f6857e673d4384a6bd09"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

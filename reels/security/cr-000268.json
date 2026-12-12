@@ -1,0 +1,147 @@
+{
+ "id": "cr-000268",
+ "title": "Private accounts still open from a child",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Private account defaults still let anyone who sees a child case, contact or opportunity read its account, and I design for that.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "myth": "With accounts set to Private, users can never see an account they don't own or get shared directly.",
+ "beats": [
+  {
+   "say": "Dex sets accounts to Private. Reps only see their own now!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH: FULLY HIDDEN",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then Penny opens a case shared with her and clicks its account. It opens.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 85
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: seeing a child case, contact or opportunity grants read-only access to its account.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 42,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "It's built in. No switch turns it off.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 15
+    }
+   ],
+   "sign": "BUSTED: READ-ONLY",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A user who can see a child case, contact or opportunity automatically gets read-only access to the parent account.",
+   "source": "articles/security-and-sharing/implicit-sharing.md",
+   "evidence": "automatically gets read-only access to the parent account"
+  },
+  {
+   "claim": "Implicit sharing is built in, so it cannot be switched on or off.",
+   "source": "articles/security-and-sharing/implicit-sharing.md",
+   "evidence": "Because it is built in, it cannot be switched on or off"
+  },
+  {
+   "claim": "Under Private defaults, any child grant exposes the account read-only, so designs must account for it.",
+   "source": "articles/security-and-sharing/implicit-sharing.md",
+   "evidence": "any child grant exposes the account read-only"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/implicit-sharing.md",
+   "id": "kt:implicit-sharing",
+   "title": "Implicit Sharing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "7f567f4534f0753c6c5d957f035d3c5c62cfd9bd"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

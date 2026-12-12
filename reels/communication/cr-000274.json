@@ -1,0 +1,148 @@
+{
+ "id": "cr-000274",
+ "title": "Prompts nudge, they do not train",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd use in-app guidance for short, page-specific nudges, and structured training for complex multi-step processes.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's quick one: teach the forty-step claims process with prompts.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: 40-STEP TOUR",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex starts chaining prompts. Gus whistles: a walkthrough tops out at ten steps.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "sign": "MAX 10 STEPS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: prompts suit a new button or a quick tip, not a steep learning curve.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 55,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 20
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Instead: structured training and well-designed pages. Prompts just point the way.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 15
+    }
+   ],
+   "sign": "FIX: REAL TRAINING",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A walkthrough can include up to 10 steps.",
+   "source": "articles/platform-architecture/in-app-guidance.md",
+   "evidence": "A walkthrough can include up to 10 steps"
+  },
+  {
+   "claim": "Trailhead advises against relying on in-app guidance for complex workflows or steep learning curves.",
+   "source": "articles/platform-architecture/in-app-guidance.md",
+   "evidence": "advises against relying on it for complex workflows or steep learning curves"
+  },
+  {
+   "claim": "In-app guidance fits page-specific moments such as pointing to a new button.",
+   "source": "articles/platform-architecture/in-app-guidance.md",
+   "evidence": "pointing to a new button"
+  },
+  {
+   "claim": "For multi-step business processes, structured training and well-designed pages do more.",
+   "source": "articles/platform-architecture/in-app-guidance.md",
+   "evidence": "structured training and well-designed pages do more"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/in-app-guidance.md",
+   "id": "kt:in-app-guidance",
+   "title": "In-App Guidance",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "bc7832f4ad30ca12591554cab30b654e4fd61045"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

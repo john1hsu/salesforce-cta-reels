@@ -1,0 +1,148 @@
+{
+ "id": "cr-000262",
+ "title": "Velocity is a forecast, not a scoreboard",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd use velocity only to forecast one team's remaining sprints, never to compare teams, because each team defines its own points.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's quick one: team A does forty points, team B twenty. Make B catch up!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70
+    },
+    {
+     "id": "trophy",
+     "x": 85,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: TEAM RACE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt doubles every estimate. Target met! Nothing ships faster.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 75,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Archie: each team defines its own points. Comparing teams means nothing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 28,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, use one team's velocity to forecast its remaining sprints.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 85,
+     "y": 30
+    }
+   ],
+   "sign": "FIX: FORECAST ONLY",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Using velocity as productivity, to compare teams or set improvement targets, invites inflated estimates.",
+   "source": "articles/architecture-practice/story-point-estimation.md",
+   "evidence": "to compare teams or set improvement targets, invites inflated estimates"
+  },
+  {
+   "claim": "Each team defines its own points, so benchmarking across teams is not possible.",
+   "source": "articles/architecture-practice/story-point-estimation.md",
+   "evidence": "Each team defines its own points, so benchmarking across teams is not possible"
+  },
+  {
+   "claim": "Velocity is used to work out how many iterations the remaining work needs.",
+   "source": "articles/architecture-practice/story-point-estimation.md",
+   "evidence": "used to work out how many iterations the remaining work needs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/story-point-estimation.md",
+   "id": "kt:story-point-estimation",
+   "title": "Story Point Estimation",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "702454df037231a7480c76f37fb1ba27492aaf33"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

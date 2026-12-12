@@ -1,0 +1,146 @@
+{
+ "id": "cr-000279",
+ "title": "Copy into Postgres or proxy into the org",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd use Heroku Connect when an app needs fast local SQL over a copy of CRM data, accepting sync that's low latency, not real time.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's public product site needs fast catalog reads.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "y": 35,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie copies the catalog into Postgres with Heroku Connect. The site just runs SQL.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 65
+    },
+    {
+     "id": "cloud",
+     "x": 65,
+     "y": 20,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Salesforce Connect works the other way: it proxies outside data into the org, without copying.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 42,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "HC VS SF CONNECT",
+   "sfx": "blip"
+  },
+  {
+   "say": "The cost: sync is low latency, not real time.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 70,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Heroku apps work with the replicated data through ordinary SQL instead of calling Salesforce APIs.",
+   "source": "articles/integration/heroku-connect.md",
+   "evidence": "Apps on Heroku then work with that data through ordinary SQL"
+  },
+  {
+   "claim": "Replication suits apps that need fast local SQL over a copy of CRM data.",
+   "source": "articles/integration/heroku-connect.md",
+   "evidence": "Replication suits apps that need fast local SQL over a copy of CRM data"
+  },
+  {
+   "claim": "Salesforce Connect proxies external data into the org without copying it.",
+   "source": "articles/integration/heroku-connect.md",
+   "evidence": "Salesforce Connect proxies external data into the org without copying it"
+  },
+  {
+   "claim": "Heroku Connect sync is low latency but not real-time.",
+   "source": "articles/integration/heroku-connect.md",
+   "evidence": "Sync is low latency but not real-time"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/heroku-connect.md",
+   "id": "kt:heroku-connect",
+   "title": "Heroku Connect",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "df87edc9d5e5639538d98e246196d4b5134994d7"
+  }
+ ],
+ "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}
