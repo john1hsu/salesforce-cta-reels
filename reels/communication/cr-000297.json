@@ -1,0 +1,186 @@
+{
+ "id": "cr-000297",
+ "title": "A work breakdown that is just a task list",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I build the work breakdown from deliverables, not activities, and apply the hundred percent rule so no scope goes missing.",
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "archie",
+  "juno",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Dex's work breakdown structure is a long list of tasks.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Activity lists are the most common work breakdown mistake.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: TASK LIST",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: instead, build it from deliverables.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45
+    }
+   ],
+   "sign": "FIX: DELIVERABLES",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then apply the hundred percent rule: children add up to exactly their parent.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 30
+    },
+    {
+     "id": "box",
+     "x": 45,
+     "scale": 2
+    },
+    {
+     "id": "box",
+     "x": 55,
+     "scale": 2
+    }
+   ],
+   "sign": "100% RULE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Work missing from the breakdown isn't part of the project.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "PMI names activity lists as the most common WBS mistake.",
+   "source": "articles/architecture-practice/work-breakdown-structure.md",
+   "evidence": "names activity lists as the most common mistake"
+  },
+  {
+   "claim": "PMI's main guidance is to build the WBS from deliverables.",
+   "source": "articles/architecture-practice/work-breakdown-structure.md",
+   "evidence": "PMI's main guidance is to build the WBS from deliverables"
+  },
+  {
+   "claim": "Under the 100% rule, the children of any element add up to exactly that element.",
+   "source": "articles/architecture-practice/work-breakdown-structure.md",
+   "evidence": "the children of any element add up to exactly that element"
+  },
+  {
+   "claim": "Work missing from the WBS is not part of the project.",
+   "source": "articles/architecture-practice/work-breakdown-structure.md",
+   "evidence": "work missing from the WBS is not part of the project"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/work-breakdown-structure.md",
+   "id": "kt:work-breakdown-structure",
+   "title": "Work Breakdown Structure",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "c63dd101bd4172acf2aaad2a99e2729301888afc"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

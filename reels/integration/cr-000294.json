@@ -1,0 +1,156 @@
+{
+ "id": "cr-000294",
+ "title": "Stop is a reset, not a pause",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "With managed event subscriptions I treat STOP as a reset, because it deletes the committed replay ID.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex's serverless worker lets Salesforce remember its replay ID.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "heart"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "For maintenance, Dex sets the state to stop, like a pause button.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "sign": "TRAP: STOP=PAUSE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Stop deletes the committed replay ID. The next run restarts from the default replay.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: runbooks should treat stop as a reset, not a pause.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: STOP = RESET",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With a managed subscription, the client commits the replay ID to the server and Salesforce resumes delivery after it.",
+   "source": "articles/integration/managed-event-subscriptions.md",
+   "evidence": "the client commits that ID to the server, and Salesforce resumes delivery"
+  },
+  {
+   "claim": "Setting the state to STOP disconnects the client and deletes the committed replay ID.",
+   "source": "articles/integration/managed-event-subscriptions.md",
+   "evidence": "disconnects the client and deletes the committed replay ID"
+  },
+  {
+   "claim": "After STOP, a later run restarts from the default replay setting.",
+   "source": "articles/integration/managed-event-subscriptions.md",
+   "evidence": "so a later run restarts from `defaultReplay`"
+  },
+  {
+   "claim": "Operational runbooks should treat STOP as a reset rather than a pause.",
+   "source": "articles/integration/managed-event-subscriptions.md",
+   "evidence": "operational runbooks should treat `STOP` as a reset rather than a pause"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/managed-event-subscriptions.md",
+   "id": "kt:managed-event-subscriptions",
+   "title": "Managed Event Subscriptions",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "2172c792123d3a49b6c2ebe46a77f2bcd548f057"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

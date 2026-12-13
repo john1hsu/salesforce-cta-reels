@@ -1,0 +1,152 @@
+{
+ "id": "cr-000288",
+ "title": "The one-way custom address switch",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Custom address fields can't be switched off and cost nine allocations each; for coordinates only, I'd use a geolocation field.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a site address on a custom Warehouse object.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex flips on custom address fields org-wide. There's no off switch.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 35,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: NO UNDO",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Each field eats nine allocations, and approvals, field sets and Lightning Web Components can't use it.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "sign": "9 FIELDS EACH",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada sips coffee. Only need coordinates? A geolocation field is cheaper.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 55
+    }
+   ],
+   "sign": "INSTEAD: GEO FIELD",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The custom address fields setting can't be disabled.",
+   "source": "articles/data-model/custom-address-fields.md",
+   "evidence": "The setting can't be disabled"
+  },
+  {
+   "claim": "Each custom address field consumes nine custom field allocations on its object.",
+   "source": "articles/data-model/custom-address-fields.md",
+   "evidence": "each custom address field consumes nine custom field allocations"
+  },
+  {
+   "claim": "Approvals, field sets and Lightning Web Components don't support custom address fields.",
+   "source": "articles/data-model/custom-address-fields.md",
+   "evidence": "approvals, workflow, merge fields, field sets, Lightning Web Components"
+  },
+  {
+   "claim": "If the record needs only a coordinate, a geolocation field is cheaper in allocations.",
+   "source": "articles/data-model/custom-address-fields.md",
+   "evidence": "If the record needs only a coordinate, a geolocation field is cheaper in allocations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-address-fields.md",
+   "id": "kt:custom-address-fields",
+   "title": "Custom Address Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "9eb4b6a809473e1757b360664567c6f17861602a"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

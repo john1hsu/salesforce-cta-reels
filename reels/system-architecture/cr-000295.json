@@ -1,0 +1,157 @@
+{
+ "id": "cr-000295",
+ "title": "Deploying storefront code before its proxy",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "On Managed Runtime I configure a new proxy or variable first, and deploy the code that uses it second.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's storefront code calls a brand new proxy in production.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "y": 35,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "He deploys the code first, then adds the proxy to the environment.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 65
+    }
+   ],
+   "sign": "TRAP: CODE FIRST",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, configure the proxy in the environment first, deploy code second. Removing one? Reverse it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: CONFIG FIRST",
+   "sfx": "coin"
+  },
+  {
+   "say": "New environment variable? Set it, finish the redeploy, then ship.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 58
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Ordering rules for proxies and environment variables catch teams out on Managed Runtime.",
+   "source": "articles/platform-architecture/managed-runtime.md",
+   "evidence": "Two ordering rules catch teams out"
+  },
+  {
+   "claim": "To add a proxy in production, configure it in the environment first and deploy code second.",
+   "source": "articles/platform-architecture/managed-runtime.md",
+   "evidence": "configure it in the environment first and deploy code second"
+  },
+  {
+   "claim": "To remove a proxy, reverse the order.",
+   "source": "articles/platform-architecture/managed-runtime.md",
+   "evidence": "to remove one, reverse the order"
+  },
+  {
+   "claim": "A new environment variable must be set and its redeploy finished before code that reads it ships.",
+   "source": "articles/platform-architecture/managed-runtime.md",
+   "evidence": "must be set and its redeploy finished before code that reads it ships"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/managed-runtime.md",
+   "id": "kt:managed-runtime",
+   "title": "Managed Runtime",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "81d7d06e08ffda5e7a4a49e124a398df9133af0e"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

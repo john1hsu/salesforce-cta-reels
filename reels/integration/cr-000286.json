@@ -1,0 +1,163 @@
+{
+ "id": "cr-000286",
+ "title": "Partner cartridge or custom storefront integration",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd take a LINK cartridge when the provider ships one, and build custom only when none exists or our needs diverge.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs a tax service in the storefront by Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Mainstream provider already ships a LINK cartridge? Use it.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "chest",
+     "x": 30
+    }
+   ],
+   "sign": "LINK VS CUSTOM",
+   "sfx": "coin"
+  },
+  {
+   "say": "Provider has none, or your needs diverge? Build a custom cartridge, or call the service headlessly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie's caveat: upgrades mean reinstalling and reconfiguring, and you vet the partner yourself.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose a LINK cartridge when a mainstream provider already offers one for your storefront architecture.",
+   "source": "articles/integration/link-cartridges.md",
+   "evidence": "Choose a LINK cartridge when a mainstream provider already offers one"
+  },
+  {
+   "claim": "Build a custom integration cartridge or call the service headlessly when the provider has none or requirements diverge.",
+   "source": "articles/integration/link-cartridges.md",
+   "evidence": "build a custom integration cartridge or call the service headlessly"
+  },
+  {
+   "claim": "New capabilities arrive as an updated cartridge that the merchant must reinstall and reconfigure.",
+   "source": "articles/integration/link-cartridges.md",
+   "evidence": "arrive as an updated cartridge that the merchant must reinstall and reconfigure"
+  },
+  {
+   "claim": "With no B2C-specific certification gate, you vet the partner and its security posture yourself.",
+   "source": "articles/integration/link-cartridges.md",
+   "evidence": "vet the partner, its version support and its security posture yourself"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/link-cartridges.md",
+   "id": "kt:link-cartridges",
+   "title": "LINK Cartridges",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "faac3157f3b6e3a512aecfb0e65b26287671c36f"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "cr-000283",
+ "title": "Push alerts during a bulk load",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Pushes share an hourly org cap, so I'd target recipients and batch alerts rather than push every record change.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Archie's design pushes a mobile alert on every case change.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 45,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: and during the nightly bulk load?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: pushes share an hourly org cap, twenty thousand iOS, ten thousand Android.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "sign": "PER HOUR: 20K/10K",
+   "sfx": "zap"
+  },
+  {
+   "say": "So I'd target recipients and batch related events.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Past the cap, alerts still land in-app, without the push.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 40
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The org-wide cap is up to 20,000 iOS and 10,000 Android push notifications per hour.",
+   "source": "articles/platform-architecture/push-notification-limits.md",
+   "evidence": "up to 20,000 iOS and 10,000 Android push notifications per hour"
+  },
+  {
+   "claim": "Avoid flows that push on every record change during data loads.",
+   "source": "articles/platform-architecture/push-notification-limits.md",
+   "evidence": "avoid flows that push on every record change during data loads"
+  },
+  {
+   "claim": "For high-volume alerts, prefer targeted recipients and batch related events into one notification.",
+   "source": "articles/platform-architecture/push-notification-limits.md",
+   "evidence": "prefer targeted recipients over whole queues, batch related events into one notification"
+  },
+  {
+   "claim": "Over the cap, notifications are still created for in-app display; only the device push is skipped.",
+   "source": "articles/platform-architecture/push-notification-limits.md",
+   "evidence": "extra notifications are still created for in-app display and REST retrieval"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/push-notification-limits.md",
+   "id": "kt:push-notification-limits",
+   "title": "Push Notification Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "0aaaf800af4a72378c91dd5a015ec0c413911052"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

@@ -1,0 +1,179 @@
+{
+ "id": "cr-000282",
+ "title": "Free login log or licensed real-time login events",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "Login History covers free six-month reviews; for real-time detection or automatic blocking I'd license Event Monitoring.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants login evidence for auditors, plus alerts on suspicious logins.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Login History is free: six months to view or download.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    },
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 60
+    }
+   ],
+   "sign": "6 MONTHS, FREE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Longer retention? Export it on a schedule.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 60,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Real-time detection or automatic blocking? That's Event Monitoring.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "shield",
+     "x": 25
+    }
+   ],
+   "sign": "LH VS LOGINEVENT",
+   "sfx": "zap"
+  },
+  {
+   "say": "The catch: the Shield or Event Monitoring add-on licence.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Login History offers six months of login data to view or download without an add-on licence.",
+   "source": "articles/identity/login-history.md",
+   "evidence": "six months of data available to view or download without an add-on licence"
+  },
+  {
+   "claim": "Compliance programs needing longer retention must export login history on a schedule.",
+   "source": "articles/identity/login-history.md",
+   "evidence": "compliance programs needing longer retention must export it on a schedule"
+  },
+  {
+   "claim": "For real-time detection, longer history or automatic blocking, move to Event Monitoring.",
+   "source": "articles/identity/login-history.md",
+   "evidence": "When you need real-time detection, longer history or automatic blocking"
+  },
+  {
+   "claim": "LoginEvent requires the Shield or Event Monitoring add-on.",
+   "source": "articles/identity/login-history.md",
+   "evidence": "it requires the Shield or Event Monitoring add-on"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/login-history.md",
+   "id": "kt:login-history",
+   "title": "Login History",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "8dc7dead9dbc978059d3669b20bd123f253591cc"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

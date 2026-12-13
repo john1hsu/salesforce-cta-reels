@@ -1,0 +1,161 @@
+{
+ "id": "cr-000300",
+ "title": "Whose key runs the storefront pipeline",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "My pipeline uses a dedicated user with only the Managed Runtime User role, and storefront code never calls the admin API.",
+ "backdrop": "server-room",
+ "cast": [
+  "archie",
+  "juno",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Archie's pipeline scripts storefront deploys through the Managed Runtime API.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    },
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 25,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: whose API key does that pipeline use?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a dedicated Account Manager user with only the Managed Runtime User role, never a person's credentials.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 55,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 75,
+     "y": 40
+    }
+   ],
+   "sign": "ONE ROLE, OWN KEY",
+   "sfx": "coin"
+  },
+  {
+   "say": "And storefront code never calls this API: traffic over its limits gets blocked.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce recommends a dedicated Account Manager user for CI/CD use of the API.",
+   "source": "articles/platform-architecture/managed-runtime-api.md",
+   "evidence": "Salesforce recommends a dedicated Account Manager user"
+  },
+  {
+   "claim": "That user should hold only the Managed Runtime User role and its own key, rather than a person's credentials.",
+   "source": "articles/platform-architecture/managed-runtime-api.md",
+   "evidence": "Managed Runtime User role and its own key, rather than a person's credentials"
+  },
+  {
+   "claim": "Storefront code must never call the Managed Runtime API.",
+   "source": "articles/platform-architecture/managed-runtime-api.md",
+   "evidence": "storefront code must never call it"
+  },
+  {
+   "claim": "Traffic over the Managed Runtime API's limits is blocked.",
+   "source": "articles/platform-architecture/managed-runtime-api.md",
+   "evidence": "because traffic over its limits is blocked"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/managed-runtime-api.md",
+   "id": "kt:managed-runtime-api",
+   "title": "Managed Runtime API",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "0e277262f74b4a69d75b8b2b87cafc9e6338aed6"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

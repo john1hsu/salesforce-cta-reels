@@ -1,0 +1,162 @@
+{
+ "id": "cr-000298",
+ "title": "Clean room or zero copy share",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "For joint answers without disclosing customer lists I'd use a clean room; if one side just reads the other's data, a zero copy share.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny and a retail partner want audience overlap, without swapping customer lists.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50
+    },
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Clean room: only segments are shared, with thresholds so small groups stay hidden.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "shield",
+     "x": 20
+    }
+   ],
+   "sign": "CLEANROOM VS SHARE",
+   "sfx": "coin"
+  },
+  {
+   "say": "If one side just reads the other's data, a zero copy share is simpler.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52
+    },
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 58
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: privacy needs the room. Plain access needs the share.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a clean room when two organisations need joint answers but neither may disclose its customer list.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "campaign attribution or lookalike reach, but neither may disclose its customer list"
+  },
+  {
+   "claim": "Only segments can be shared in a clean room.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "Only segments can be shared"
+  },
+  {
+   "claim": "Providers set minimum thresholds on aggregate results to stop small groups being singled out.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "Providers set minimum thresholds on aggregate results to stop small groups being singled out"
+  },
+  {
+   "claim": "When one side should simply read the other's data, a plain zero copy data share is simpler.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "a plain zero copy data share is simpler"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "id": "kt:data-360-clean-rooms",
+   "title": "Data 360 Clean Rooms",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "4202a393ab1de529532d19cf389e1d8b5aacdd54"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

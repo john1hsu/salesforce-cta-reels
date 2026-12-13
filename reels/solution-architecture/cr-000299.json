@@ -1,0 +1,176 @@
+{
+ "id": "cr-000299",
+ "title": "Confirming a data table edit is not saving it",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Data Table edits aren't saved on confirm, so I pass the Edited Rows output to an Update Records element.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants agents fixing case priorities inside a flow's data table.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex enables inline editing. Users confirm edits, happily.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 45
+    }
+   ],
+   "sign": "TRAP: CONFIRM=SAVE",
+   "sfx": "coin"
+  },
+  {
+   "say": "But confirming doesn't save. Nothing reaches the database.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "faint"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 45
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: instead, pass the Edited Rows output to an Update Records element.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 55
+    }
+   ],
+   "sign": "FIX: EDITED ROWS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And skip it for mobile flows; it isn't compatible.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 60,
+     "y": 40
+    },
+    {
+     "id": "stop",
+     "x": 75
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Sorting and inline editing can be switched on per column in the Data Table.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "Sorting and editing are switched on per column"
+  },
+  {
+   "claim": "Confirming an edit in the Data Table does not save it.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "Confirming an edit does not save it"
+  },
+  {
+   "claim": "Edited records come back in the Edited Rows output, which must be passed to an Update Records element.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "which you must pass to an Update Records element"
+  },
+  {
+   "claim": "The Data Table component isn't compatible with mobile devices.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "isn't compatible with mobile devices"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/data-table-screen-component.md",
+   "id": "kt:data-table-screen-component",
+   "title": "Data Table Screen Component",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "b11b02c4097c5bd7f76cf13ab981d00bb2b9575b"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

@@ -1,0 +1,160 @@
+{
+ "id": "cr-000287",
+ "title": "Login hours and the user still logged in",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "Login hours suit predictable shifts, but with no per-user exceptions, anyone on different hours needs a different profile.",
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie restricts the contractor profile to weekday login hours.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MON-FRI ONLY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: what about a contractor still logged in at closing time?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: they can view the page but take no further action, so I leave a margin.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    },
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "The catch: no per-user exceptions. Different hours mean a different profile.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Login hours suit populations with predictable shifts, such as contractors.",
+   "source": "articles/identity/login-hours.md",
+   "evidence": "Login hours suit populations with predictable shifts"
+  },
+  {
+   "claim": "A user still logged in when the window closes can keep viewing the page but can't take further action.",
+   "source": "articles/identity/login-hours.md",
+   "evidence": "keep viewing the page they are on, but they can't take any further action"
+  },
+  {
+   "claim": "Schedules should leave a margin around real working hours.",
+   "source": "articles/identity/login-hours.md",
+   "evidence": "schedules should leave a margin around real working hours"
+  },
+  {
+   "claim": "There are no per-user exceptions, so anyone needing different hours needs a different profile.",
+   "source": "articles/identity/login-hours.md",
+   "evidence": "there are no per-user exceptions, so anyone who needs different hours needs a different profile"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/login-hours.md",
+   "id": "kt:login-hours",
+   "title": "Login Hours",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "a0c0c564faa6c66eecd4dbd977d60002c03714f0"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

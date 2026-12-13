@@ -1,0 +1,157 @@
+{
+ "id": "cr-000290",
+ "title": "Waterfall or agile for a stage-gated program",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "For a fixed-price, stage-gated program I'd choose waterfall, accepting that defects surface late, when change costs most.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's program: fixed price, regulated, with formal stage gates.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex wants sprints. Archie says it depends, on what's fixed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "jump"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Waterfall fixes scope and estimates time. Agile fixes time and lets scope flex.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "calendar",
+     "x": 20
+    }
+   ],
+   "sign": "WATERFALL VS AGILE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Fixed price and stage gates favour waterfall. The cost: defects surface late, when changes are priciest.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LATE FEEDBACK",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Waterfall fixes scope and estimates time and resources.",
+   "source": "articles/architecture-practice/waterfall-delivery.md",
+   "evidence": "waterfall fixes scope and estimates time and resources"
+  },
+  {
+   "claim": "Agile fixes time and resources and lets scope flex.",
+   "source": "articles/architecture-practice/waterfall-delivery.md",
+   "evidence": "agile fixes time and resources and lets scope flex"
+  },
+  {
+   "claim": "In Salesforce practice waterfall maps to fixed-price SOWs and regulated programs with formal stage gates.",
+   "source": "articles/architecture-practice/waterfall-delivery.md",
+   "evidence": "this maps to fixed-price statements of work, regulated or public-sector programs with formal stage gates"
+  },
+  {
+   "claim": "In waterfall, defects often surface only in end-of-project testing, when changes are most expensive.",
+   "source": "articles/architecture-practice/waterfall-delivery.md",
+   "evidence": "defects often surface only in end-of-project testing, when changes are most expensive"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/waterfall-delivery.md",
+   "id": "kt:waterfall-delivery",
+   "title": "Waterfall Delivery",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "736a80a2a4b7d3f0a14009839721a2b14f5db519"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

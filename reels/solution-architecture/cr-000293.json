@@ -1,0 +1,164 @@
+{
+ "id": "cr-000293",
+ "title": "Set-based engine or record-by-record batch",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Scheduled set-based rollups go to Data Processing Engine; record-by-record logic with callouts stays in batch Apex.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs loyalty tier totals recalculated every night for every member.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Set-based rollups and aggregates on a schedule? Data Processing Engine.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 30
+    }
+   ],
+   "sign": "DPE VS BATCH APEX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Record by record, with branching, callouts or row-level error handling? Batch Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada's caution: written-back results count against data storage, so skip measures nobody needs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 55
+    },
+    {
+     "id": "bucket",
+     "x": 60
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "DPE fits set-based work over many records, such as rollups, aggregates, scores and forecasts.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "DPE fits set-based work over many records, such as rollups, aggregates, scores and forecasts"
+  },
+  {
+   "claim": "For record-by-record logic with complex branching, callouts or row-level error handling, batch Apex is usually better.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "For record-by-record logic with complex branching, callouts or row-level error handling, batch Apex"
+  },
+  {
+   "claim": "Data written back by DPE counts against org data storage.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "Written-back data counts against org data storage"
+  },
+  {
+   "claim": "Salesforce advises not writing back measures nobody needs.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "not writing back measures nobody needs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/data-processing-engine.md",
+   "id": "kt:data-processing-engine",
+   "title": "Data Processing Engine",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "2d42cc9239d8912360f86dbf50d9b2a726013c2e"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

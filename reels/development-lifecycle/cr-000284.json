@@ -1,0 +1,174 @@
+{
+ "id": "cr-000284",
+ "title": "Deleting scratch orgs does not refund the day",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "Cleanup frees active scratch org slots, not the daily count, so a pipeline over the daily figure needs a higher Dev Hub edition.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "Deleting scratch orgs frees up the daily scratch org creation allowance.",
+ "beats": [
+  {
+   "say": "Dex's pipeline keeps hitting the scratch org ceiling.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Dex: I'll delete orgs instantly, and the daily count resets!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: DELETE=RESET",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Deletion frees active slots, not the rolling daily count.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Every developer and pipeline on the hub shares it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: need more daily? A higher Dev Hub edition.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deleting a scratch org helps with the active limit but not the daily one.",
+   "source": "articles/devops-and-alm/scratch-org-allocations.md",
+   "evidence": "Deleting an org therefore helps with the active limit but not with the daily one"
+  },
+  {
+   "claim": "The daily allocation counts successful creations in a rolling 24-hour window.",
+   "source": "articles/devops-and-alm/scratch-org-allocations.md",
+   "evidence": "the most successful creations that can be started in a rolling 24-hour window"
+  },
+  {
+   "claim": "Every developer and CI pipeline using one Dev Hub draws from the same counters.",
+   "source": "articles/devops-and-alm/scratch-org-allocations.md",
+   "evidence": "every developer and CI pipeline using one Dev Hub draws from the same counters"
+  },
+  {
+   "claim": "If a pipeline regularly needs more than the daily figure, the answer is a higher Dev Hub edition, or a PBO for ISVs.",
+   "source": "articles/devops-and-alm/scratch-org-allocations.md",
+   "evidence": "the answer is a higher Dev Hub edition, or a PBO for ISVs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/scratch-org-allocations.md",
+   "id": "kt:scratch-org-allocations",
+   "title": "Scratch Org Allocations",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "c5c64b48c370788ce8bfc14813d9712b7b0b848b"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

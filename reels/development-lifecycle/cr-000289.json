@@ -1,0 +1,178 @@
+{
+ "id": "cr-000289",
+ "title": "Escaping quotes is not an injection defense",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd use bind variables and typecasting, because escaping does nothing for an unquoted numeric value.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Code review: Dex's dynamic query splices in a user's age.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex: relax, I escaped single quotes.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 60,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRAP: JUST ESCAPE",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Escaping does nothing for an unquoted number. Still injectable.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 60,
+     "y": 45,
+     "anim": "shake"
+    },
+    {
+     "id": "shield",
+     "x": 60,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "And Apex runs in system mode, so an injected query skips the user's permissions.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 40
+    },
+    {
+     "id": "key",
+     "x": 40,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: instead, use bind variables, and typecast to an integer.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: BIND + CAST",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "String.escapeSingleQuotes does nothing for an unquoted numeric value.",
+   "source": "articles/development/soql-injection.md",
+   "evidence": "does nothing for an unquoted numeric value"
+  },
+  {
+   "claim": "Apex queries run in system mode unless told otherwise, ignoring the user's object and field permissions.",
+   "source": "articles/development/soql-injection.md",
+   "evidence": "Apex queries run in system mode unless told otherwise"
+  },
+  {
+   "claim": "Bind variables make input be treated as data, never syntax.",
+   "source": "articles/development/soql-injection.md",
+   "evidence": "so it is treated as data, never syntax"
+  },
+  {
+   "claim": "Typecasting non-text input to Integer, Boolean or Id makes malformed values fail before the query.",
+   "source": "articles/development/soql-injection.md",
+   "evidence": "Convert non-text input to Integer, Boolean or Id so malformed values fail"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/soql-injection.md",
+   "id": "kt:soql-injection",
+   "title": "SOQL Injection",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "922da1f6e0eb5b4d6380891d94fd5205647a8fe7"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

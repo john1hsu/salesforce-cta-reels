@@ -1,0 +1,176 @@
+{
+ "id": "cr-000292",
+ "title": "Which pillars first in a design review",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I start with Trust and Reliability, then make trade-offs like reliability versus cost deliberately, not in production.",
+ "backdrop": "stage",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie presents his design, pillar by pillar.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: you raised cost late. Why?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: Trust and Reliability come first as foundations, then the other three pillars.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRUST, RELIABILITY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Reliability versus cost has no universal answer, so I choose deliberately, not in production.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 60,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno nods and writes a good note.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 45
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Start new solutions with Trust and Reliability as foundations before the other three pillars.",
+   "source": "articles/architecture-practice/well-architected-framework.md",
+   "evidence": "starting new solutions with Trust and Reliability as foundations before addressing the other three pillars"
+  },
+  {
+   "claim": "The framework names reliability versus cost as one of its recurring tensions.",
+   "source": "articles/architecture-practice/well-architected-framework.md",
+   "evidence": "trust vs. cost, reliability vs. cost, operational excellence vs. speed"
+  },
+  {
+   "claim": "There is no universal answer to these tensions.",
+   "source": "articles/architecture-practice/well-architected-framework.md",
+   "evidence": "stresses that there is no universal answer"
+  },
+  {
+   "claim": "The aim is to make trade-offs deliberately rather than discover them in production.",
+   "source": "articles/architecture-practice/well-architected-framework.md",
+   "evidence": "make these trade-offs deliberately rather than discover them in production"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/well-architected-framework.md",
+   "id": "kt:well-architected-framework",
+   "title": "Salesforce Well-Architected Framework",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f34357ad89a82131079d054eafe0b0532c7d5687"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

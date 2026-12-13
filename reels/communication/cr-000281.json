@@ -1,0 +1,180 @@
+{
+ "id": "cr-000281",
+ "title": "The hallway yes that breaks the baseline",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Every scope change gets a written change request and impact analysis, and I log it even if it's rejected.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny: just a quick one. Can we add another integration?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex says yes in the hallway. No form, no record.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 85
+    }
+   ],
+   "sign": "TRAP: HALLWAY YES",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: departures from the signed scope need a formal change request.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: CHANGE ORDER",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "First, estimate scope, schedule, cost and risk.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 35,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "hourglass",
+     "x": 55
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Then implement, defer or reject, and log it either way.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "LOG EVERY REQUEST",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Departures from the statement of work need a formal change request.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "departures from it need a formal change request"
+  },
+  {
+   "claim": "Impact analysis estimates effects on scope, schedule, cost, risk and more before a decision.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "A single request can touch scope, schedule, cost, risk, quality, contract terms"
+  },
+  {
+   "claim": "A change request ends implemented, deferred or rejected.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "The outcome is one of three states: implemented, deferred or rejected"
+  },
+  {
+   "claim": "Every request, including rejected ones, stays in the change log.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "Every request, including rejected ones, stays in a change log"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/change-order-process.md",
+   "id": "kt:change-order-process",
+   "title": "Change Order Process",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a33a9d4d95185ecc6dcefc0c9c5ad8b3d6baab24"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

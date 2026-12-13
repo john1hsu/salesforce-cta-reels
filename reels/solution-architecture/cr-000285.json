@@ -1,0 +1,155 @@
+{
+ "id": "cr-000285",
+ "title": "Primary keys everywhere, even triggered sends",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I key every data extension we update or append to, but never a triggered-send one, since a retry could deliver twice.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex learns updated data extensions need a primary key.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "So he puts one on every table, triggered-send ones included.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 65,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "envelope",
+     "x": 80
+    }
+   ],
+   "sign": "TRAP: KEY ALL",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Now a retried send could deliver the same data twice.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: key the tables you update or append, like Subscriber Key on sendable ones. Leave triggered sends unkeyed.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45
+    }
+   ],
+   "sign": "FIX: NO KEY ON TSD",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Any data extension that is updated or appended to should have a primary key.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "Give a primary key to any data extension that is updated or appended to"
+  },
+  {
+   "claim": "Don't put primary keys on triggered-send data extensions.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "Don't put primary keys on triggered-send data extensions"
+  },
+  {
+   "claim": "With a key on a triggered-send data extension, a retried send could deliver the same data twice.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "a retried send could then deliver the same data twice"
+  },
+  {
+   "claim": "Subscriber Key is a good primary key for sendable tables.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "Good keys include Subscriber_Key for sendable tables"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/data-extensions.md",
+   "id": "kt:data-extensions",
+   "title": "Data Extensions",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "69db5348d709dbde706542629fb33e635b290786"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

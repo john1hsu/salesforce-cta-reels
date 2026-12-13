@@ -1,0 +1,159 @@
+{
+ "id": "cr-000296",
+ "title": "Trusted IP ranges do not block anyone",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "Trusted IP ranges only skip the identity challenge; to deny logins elsewhere, I set login IP ranges on the profile.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "myth": "Adding the office network to trusted IP ranges blocks logins from everywhere else.",
+ "beats": [
+  {
+   "say": "Penny: call centre agents may log in only from the office.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex: easy, add the office to trusted IP ranges. Everyone else is blocked.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 30
+    }
+   ],
+   "sign": "MYTH: IT BLOCKS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Outside a trusted range, users just verify their identity and carry on.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: a hard allowlist means login IP ranges on their profile.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: PROFILE IPS",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trusted IP ranges list addresses from which users log in without an identity verification challenge.",
+   "source": "articles/identity/login-ip-ranges-and-trusted-ip-ranges.md",
+   "evidence": "list addresses from which users can log in without being challenged to verify their identity"
+  },
+  {
+   "claim": "A login from outside the trusted ranges still succeeds once the user passes the challenge.",
+   "source": "articles/identity/login-ip-ranges-and-trusted-ip-ranges.md",
+   "evidence": "a login from elsewhere still succeeds once the user passes the challenge"
+  },
+  {
+   "claim": "Login IP ranges, set on a profile, are a hard allowlist.",
+   "source": "articles/identity/login-ip-ranges-and-trusted-ip-ranges.md",
+   "evidence": "set on a profile, are a hard allowlist"
+  },
+  {
+   "claim": "With profile login IP ranges, a login from any other address is denied with no verification fallback.",
+   "source": "articles/identity/login-ip-ranges-and-trusted-ip-ranges.md",
+   "evidence": "a login by its users from any other address is denied, with no verification fallback"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/login-ip-ranges-and-trusted-ip-ranges.md",
+   "id": "kt:login-ip-ranges-and-trusted-ip-ranges",
+   "title": "Login IP Ranges and Trusted IP Ranges",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "cda843cfeda2bc623f82fb09062ac24fcbc82b29"
+  }
+ ],
+ "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}
