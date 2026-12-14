@@ -1,0 +1,154 @@
+{
+ "id": "cr-000306",
+ "title": "Decision table or decision matrix for discounts",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Our rules already live as records and need several matches, so I'd use a decision table, not a single-row decision matrix.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's discount rules live as records, and a lookup must return every match.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex grabs a decision matrix, which returns a single matching row.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 20,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: a decision table reads records, handles operators, and returns several rows.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TABLE VS MATRIX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Matrix for typed-in, date-versioned rules. Table when the rules are already data.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 85
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose a decision table over a decision matrix when rules already live in Salesforce records.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "Choose a decision table over a decision matrix when rules already live in Salesforce records"
+  },
+  {
+   "claim": "A decision table also fits when you need comparison operators or one lookup should return several matching rows.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "when you need comparison operators, or when one lookup should return several matching rows"
+  },
+  {
+   "claim": "A decision matrix is typed in or imported from CSV.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "a matrix is typed in or imported from CSV"
+  },
+  {
+   "claim": "A decision matrix is versioned by dates and priority and returns a single matching row.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "is versioned by dates and priority, and returns a single matching row"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/decision-tables.md",
+   "id": "kt:decision-tables",
+   "title": "Decision Tables",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "753dd061d9dcbed5fc881be7c9bdff9a2101a06e"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

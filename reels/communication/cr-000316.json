@@ -1,0 +1,158 @@
+{
+ "id": "cr-000316",
+ "title": "A decision guide is not the whole answer",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I narrow to tools that meet the requirements, pick the best fit for our team's skills, and check it against our real limits.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie cites a decision guide for his form tool.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: guides aren't platform rules. Why is it right for this org?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: first, keep only tools meeting our functional, performance and scale needs.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    }
+   ],
+   "sign": "1. MEETS NEEDS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Step two, the best fit for our team's skills now and later, checked against our limits.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "2. TEAM FIT",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The decision guides give recommendations, not platform rules.",
+   "source": "articles/architecture-practice/architect-decision-guides.md",
+   "evidence": "The guides give recommendations, not platform rules"
+  },
+  {
+   "claim": "First, narrow the field to tools that meet the functional, performance and scalability requirements.",
+   "source": "articles/architecture-practice/architect-decision-guides.md",
+   "evidence": "narrow the field to tools that meet the functional, performance and scalability requirements"
+  },
+  {
+   "claim": "Then pick the one that best fits the team's skills now and later.",
+   "source": "articles/architecture-practice/architect-decision-guides.md",
+   "evidence": "pick the one that best fits the team's skills now and later"
+  },
+  {
+   "claim": "A design still has to be checked against the org's actual limits and licences.",
+   "source": "articles/architecture-practice/architect-decision-guides.md",
+   "evidence": "a design still has to be checked against the org's actual limits and licences"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/architect-decision-guides.md",
+   "id": "kt:architect-decision-guides",
+   "title": "Architect Decision Guides",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "05e94a794ba6fb36fc1d65e71311bb3f1153ab1d"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

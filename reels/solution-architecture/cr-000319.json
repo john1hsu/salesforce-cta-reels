@@ -1,0 +1,158 @@
+{
+ "id": "cr-000319",
+ "title": "Classic dispatch console or Scheduling Console",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "For big volumes I'd move to the Scheduling Console, but first check our custom actions, documented only for the classic one.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's dispatchers say the classic console takes minutes to load.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "sulk",
+     "emote": "zzz"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie weighs the Scheduling Console: Lightning Web Components, server-side filtering, lazy loading for big volumes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 45,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But custom-action docs cover only the classic console. Dex's Gantt actions need checking.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CLASSIC VS NEW",
+   "sfx": "boing"
+  },
+  {
+   "say": "Setup then migrates dispatchers with a permission set.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 85,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The classic dispatch console tab can take a few minutes to load.",
+   "source": "articles/clouds-and-products/dispatcher-console.md",
+   "evidence": "which can take a few minutes to load"
+  },
+  {
+   "claim": "The Scheduling Console is built on Lightning Web Components and GraphQL, with server-side filtering and lazy loading for large volumes.",
+   "source": "articles/clouds-and-products/dispatcher-console.md",
+   "evidence": "Lightning Web Components and GraphQL, with server-side filtering and lazy loading for large volumes"
+  },
+  {
+   "claim": "The custom-action docs describe only the classic console.",
+   "source": "articles/clouds-and-products/dispatcher-console.md",
+   "evidence": "The custom-action docs above describe only the classic console"
+  },
+  {
+   "claim": "Scheduling Console setup includes a step to migrate dispatchers, which creates a permission set granting access.",
+   "source": "articles/clouds-and-products/dispatcher-console.md",
+   "evidence": "a step to migrate dispatchers to it, which creates a permission set granting access"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/dispatcher-console.md",
+   "id": "kt:dispatcher-console",
+   "title": "Dispatcher Console",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "5e22a1b15a39b657e31ecade1938a16f414c1a0c"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

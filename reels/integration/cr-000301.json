@@ -1,0 +1,158 @@
+{
+ "id": "cr-000301",
+ "title": "Synced data extensions are not a live CRM view",
+ "style": "myth",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Synced data extensions are polled copies of CRM, so I segment them in Marketing Cloud, never treat them as live.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "myth": "Marketing Cloud Connect's synced data extensions are a live view of CRM.",
+ "beats": [
+  {
+   "say": "Penny wants tonight's campaign to reflect every CRM change made a second ago.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex shrugs: synced data extensions are a live view of CRM.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 55
+    }
+   ],
+   "sign": "MYTH: LIVE VIEW",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: they're copies, polled on an interval of minutes or hours.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 48,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FACT: POLLED COPY",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So segment in Marketing Cloud, and remember each synced lead counts as a contact.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 85
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Synchronized data sources poll CRM on an interval set in minutes or hours.",
+   "source": "articles/integration/marketing-cloud-connect.md",
+   "evidence": "sets a polling interval in minutes or hours"
+  },
+  {
+   "claim": "Synced data extensions are copies of CRM data on a polling schedule.",
+   "source": "articles/integration/marketing-cloud-connect.md",
+   "evidence": "synced data extensions are copies of CRM data on a polling schedule"
+  },
+  {
+   "claim": "Segment synced data in Marketing Cloud rather than treating it as a live view of CRM.",
+   "source": "articles/integration/marketing-cloud-connect.md",
+   "evidence": "segment them in Marketing Cloud rather than treating them as a live view of CRM"
+  },
+  {
+   "claim": "Every synchronized contact or lead counts as a contact in Contact Builder.",
+   "source": "articles/integration/marketing-cloud-connect.md",
+   "evidence": "Every synchronized contact or lead counts as a contact in Contact Builder"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/marketing-cloud-connect.md",
+   "id": "kt:marketing-cloud-connect",
+   "title": "Marketing Cloud Connect",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ff2eadbd7826ce0512afa6670aec703586c27eae"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

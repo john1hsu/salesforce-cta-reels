@@ -1,0 +1,150 @@
+{
+ "id": "cr-000317",
+ "title": "The shared sandbox is not a backup",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "Version control is our source of truth, so divergent changes merge deliberately instead of the last deploy silently winning.",
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "myth": "A shared sandbox is backup enough, so a team does not need version control.",
+ "beats": [
+  {
+   "say": "Dex and two teammates all deploy into one shared sandbox.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex: no need for Git, the org itself is our backup.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: ORG = BACKUP",
+   "sfx": "boing"
+  },
+  {
+   "say": "Then one deployment silently overwrites another, and that change can't be recaptured.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: version control is the source of truth. Changes merge deliberately, not last deploy wins.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 45
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Without a merge step, one person's deployment can silently overwrite another's.",
+   "source": "articles/devops-and-alm/version-control-for-salesforce.md",
+   "evidence": "one person's deployment can silently overwrite another's"
+  },
+  {
+   "claim": "Once a sandbox change has been overwritten it cannot be recaptured.",
+   "source": "articles/devops-and-alm/version-control-for-salesforce.md",
+   "evidence": "once a sandbox change has been overwritten it cannot be recaptured"
+  },
+  {
+   "claim": "Salesforce DX moves the source of truth from the org to the version control system.",
+   "source": "articles/devops-and-alm/version-control-for-salesforce.md",
+   "evidence": "moves the source of truth from the org to the version control system"
+  },
+  {
+   "claim": "Version control forces divergent changes to be merged deliberately rather than by whoever deploys last.",
+   "source": "articles/devops-and-alm/version-control-for-salesforce.md",
+   "evidence": "forcing divergent changes to be merged deliberately rather than by whoever deploys last"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/version-control-for-salesforce.md",
+   "id": "kt:version-control-for-salesforce",
+   "title": "Version Control for Salesforce",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "7a650240052eec8551ea3a4f15b430dfca15e27e"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

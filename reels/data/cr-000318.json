@@ -1,0 +1,158 @@
+{
+ "id": "cr-000318",
+ "title": "Related list or copy field for Data 360",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Engagement history goes in a live related list; a value we report on, like lifetime value, becomes a copy field despite batch latency.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants Data 360 on accounts: engagement history, plus lifetime value for reports.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: history gets a related list, queried when opened, so nearly real time.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Lifetime value gets a copy field, so reports and flows can use it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LIST VS COPY",
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost: batch latency and license consumption.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A related list enrichment queries Data 360 when the user opens it, so it shows near-real-time data.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "the list queries Data 360 when the user opens it, so it shows near-real-time data"
+  },
+  {
+   "claim": "Use a related list when users need fresh, many-row engagement history.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "Use a related list when users need fresh, many-row engagement history"
+  },
+  {
+   "claim": "Use a copy field when a single value, such as lifetime value, must live on the record.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "a single value, such as lifetime value or an open-case count"
+  },
+  {
+   "claim": "A copy field serves list views, reports, flows or formulas, accepting batch latency and license consumption.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "for list views, reports, flows or formulas, accepting batch latency and license consumption"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "id": "kt:data-360-enrichments",
+   "title": "Data 360 Enrichments",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "73f353305a093fea9f95da71cb54e481e20bf7fb"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

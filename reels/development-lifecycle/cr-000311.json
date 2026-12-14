@@ -1,0 +1,153 @@
+{
+ "id": "cr-000311",
+ "title": "One broken widget blanks the demo page",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I put errorCallback boundaries around regions whose failure shouldn't blank the page, and they show a fallback view.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "One of Dex's dashboard components throws, and the whole page goes blank.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68
+    },
+    {
+     "id": "bug",
+     "x": 68,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: NO BOUNDARY",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny gets an empty screen. On demo day.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "flip": true,
+     "anim": "faint"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "fx": "dark",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Ada: wrap risky regions in an errorCallback boundary. It catches errors from its whole subtree.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 45,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: BOUNDARY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It shows a fallback view, and the rest of the page keeps working.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "errorCallback() turns a component into an error boundary for its whole subtree.",
+   "source": "articles/development/lwc-lifecycle-hooks.md",
+   "evidence": "turns a component into an error boundary for its whole subtree"
+  },
+  {
+   "claim": "The boundary can store the error and switch to a fallback view.",
+   "source": "articles/development/lwc-lifecycle-hooks.md",
+   "evidence": "the boundary can store the error and switch to a fallback view"
+  },
+  {
+   "claim": "Put an errorCallback() boundary around regions whose failure should not blank the whole page.",
+   "source": "articles/development/lwc-lifecycle-hooks.md",
+   "evidence": "regions whose failure should not blank the whole page"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/lwc-lifecycle-hooks.md",
+   "id": "kt:lwc-lifecycle-hooks",
+   "title": "LWC Lifecycle Hooks",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "4216c849ceab160fc9c1d57c5f7a7d610087b35f"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

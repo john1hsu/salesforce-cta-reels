@@ -1,0 +1,159 @@
+{
+ "id": "cr-000320",
+ "title": "Outbound messages as the audit feed",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For record-change feeds I'd use platform events or CDC; outbound messages can arrive out of order and drop after 24 hours.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex makes an outbound message the finance audit feed. No code!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: OM AUDIT LOG",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles: messages can arrive out of order or twice, and drop after twenty-four hours.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sign": "24 HRS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: for record changes, Salesforce prefers platform events or Change Data Capture instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 48,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "INSTEAD: PE OR CDC",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Their replay window is three days, not one.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 45,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "3 DAYS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Outbound messages can arrive out of order and occasionally more than once.",
+   "source": "articles/integration/outbound-messaging.md",
+   "evidence": "messages can arrive out of order and occasionally more than once"
+  },
+  {
+   "claim": "Outbound messages older than 24 hours are dropped and never delivered.",
+   "source": "articles/integration/outbound-messaging.md",
+   "evidence": "Messages older than 24 hours are dropped and never delivered"
+  },
+  {
+   "claim": "The decision guide prefers platform events and CDC for publishing record changes.",
+   "source": "articles/integration/outbound-messaging.md",
+   "evidence": "The guide prefers platform events and CDC for publishing record changes"
+  },
+  {
+   "claim": "Outbound messaging has a 24-hour replay period against three days for platform events and Change Data Capture.",
+   "source": "articles/integration/outbound-messaging.md",
+   "evidence": "three days for platform events and Change Data Capture"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/outbound-messaging.md",
+   "id": "kt:outbound-messaging",
+   "title": "Outbound Messaging",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "9ab4e3f0408a7084b217405706cfcd8d093e8ea7"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

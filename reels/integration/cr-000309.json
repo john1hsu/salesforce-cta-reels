@@ -1,0 +1,156 @@
+{
+ "id": "cr-000309",
+ "title": "Direct Data 360 API or Connect for segments",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd send high-volume reads to the direct Data 360 API, and segments, identity resolution and config automation through Connect.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's app reads huge volumes from Data 360, and also publishes segments.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: heavy reads go to the direct Data 360 API.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 45,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But it lacks segments and identity resolution rulesets, so those go through the Connect API.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DIRECT VS CONNECT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Connect also handles admin automation and pipeline deploys of configuration.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 48,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Choose the direct Data 360 API for high-volume reads.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "choose the direct Data 360 API for high-volume reads"
+  },
+  {
+   "claim": "The direct Data 360 API does not expose segments or identity resolution rulesets.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "does not expose segments or identity resolution rulesets"
+  },
+  {
+   "claim": "Segment and identity-resolution work must go through the Connect REST API.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "Segment and identity-resolution work must go through this API"
+  },
+  {
+   "claim": "Choose the Connect API for admin automation and CI/CD of Data 360 configuration.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "Choose it for admin automation, CI/CD of Data 360 configuration"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "id": "kt:data-360-connect-rest-api",
+   "title": "Data 360 Connect REST API",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "735b536e995d04241d78c955c03c0d68f962e8a9"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

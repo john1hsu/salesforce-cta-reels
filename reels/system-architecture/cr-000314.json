@@ -1,0 +1,160 @@
+{
+ "id": "cr-000314",
+ "title": "When the cached exchange rate is gone",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Platform Cache is an accelerator, not a system of record: any read can miss, so my code falls back to the query.",
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie parks the daily exchange-rate snapshot in org cache.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50
+    },
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Juno: and when that entry simply isn't there?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: the cache is an accelerator, never a system of record. Any read can miss, so the code falls back to the query.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52
+    }
+   ],
+   "sign": "MISS? QUERY IT",
+   "sfx": "zap"
+  },
+  {
+   "say": "We test that path by allocating zero capacity.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A daily exchange-rate snapshot is a good Platform Cache candidate.",
+   "source": "articles/platform-architecture/platform-cache.md",
+   "evidence": "a daily exchange-rate snapshot, a shopping cart"
+  },
+  {
+   "claim": "The cache is an accelerator, never a system of record.",
+   "source": "articles/platform-architecture/platform-cache.md",
+   "evidence": "the cache is an accelerator, never a system of record"
+  },
+  {
+   "claim": "Because any read can miss, code must always fall back to the database query or API callout.",
+   "source": "articles/platform-architecture/platform-cache.md",
+   "evidence": "Because any read can miss, code must always fall back to the database query"
+  },
+  {
+   "claim": "Allocating zero capacity is an easy way to test the full miss path.",
+   "source": "articles/platform-architecture/platform-cache.md",
+   "evidence": "allocating zero capacity is an easy way to test the 100% miss path"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/platform-cache.md",
+   "id": "kt:platform-cache",
+   "title": "Platform Cache",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6fffec01bd2570f0e6a283d448dd12380f805378"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

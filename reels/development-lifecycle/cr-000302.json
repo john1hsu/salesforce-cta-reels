@@ -1,0 +1,155 @@
+{
+ "id": "cr-000302",
+ "title": "UI tests that hunt for selectors one by one",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "My UI suite uses page objects, built with UTAM, so a markup change means one page-object edit, not many test edits.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's suite finds every Lightning button by selector, in every test.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68
+    },
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: RAW LOCATORS",
+   "sfx": "blip"
+  },
+  {
+   "say": "A release shifts the DOM. A wall of tests goes red.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 60,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 78,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips: wrap each page in an object offering user actions. Tests call that.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 48
+    }
+   ],
+   "sign": "FIX: PAGE OBJECTS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "UTAM builds on that pattern. A markup change becomes one page object edit.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 48,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce's DOM changes from release to release, making hand-coded selectors hard to sustain.",
+   "source": "articles/devops-and-alm/page-object-pattern.md",
+   "evidence": "Salesforce's DOM changes from release to release"
+  },
+  {
+   "claim": "In a page object, public methods stand for things a user can do.",
+   "source": "articles/devops-and-alm/page-object-pattern.md",
+   "evidence": "Public methods stand for things a user can do"
+  },
+  {
+   "claim": "UTAM is built on the Page Object pattern.",
+   "source": "articles/devops-and-alm/page-object-pattern.md",
+   "evidence": "Test Automation Model (UTAM) is built on the Page Object pattern"
+  },
+  {
+   "claim": "With page objects, a markup change means one page-object edit instead of many test edits.",
+   "source": "articles/devops-and-alm/page-object-pattern.md",
+   "evidence": "a markup change means one page-object edit instead of many test edits"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/page-object-pattern.md",
+   "id": "kt:page-object-pattern",
+   "title": "Page Object Pattern",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "b3817b5cfbb3369287bf241dd4c184b4279771dc"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

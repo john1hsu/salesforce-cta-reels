@@ -1,0 +1,156 @@
+{
+ "id": "cr-000305",
+ "title": "What happens when the status turns amber",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Every RAG color maps to an action and an owner, and the sponsor hears about red from me before the report goes out.",
+ "backdrop": "ballroom",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's governance plan rates status red, amber or green.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: nice colors. What happens when one turns amber?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "AMBER = ?",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: amber, the delivery team can still handle it. Red needs the oversight group to resolve.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    }
+   ],
+   "sign": "COLOR = OWNER",
+   "sfx": "coin"
+  },
+  {
+   "say": "And before a red report goes out, the sponsor hears it from me first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A RAG rating only helps if every color maps to an action.",
+   "source": "articles/architecture-practice/project-status-reporting.md",
+   "evidence": "only helps if every color maps to an action"
+  },
+  {
+   "claim": "Amber means an issue the delivery team can still handle.",
+   "source": "articles/architecture-practice/project-status-reporting.md",
+   "evidence": "amber means an issue the delivery team can still handle"
+  },
+  {
+   "claim": "Red means a significant risk that needs the oversight group to resolve.",
+   "source": "articles/architecture-practice/project-status-reporting.md",
+   "evidence": "needs the oversight group to resolve"
+  },
+  {
+   "claim": "Tell the sponsor before a red report goes out, so the sponsor is not caught by surprise.",
+   "source": "articles/architecture-practice/project-status-reporting.md",
+   "evidence": "recommends telling the sponsor before a red report goes out"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/project-status-reporting.md",
+   "id": "kt:project-status-reporting",
+   "title": "Project Status Reporting",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f7204a44225fdafad519ad10dadb94546b7fee69"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

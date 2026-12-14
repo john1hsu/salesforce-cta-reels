@@ -1,0 +1,162 @@
+{
+ "id": "cr-000303",
+ "title": "API Enabled or API Only for a person",
+ "style": "tradeoff",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "A person who uses the UI and a data loader gets API Enabled alone; the integration gets its own Integration-license user.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny's ops lead lives in the browser, plus a Friday data loader.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    },
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 25
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex picks API Only User. That locks her out of the browser.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 20,
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: API Enabled alone adds API access on top of the UI.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ENABLED VS ONLY",
+   "sfx": "coin"
+  },
+  {
+   "say": "API Only is for machines: a dedicated Integration license user.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API Only User would lock a person who also uses the UI out of the browser.",
+   "source": "articles/identity/api-enabled-permission.md",
+   "evidence": "API Only User would lock them out of the browser"
+  },
+  {
+   "claim": "API Enabled adds API access on top of the UI.",
+   "source": "articles/identity/api-enabled-permission.md",
+   "evidence": "API Enabled adds API access on top of the UI"
+  },
+  {
+   "claim": "For a person who uses both the UI and tools such as a data loader, API Enabled alone is the right choice.",
+   "source": "articles/identity/api-enabled-permission.md",
+   "evidence": "API Enabled alone is the right choice"
+  },
+  {
+   "claim": "For system-to-system integration, Salesforce recommends a dedicated user on the Salesforce Integration license, where API Only User is fixed on.",
+   "source": "articles/identity/api-enabled-permission.md",
+   "evidence": "Salesforce recommends a dedicated user on the Salesforce Integration license"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/api-enabled-permission.md",
+   "id": "kt:api-enabled-permission",
+   "title": "API Enabled Permission",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "7f84647f8fa89fb955a3608c19a64996105c62f7"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

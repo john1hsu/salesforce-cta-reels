@@ -1,0 +1,162 @@
+{
+ "id": "cr-000313",
+ "title": "Loan decisions straight from extracted fields",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Document AI accuracy isn't guaranteed, so low-confidence extractions go to a human reviewer before any high-stakes decision.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants loan decisions made straight from uploaded bank statements. Fully automatic.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: now approving loans from extracted fields. No checks.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 40,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "TRAP: NO REVIEW",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "But accuracy isn't guaranteed. Ada sends low-confidence results to a human reviewer.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: HUMAN REVIEW",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And one schema per document type, not one schema for everything.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 65,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 48
+    },
+    {
+     "id": "box",
+     "x": 85
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Document AI accuracy is not guaranteed.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "Accuracy is not guaranteed"
+  },
+  {
+   "claim": "High-stakes decisions should not rely on Document AI without human review.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "High-stakes decisions should not rely on it without human review"
+  },
+  {
+   "claim": "Use confidence scores to send low-confidence results to a human reviewer.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "using confidence scores to send low-confidence results to a human reviewer"
+  },
+  {
+   "claim": "Use one schema per document type rather than one schema for everything.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "using one schema per document type rather than one schema for everything"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "id": "kt:data-360-document-ai",
+   "title": "Document AI (Data 360)",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "d522153f91f8d05ae5eeb56eb23c9efc7100c9d5"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

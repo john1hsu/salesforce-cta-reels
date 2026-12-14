@@ -1,0 +1,153 @@
+{
+ "id": "cr-000310",
+ "title": "API Only User does not open the API",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "API Only User narrows access; the user still needs API Enabled, the org needs API access, and permissions set the data.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "myth": "Ticking API Only User is what gives an integration account access to the APIs.",
+ "beats": [
+  {
+   "say": "Dex ticks API Only User on the integration account. Done, he says.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "His belief: that permission is what opens the API door.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: GRANTS API",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: it narrows access. The user still needs API Enabled, and the org needs API access.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "FACT: IT NARROWS",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "And what it can touch still comes from profile and permission sets.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API Only User narrows access rather than granting it.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "API Only User narrows access rather than granting it"
+  },
+  {
+   "claim": "To make any API call, a user also needs the API Enabled permission.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "a user also needs the API Enabled permission"
+  },
+  {
+   "claim": "The org itself must have API access.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "and the org itself must have API access"
+  },
+  {
+   "claim": "The user's profile and permission sets still set the data boundary.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "the user's profile and permission sets still set the data boundary"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/api-only-user-permission.md",
+   "id": "kt:api-only-user-permission",
+   "title": "API Only User Permission",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "a7fdeb2dcddd14908e9fbca3b19603dc93c93bdc"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

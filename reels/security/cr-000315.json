@@ -1,0 +1,156 @@
+{
+ "id": "cr-000315",
+ "title": "Switching off certificate checks to pass tests",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Certificate and host-name validation is never switched off, even for tests, and callouts go through a Named Credential.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's callout fails certificate checks in testing, so he turns validation off.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: SKIP CERTS",
+   "sfx": "blip"
+  },
+  {
+   "say": "That test-only shortcut becomes a man-in-the-middle hole in production.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: validation stays on, always, and the callout goes through a Named Credential.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 45,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: VALIDATE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And check the far endpoint's protocols too, not just Salesforce's.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 45,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A test-only setting that skips certificate checks in an integration is a man-in-the-middle hole in production.",
+   "source": "articles/security-and-sharing/man-in-the-middle-attack.md",
+   "evidence": "skips certificate checks in an integration is a MitM hole in production"
+  },
+  {
+   "claim": "Code must never disable certificate or host-name validation.",
+   "source": "articles/security-and-sharing/man-in-the-middle-attack.md",
+   "evidence": "code must never disable certificate or host-name validation"
+  },
+  {
+   "claim": "Apex callouts must validate certificates on every connection and should use a Named Credential.",
+   "source": "articles/security-and-sharing/man-in-the-middle-attack.md",
+   "evidence": "Apex callouts must validate certificates on every connection and should use a Named Credential"
+  },
+  {
+   "claim": "Salesforce supporting modern TLS does not protect a callout if the external endpoint negotiates older protocols, so its configuration must be checked.",
+   "source": "articles/security-and-sharing/man-in-the-middle-attack.md",
+   "evidence": "endpoint configuration must be checked as well"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/man-in-the-middle-attack.md",
+   "id": "kt:man-in-the-middle-attack",
+   "title": "Man-in-the-Middle Attack",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "3c80a5ee6be6616c34c241d106f976aa7d2e30eb"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

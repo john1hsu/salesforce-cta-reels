@@ -1,0 +1,154 @@
+{
+ "id": "cr-000308",
+ "title": "Visual transform or Python in Data 360",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd use a visual transform when it can do the job, and Code Extension for logic like a recursive hierarchy rollup.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs account hierarchies rolled up inside Data 360. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada: if a visual transform can do it, skip packaging and compute sizing.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 40
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "A hierarchy rollup needs recursion: Dex's cue for a Python Code Extension.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "VISUAL VS CODE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It runs beside the data, no export to an outside platform.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 65,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When a visual batch transform, formula or calculated insight can do the job, it avoids packaging, compute sizing and code maintenance.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "those avoid packaging, compute sizing and code maintenance"
+  },
+  {
+   "claim": "Code Extension suits transformations needing recursion, such as rolling up an account hierarchy.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "recursion (for example rolling up an account hierarchy)"
+  },
+  {
+   "claim": "Code Extension supports Python logic in Data 360.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "bring their own Python logic into Data 360"
+  },
+  {
+   "claim": "Data 360 runs the code next to the data, without exporting data to an outside platform.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "without exporting data to an outside platform"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "id": "kt:data-360-code-extension",
+   "title": "Data 360 Code Extension",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "a78e71d4e1b16cf8c4b6d6fd2f985bfc971c065c"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

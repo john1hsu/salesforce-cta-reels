@@ -1,0 +1,162 @@
+{
+ "id": "cr-000307",
+ "title": "One callout, three orgs, no code changes",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Same named credential name in every org with its own URL, so the Apex deploys unchanged; secrets get filled in as a release step.",
+ "backdrop": "mailroom",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's Apex calls a shipping system from sandbox, UAT and production.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno: how does that callout find the right endpoint per org?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: same named credential name in every org, different URL. The Apex never changes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "SAME NAME, NEW URL",
+   "sfx": "coin"
+  },
+  {
+   "say": "And secrets can't be packaged, so filling them in is a release step.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52
+    },
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 25
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Create a named credential with the same API name but a different URL in each org.",
+   "source": "articles/integration/named-credentials.md",
+   "evidence": "with the same API name but a different URL in each org"
+  },
+  {
+   "claim": "One Apex callout definition then deploys everywhere without environment checks.",
+   "source": "articles/integration/named-credentials.md",
+   "evidence": "One Apex callout definition then deploys everywhere without environment checks"
+  },
+  {
+   "claim": "Access tokens and other secrets can't be packaged.",
+   "source": "articles/integration/named-credentials.md",
+   "evidence": "Access tokens and other secrets can't be packaged"
+  },
+  {
+   "claim": "Populating secrets after deploying should be planned into the release process.",
+   "source": "articles/integration/named-credentials.md",
+   "evidence": "plan that step into your release process"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/named-credentials.md",
+   "id": "kt:named-credentials",
+   "title": "Named Credentials",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "2f3245201749e51bd50641a02a911dc856391bc0"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

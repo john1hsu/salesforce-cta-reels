@@ -1,0 +1,156 @@
+{
+ "id": "cr-000312",
+ "title": "Who approves while the lead is on leave",
+ "style": "defend",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "For temporary cover I'd use a date-ranged Approval Delegation that starts and stops on its own; the user field is for a standing deputy.",
+ "backdrop": "beach",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's design routes big discounts to a regional lead.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: she's on leave for three weeks. Who approves, and who remembers to undo it?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: we're on Advanced Approvals, so an Approval Delegation with a date range.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "DATED DELEGATION",
+   "sfx": "coin"
+  },
+  {
+   "say": "The hand-off starts and stops by itself, and can even target a queue.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use ApprovalDelegation where Advanced Approvals is enabled and cover is temporary.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "Use ApprovalDelegation where Advanced Approvals is enabled and cover is temporary"
+  },
+  {
+   "claim": "The date range makes the hand-off start and stop on its own.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "the date range makes the hand-off start and stop on its own"
+  },
+  {
+   "claim": "ApprovalDelegation can target a group or queue rather than one person.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "can target a group or queue rather than one person"
+  },
+  {
+   "claim": "Use the User field on classic approval processes when a standing deputy should always be able to act.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "Use the User field when an org still runs classic approval processes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/delegated-approvers.md",
+   "id": "kt:delegated-approvers",
+   "title": "Delegated Approvers",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "5b82aa5335509388788ca1844f2a2a037d661973"
+  }
+ ],
+ "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}
