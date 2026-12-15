@@ -1,0 +1,185 @@
+{
+ "id": "cr-000331",
+ "title": "Hundreds of hand-made shares on territory day",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Manual sharing for one-offs, a sharing rule for predictable groups, and Apex managed sharing when access must survive a new owner.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "ada",
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny shares one deal with a specialist by hand. Perfect for a one-off.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "So the whole team copies her, hundreds of times.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 38,
+     "y": 25,
+     "anim": "spin"
+    },
+    {
+     "id": "key",
+     "x": 62,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: ALL BY HAND",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Territory day. Owners change, and those shares vanish unless a setting keeps them.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 40,
+     "y": 35,
+     "anim": "fly-right"
+    },
+    {
+     "id": "key",
+     "x": 58,
+     "y": 28,
+     "anim": "fly-left"
+    },
+    {
+     "id": "cactus",
+     "x": 50
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: predictable group, sharing rule. Must outlive the owner, Apex managed sharing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 54,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "INSTEAD: RULE/APEX",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When a record's owner changes, Manual-cause rows are deleted and recipients lose access.",
+   "source": "articles/security-and-sharing/manual-sharing.md",
+   "evidence": "rows with the Manual cause are deleted and recipients lose access"
+  },
+  {
+   "claim": "An org setting preserves manual shares on transfer when enabled.",
+   "source": "articles/security-and-sharing/manual-sharing.md",
+   "evidence": "preserves manual shares across ownership transfer when enabled"
+  },
+  {
+   "claim": "When the same grant repeats for a predictable group, a sharing rule is easier to govern.",
+   "source": "articles/security-and-sharing/manual-sharing.md",
+   "evidence": "When the same grant repeats for a predictable group, a sharing rule is easier"
+  },
+  {
+   "claim": "When access must survive ownership changes, Apex managed sharing is the durable alternative.",
+   "source": "articles/security-and-sharing/manual-sharing.md",
+   "evidence": "Apex managed sharing with a custom sharing reason is the durable alternative"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/manual-sharing.md",
+   "id": "kt:manual-sharing",
+   "title": "Manual Sharing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "12102ca1f576aef32ee0dce622dabfd645c98464"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

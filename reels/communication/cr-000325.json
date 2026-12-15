@@ -1,0 +1,162 @@
+{
+ "id": "cr-000325",
+ "title": "Everyone agreed, so why does the date move",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Even agreed scope affects cost and schedule, so I analyse every change for both, and the plan says which constraint gives first.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny adds a partner portal. Same date, same budget, just a quick one!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop",
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: everyone agreed to it. So why is your date moving?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: agreement isn't capacity. Change scope, and cost and schedule feel it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SCOPE COST TIME",
+   "sfx": "zap"
+  },
+  {
+   "say": "So we cost every change, and the plan already says what gives first.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 52,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A change to scope, cost or schedule affects the other two, even when stakeholders agree.",
+   "source": "articles/architecture-practice/project-management-plan.md",
+   "evidence": "a change to scope, cost or schedule affects the other two, even when stakeholders agree"
+  },
+  {
+   "claim": "Every change should be analysed for both cost and time impact.",
+   "source": "articles/architecture-practice/project-management-plan.md",
+   "evidence": "every change be analyzed for both cost and time impact"
+  },
+  {
+   "claim": "The plan records whether scope, cost, time or quality gives first.",
+   "source": "articles/architecture-practice/project-management-plan.md",
+   "evidence": "recording whether scope, cost, time or quality gives first"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/project-management-plan.md",
+   "id": "kt:project-management-plan",
+   "title": "Project Management Plan",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1f916ec85f7242db31f2ce956e323facef6c2c65"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

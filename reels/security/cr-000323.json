@@ -1,0 +1,175 @@
+{
+ "id": "cr-000323",
+ "title": "The privacy mask that Apex takes off",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Enhanced Personal Information Management isn't enforced in Apex, so code returning user records to a site must clear those fields.",
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Masked ball! A field set hides members' phone numbers from other visitors.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "spin"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 50,
+     "y": 32,
+     "anim": "bob",
+     "scale": 4
+    },
+    {
+     "id": "phone",
+     "x": 50
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex lists the members with Apex in user mode. Surely it's masked for me?",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65
+    },
+    {
+     "id": "mask",
+     "x": 65,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: TRUST IT",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "The masks fall off. Apex ignores that setting, user mode or not.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 40,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "mask",
+     "x": 58,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 28,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: the code itself blanks other people's fields for external users.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 54,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: BLANK IN CODE",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The fields EPIM hides are listed in a field set on the User object.",
+   "source": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "evidence": "The fields to hide are listed in a field set on the User object"
+  },
+  {
+   "claim": "EPIM is not enforced in Apex, even with user mode.",
+   "source": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "evidence": "The setting isn't enforced in Apex, even with WITH USER_MODE"
+  },
+  {
+   "claim": "Apex that returns user records to a site must clear the protected fields itself.",
+   "source": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "evidence": "Code that returns user records to a site must clear the fields itself"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "id": "kt:enhanced-personal-information-management",
+   "title": "Enhanced Personal Information Management",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "de3be528fc45f277e549e32738372c6f07bdc3ec"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,158 @@
+{
+ "id": "cr-000321",
+ "title": "One launch email for every stakeholder",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "My communications matrix sets audience, owner and cadence by influence and need, and repeats the message, not announces it once.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "ada",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny's launch plan: one email, to everyone, by Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 62,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRAP: ONE EMAIL",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Customers skim it. Store managers wanted news weekly. The sponsor can't find the decision.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 40,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 45,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix is a matrix: audience, purpose, frequency, owner and channel.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54
+    }
+   ],
+   "sign": "FIX: COMMS MATRIX",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Cadence follows influence and need, and the message repeats. Bolt repeats it. Literally.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "jump"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 55,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A communications matrix lists audience, purpose, frequency, owner and vehicle.",
+   "source": "articles/architecture-practice/communication-plan.md",
+   "evidence": "target audience, purpose, frequency, owner, vehicle"
+  },
+  {
+   "claim": "Communication cadence should follow influence and need.",
+   "source": "articles/architecture-practice/communication-plan.md",
+   "evidence": "Cadence should follow influence and need"
+  },
+  {
+   "claim": "Announcing once is a gotcha: repeat the vision and go beyond a few mass emails.",
+   "source": "articles/architecture-practice/communication-plan.md",
+   "evidence": "calls for repeating the vision and going beyond a few mass emails"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/communication-plan.md",
+   "id": "kt:communication-plan",
+   "title": "Communication Plan",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1c4f40195529eb6a7381edaebf2a3aed738fdf4a"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

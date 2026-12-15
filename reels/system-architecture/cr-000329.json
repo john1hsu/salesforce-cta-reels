@@ -1,0 +1,161 @@
+{
+ "id": "cr-000329",
+ "title": "What queues and what breaks on maintenance night",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Batch jobs and web leads queue through read-only maintenance, but login flows fail, so I check they don't block access.",
+ "backdrop": "forest",
+ "cast": [
+  "archie",
+  "ada",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Maintenance night. The org goes read-only.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "float",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "campfire",
+     "x": 50
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno: so what happens to your batch jobs, your web leads and your users?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: jobs and web leads queue, then run once maintenance ends.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "QUEUED",
+   "sfx": "coin"
+  },
+  {
+   "say": "But a Lightning login flow fails, so I test ours in a read-only sandbox first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "sign": "LOGIN FLOW: FAILS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Batch, scheduled and Bulk API jobs are queued and run after the window.",
+   "source": "articles/platform-architecture/read-only-mode.md",
+   "evidence": "Salesforce queues them and runs them after the window"
+  },
+  {
+   "claim": "Web-to-X submissions are queued and processed after maintenance.",
+   "source": "articles/platform-architecture/read-only-mode.md",
+   "evidence": "Web-to-X submissions are queued and processed once maintenance finishes"
+  },
+  {
+   "claim": "Screen flows and login flows in Lightning runtime fail during read-only mode.",
+   "source": "articles/platform-architecture/read-only-mode.md",
+   "evidence": "Screen flows and login flows running in Lightning runtime fail with an error"
+  },
+  {
+   "claim": "Salesforce can enable a read-only testing option in a sandbox on request.",
+   "source": "articles/platform-architecture/read-only-mode.md",
+   "evidence": "Salesforce can enable a read-only testing option in a sandbox on request"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/read-only-mode.md",
+   "id": "kt:read-only-mode",
+   "title": "Read-Only Mode",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "1f69837e9f32ebea25411ddb8a7d8c63d62ca28b"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

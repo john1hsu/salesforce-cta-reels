@@ -1,0 +1,159 @@
+{
+ "id": "cr-000332",
+ "title": "Paying again for every page of results",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I submit the Data 360 query once and page the stored rows; Connect REST re-reads them for 24 hours with no extra consumption.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex pages through a giant Data 360 result. New page, new query.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 35,
+     "anim": "bob",
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 60
+    }
+   ],
+   "sign": "TRAP: RE-QUERY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Next page, whole query, again. Gus watches the meter spin.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "run",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 75,
+     "flip": true,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 45,
+     "y": 28,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 55,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: submit once, then page through the stored rows.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 54
+    }
+   ],
+   "sign": "FIX: STORED ROWS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Connect REST lets you re-read them for twenty-four hours, with no extra consumption.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 54,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "24 HOURS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Connect REST query results can be re-read for 24 hours without more consumption.",
+   "source": "articles/data-cloud-and-ai/data-360-query-api.md",
+   "evidence": "query results can be re-read for 24 hours without more consumption"
+  },
+  {
+   "claim": "Page through stored rows instead of resubmitting the query.",
+   "source": "articles/data-cloud-and-ai/data-360-query-api.md",
+   "evidence": "so page through stored rows instead of resubmitting"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-query-api.md",
+   "id": "kt:data-360-query-api",
+   "title": "Data 360 Query API",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "55bdd2efcb1465d7d7e082f7c06dfc1e1f30f1a6"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

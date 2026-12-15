@@ -1,0 +1,165 @@
+{
+ "id": "cr-000337",
+ "title": "The phone policy that wiped the sales team",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "I'd roll a mobile security policy out as Warn with an effective date, since Critical wipes the app's data and logs the user out.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex sets a minimum phone version. Severity critical, live right now.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 62,
+     "y": 38,
+     "anim": "pulse",
+     "scale": 4
+    }
+   ],
+   "sign": "TRAP: CRITICAL",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny's old phone fails the check. App data wiped, and she's logged out.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 38,
+     "anim": "shake",
+     "scale": 4
+    },
+    {
+     "id": "recycle-bin",
+     "x": 52
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: start as a warning, with an effective date so people can update.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 54,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: WARN FIRST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And error is the middle step: blocked until fixed, nothing wiped.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 54,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Policies can require a minimum OS version.",
+   "source": "articles/identity/mobile-app-security-policies.md",
+   "evidence": "minimum OS, app and security-patch versions"
+  },
+  {
+   "claim": "Critical wipes the app's data and logs the user out.",
+   "source": "articles/identity/mobile-app-security-policies.md",
+   "evidence": "Critical wipes the app's data and logs the user out"
+  },
+  {
+   "claim": "Test a policy as Warn first and use an effective date so users have time to comply.",
+   "source": "articles/identity/mobile-app-security-policies.md",
+   "evidence": "test a policy as Warn first and use effectiveDate to give users time to comply"
+  },
+  {
+   "claim": "Error blocks access until the user fixes the issue, without logging them out.",
+   "source": "articles/identity/mobile-app-security-policies.md",
+   "evidence": "Error blocks access until the user fixes the issue without logging them out"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/mobile-app-security-policies.md",
+   "id": "kt:mobile-app-security-policies",
+   "title": "Mobile App Security Policies",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "2947e5af7be0a5ed0ee576490f478eaf7639587d"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,168 @@
+{
+ "id": "cr-000327",
+ "title": "Timeline visibility or a record for every email",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "Einstein Activity Capture for low-effort visibility; Enhanced Email logging when every email must be a reportable record.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants every rep's email in Salesforce, with zero typing.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Activity Capture fills the timeline by itself. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Then compliance wants a report. Captured email never becomes a Salesforce record.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: for easy visibility, capture. For reportable records, reps log with Enhanced Email.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CAPTURE VS LOG",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "EAC adds emails and events automatically to the activity timeline.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "are added automatically to the activity timeline of the related Salesforce records"
+  },
+  {
+   "claim": "Captured email never becomes a Salesforce record, so standard reports cannot use it.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "Captured email never becomes a Salesforce record, so standard reports"
+  },
+  {
+   "claim": "EAC suits broad, low-effort visibility into rep engagement.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "broad, low-effort visibility into rep engagement on the activity timeline"
+  },
+  {
+   "claim": "When every email must be a reportable record, rely on rep logging with Enhanced Email.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "rely on rep logging through the Gmail or Outlook integration with Enhanced Email instead"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/einstein-activity-capture.md",
+   "id": "kt:einstein-activity-capture",
+   "title": "Einstein Activity Capture",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "b42c8cb945bb63af89e3699512658cfe9ad56980"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

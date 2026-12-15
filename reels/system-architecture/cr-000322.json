@@ -1,0 +1,163 @@
+{
+ "id": "cr-000322",
+ "title": "The alert emails that never send tomorrow",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Workflow emails past the daily allocation are dropped, not sent tomorrow, so I give critical alerts their own retry or logging path.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "myth": "Alert emails over the daily allocation are queued and sent the next day.",
+ "beats": [
+  {
+   "say": "Penny wants an email alert on every order update. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex shrugs: if we run over, the rest send tomorrow.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 45,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: SENDS LATER",
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus whistles. A thousand alerts per standard user license a day, and leftovers are dropped.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "sign": "FACT:1,000/LICENSE",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada's answer: critical alerts get their own log or retry.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 38,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The email alert allocation is 1,000 emails per standard user license.",
+   "source": "articles/platform-architecture/email-limits.md",
+   "evidence": "The email alert allocation is 1,000 emails per standard user license"
+  },
+  {
+   "claim": "When the allocation runs out, queued alert emails are dropped, not retried later.",
+   "source": "articles/platform-architecture/email-limits.md",
+   "evidence": "queued alert emails for that day are dropped rather than retried later"
+  },
+  {
+   "claim": "Failed notifications need their own retry or logging path.",
+   "source": "articles/platform-architecture/email-limits.md",
+   "evidence": "failed notifications need their own retry or logging path"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/email-limits.md",
+   "id": "kt:email-limits",
+   "title": "Email Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "ca1a5ce00160368d75bc4696634039e8e6d1822b"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "cr-000333",
+ "title": "A recommendation engine for one renew button",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "Next Best Action when many offers compete and rules or a score decide; a quick action for a single step that's always relevant.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants one renew button on every account. Dex proposes a recommendation engine.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus counts: every page load spends a request. Five thousand a month are free.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 48,
+     "y": 32,
+     "anim": "spin"
+    }
+   ],
+   "sign": "5,000 / MONTH",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: many offers fighting for one space? Next Best Action.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 54,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NBA VS BUTTON",
+   "sfx": "zap"
+  },
+  {
+   "say": "One step that's always relevant? A quick action.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 46,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "NBA fits when many possible actions compete for limited screen space.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "when many possible actions compete for limited screen space"
+  },
+  {
+   "claim": "For a single, always-relevant step a quick action is simpler.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "For a single, always-relevant step, a quick action or a screen flow"
+  },
+  {
+   "claim": "The NBA component spends a request on every page load.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "the NBA component spends a request on every page load"
+  },
+  {
+   "claim": "Each org gets 5,000 strategy requests a month at no charge.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "Each org gets 5,000 strategy requests a month at no charge"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/einstein-next-best-action.md",
+   "id": "kt:einstein-next-best-action",
+   "title": "Einstein Next Best Action",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "20a66bb41053aa5d3c74eedd1b6f1a1edcc96cd2"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

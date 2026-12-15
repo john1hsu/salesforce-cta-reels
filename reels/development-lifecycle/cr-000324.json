@@ -1,0 +1,154 @@
+{
+ "id": "cr-000324",
+ "title": "Why the button does not shout to the whole page",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I leave bubbles and composed false, because a composed event's name becomes API for every ancestor and can collide.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Dex's web component must tell its parent it was clicked.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: why not bubble and compose the event, so everyone hears it?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUBBLE + COMPOSE?",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: because its name becomes API for every ancestor, and names can collide.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "So both defaults stay off, and only listeners on that component hear it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 52,
+     "flip": true,
+     "anim": "float",
+     "emote": "zzz"
+    }
+   ],
+   "sign": "DEFAULT: FALSE",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Both bubbles and composed default to false.",
+   "source": "articles/development/lwc-events-and-communication.md",
+   "evidence": "Both bubbles and composed default to false"
+  },
+  {
+   "claim": "A bubbling, composed event's name becomes API for every ancestor and can collide.",
+   "source": "articles/development/lwc-events-and-communication.md",
+   "evidence": "The event name then becomes API for every ancestor and can collide"
+  },
+  {
+   "claim": "With the defaults, only listeners on the dispatching component's host element see the event.",
+   "source": "articles/development/lwc-events-and-communication.md",
+   "evidence": "only listeners on the dispatching component's host element see the event"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/lwc-events-and-communication.md",
+   "id": "kt:lwc-events-and-communication",
+   "title": "LWC Events and Communication",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "98fd4c8a111e08fd01142ebc096a51201210b040"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

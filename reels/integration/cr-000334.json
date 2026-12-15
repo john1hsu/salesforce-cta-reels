@@ -1,0 +1,161 @@
+{
+ "id": "cr-000334",
+ "title": "The slow subscriber on the busiest day",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Pub/Sub API is pull-based: my client says how many events it can take, up to 100, so a spike can't flood a slow consumer.",
+ "backdrop": "server-room",
+ "cast": [
+  "archie",
+  "bolt",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie streams order events to one small warehouse service.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno: it's sale day. What stops that subscriber from drowning?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: Pub Sub API is pull based. The client says how many events it can handle.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PULL, NOT PUSH",
+   "sfx": "zap"
+  },
+  {
+   "say": "A hundred at most per request. Finish those, then ask for more.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MAX 100",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The client states how many events it can handle in each fetch request.",
+   "source": "articles/integration/pub-sub-api.md",
+   "evidence": "stating how many events it can handle"
+  },
+  {
+   "claim": "Flow control keeps a slow consumer from being flooded in a publishing spike.",
+   "source": "articles/integration/pub-sub-api.md",
+   "evidence": "This flow control keeps a slow consumer from being flooded during a publishing spike"
+  },
+  {
+   "claim": "A subscribe call can request at most 100 events.",
+   "source": "articles/integration/pub-sub-api.md",
+   "evidence": "can request at most 100 events in total across its fetch requests"
+  },
+  {
+   "claim": "After receiving the requested events, the client asks for more.",
+   "source": "articles/integration/pub-sub-api.md",
+   "evidence": "The client then asks for more"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/pub-sub-api.md",
+   "id": "kt:pub-sub-api",
+   "title": "Pub/Sub API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "95f34ed5d5cea0802997f9f7dc1f447a68cf8a82"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

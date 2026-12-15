@@ -144,11 +144,12 @@
    "title": "Standard Objects",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "430d3f4ae4b78b1962a23167de44c4109a2a499e"
+   "blob": "089572b7f66a7200ee9ec6453ed20f3ddcb24f96"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-15"
 }

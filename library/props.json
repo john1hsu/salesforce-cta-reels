@@ -757,6 +757,74 @@
     "kwwwwwwwk",
     "kkkkkkkkk"
    ]
+  },
+  {
+   "id": "megaphone",
+   "description": "Megaphone, for announcements and stakeholder messages",
+   "palette": {
+    "k": "#1a1c2c",
+    "r": "#e23b3b",
+    "w": "#f4f4f4",
+    "d": "#8c1f2b"
+   },
+   "rows": [
+    "..........kk..",
+    "........kkrk..",
+    "......kkrrrk.k",
+    "..kkkkrrrrrk..",
+    ".kwwkrrrrrrkkk",
+    ".kwwkrrrrrrk..",
+    ".kwwkrrrrrrkkk",
+    "..kkkdddddrk..",
+    "..kwk.kkddrk.k",
+    "..kwwk..kkrk..",
+    "...kkk....kk.."
+   ]
+  },
+  {
+   "id": "mask",
+   "description": "Masquerade mask, for concealed or masked data",
+   "palette": {
+    "k": "#1a1c2c",
+    "p": "#8a4fc7",
+    "l": "#c39be8",
+    "g": "#f6c945"
+   },
+   "rows": [
+    ".kk..........kk.",
+    "kpgk...kk...kgpk",
+    "kppgkkkggkkkgppk",
+    "klpppppppppppppk",
+    "klpkkkkppkkkkppk",
+    "kppk..kppk..kppk",
+    "kpppkkkppkkkpppk",
+    ".kpppppkkpppppk.",
+    "..kkpppkkpppkk..",
+    "....kkk..kkk...."
+   ]
+  },
+  {
+   "id": "puzzle",
+   "description": "Puzzle piece, for composition and parts that must fit together",
+   "palette": {
+    "k": "#1a1c2c",
+    "b": "#3e9e5f",
+    "l": "#8fe0a8"
+   },
+   "rows": [
+    "....kkkk......",
+    "...kllbbk.....",
+    "...klbbbk.....",
+    "kkkkbbbbkkkk..",
+    "klllbbbbbbbk..",
+    "klbbbbbbbbbkkk",
+    "klbbbbbbbbbbbk",
+    "kbbbbbbbbbbbbk",
+    "kbbbbbbbbbbkkk",
+    "kbbbbbbbbbbk..",
+    "kbbbkkkkbbbk..",
+    "kkkkk..kkkkk.."
+   ]
   }
  ]
 }

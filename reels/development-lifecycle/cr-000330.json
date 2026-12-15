@@ -1,0 +1,168 @@
+{
+ "id": "cr-000330",
+ "title": "Pour in markup or pass in data",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Slots when the consumer supplies the markup; for complex cases I pass data and loop, so no parent manages a slotted lifecycle.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants one card component for every team. Each wants different insides.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 52,
+     "y": 35,
+     "anim": "bob",
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Slots let each parent pour in its own markup. Dex pours generously.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 68,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 48,
+     "y": 35,
+     "anim": "shake"
+    },
+    {
+     "id": "puzzle",
+     "x": 48
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "The cost: that parent now babysits the lifecycle of everything it slotted.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 65,
+     "flip": true,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 25,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "puzzle",
+     "x": 45,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "puzzle",
+     "x": 82,
+     "y": 32,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: for complex cases, pass data instead, and loop over it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 54,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SLOTS VS DATA",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Slots suit layouts where the consumer should supply the markup.",
+   "source": "articles/development/lwc-slots-and-composition.md",
+   "evidence": "Slots suit layouts where the consumer should supply the markup"
+  },
+  {
+   "claim": "The cost of slots is that the parent must manage the lifecycle of slotted content.",
+   "source": "articles/development/lwc-slots-and-composition.md",
+   "evidence": "the parent must manage the lifecycle of whatever is slotted"
+  },
+  {
+   "claim": "For complex cases Salesforce recommends the data-driven approach.",
+   "source": "articles/development/lwc-slots-and-composition.md",
+   "evidence": "For complex cases, Salesforce recommends the data-driven approach"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/lwc-slots-and-composition.md",
+   "id": "kt:lwc-slots-and-composition",
+   "title": "LWC Slots and Composition",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "9a6a9ecfaa222d74227cc94811ab5485e4cb8cd9"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "cr-000328",
+ "title": "The box shipped for an order that rolled back",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Publish After Commit when subscribers read the saved records; it costs DML, but Publish Immediately isn't rolled back on failure.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex publishes an order event, and the warehouse bot starts packing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then the transaction fails. No order, but Bolt already taped the box.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "idle",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "none",
+     "scale": 4
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Publish immediately goes out regardless. After commit waits for the save to succeed.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NOW VS COMMIT",
+   "sfx": "zap"
+  },
+  {
+   "say": "The cost? Each after-commit publish counts against your DML statements.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Publish Immediately messages are not rolled back when the transaction fails.",
+   "source": "articles/integration/platform-events.md",
+   "evidence": "Publish Immediately messages are not rolled back when the transaction fails"
+  },
+  {
+   "claim": "Publish After Commit sends only if the transaction commits, which suits subscribers that read the committed records.",
+   "source": "articles/integration/platform-events.md",
+   "evidence": "only if the transaction commits, which suits subscribers that need to read the committed"
+  },
+  {
+   "claim": "Publish After Commit calls count against the DML statement limit.",
+   "source": "articles/integration/platform-events.md",
+   "evidence": "Publish After Commit calls count against the DML statement limit"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/platform-events.md",
+   "id": "kt:platform-events",
+   "title": "Platform Events",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ac5bbdc0dbc120326b85375a890e296b35a9f82c"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

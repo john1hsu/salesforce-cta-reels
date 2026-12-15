@@ -147,11 +147,12 @@
    "title": "Guest User Record Access",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "6df48e10d40be0c80a56790be187c324fdfd80e8"
+   "blob": "b7bcb1c095555e8183fe9a979ed710261fbcfc94"
   }
  ],
- "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
  "verified_release": "Winter '27",
  "created": "2026-12-11",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-15"
 }

@@ -1,0 +1,169 @@
+{
+ "id": "cr-000336",
+ "title": "Three flawless parts that never met",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Sound components can still feel fragmented together, so I tested the whole design against each Well-Architected pillar.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's parts are flawless. Sharing, perfect. Integration, perfect. Data, perfect.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "juno",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "puzzle",
+     "x": 60,
+     "y": 42,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Side by side, they look like three strangers sharing a taxi.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 42,
+     "y": 35,
+     "anim": "shake"
+    },
+    {
+     "id": "gear",
+     "x": 54,
+     "y": 35,
+     "anim": "shake"
+    },
+    {
+     "id": "cactus",
+     "x": 66,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: GREAT PARTS",
+   "fx": "shake",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Archie's fix: stop polishing pieces, and test the design against every Well-Architected pillar.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54
+    }
+   ],
+   "sign": "FIX: WHOLE DESIGN",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Sound alone is not the same as sound together.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 52,
+     "y": 35,
+     "anim": "pulse",
+     "scale": 5
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce warns CTA candidates about solutions where each component is sound but the whole feels fragmented.",
+   "source": "articles/architecture-practice/salesforce-architecture-center.md",
+   "evidence": "each component is sound on its own but the whole feels fragmented"
+  },
+  {
+   "claim": "CTA candidates are advised to test a design against each Well-Architected pillar.",
+   "source": "articles/architecture-practice/salesforce-architecture-center.md",
+   "evidence": "test a design against each Well-Architected pillar"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-architecture-center.md",
+   "id": "kt:salesforce-architecture-center",
+   "title": "Salesforce Architecture Center",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "82d86b712a23ec1dda5cbb05962234e1d985545c"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

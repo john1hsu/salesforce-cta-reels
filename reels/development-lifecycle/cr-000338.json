@@ -1,0 +1,155 @@
+{
+ "id": "cr-000338",
+ "title": "Cold trials hide from the monthly summary",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "Package usage logs for trials and sandboxes, within 45 days; monthly summaries for production trends, downloadable for 10 years.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny sells a packaged app, and asks which trials are going cold.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52
+    }
+   ],
+   "fx": "snow",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex opens the monthly summary. No trials in there. It's production only.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 68,
+     "flip": true,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "anim": "shake"
+    }
+   ],
+   "sign": "PRODUCTION ONLY",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: daily usage logs do cover trials, but only download for forty-five days.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "45 DAYS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Summaries stay for ten years, so save them for long trends.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LOGS VS SUMMARY",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Presales questions about trials need logs or snapshots instead of summaries.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "presales questions about trials need logs or snapshots instead"
+  },
+  {
+   "claim": "Monthly summaries cover production only and are downloadable for 10 years.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "rolled up by calendar month | Production only | Monthly | 10 years"
+  },
+  {
+   "claim": "Usage logs cover production, sandbox and trial orgs and are downloadable for 45 days.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "Production, sandbox, trial (not scratch) | Daily | 45 days"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "id": "kt:agentexchange-app-analytics",
+   "title": "AgentExchange App Analytics",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "4ff2a1bc9d1e3014ef5557cd81136fc9c5f9ca32"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

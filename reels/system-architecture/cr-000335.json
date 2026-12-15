@@ -1,0 +1,162 @@
+{
+ "id": "cr-000335",
+ "title": "Why fund a move off a screen that still works",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Classic is supported but frozen, so I'd migrate on our own schedule and cut over once switch-backs reach zero.",
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "penny",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's roadmap moves everyone off Salesforce Classic.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: it's supported, with no announced end date. Why spend the money?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: it's frozen. New capability lands in Lightning, so every release widens the gap.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    },
+    {
+     "id": "cactus",
+     "x": 64
+    }
+   ],
+   "sign": "SUPPORTED, FROZEN",
+   "fx": "snow",
+   "sfx": "zap"
+  },
+  {
+   "say": "We track who switches back, and cut over when that hits zero.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SWITCH-BACKS: 0",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce has not announced an end-of-life date for Classic.",
+   "source": "articles/platform-architecture/salesforce-classic.md",
+   "evidence": "it has not announced an end-of-life date"
+  },
+  {
+   "claim": "Classic is supported but frozen; new capability lands in Lightning Experience.",
+   "source": "articles/platform-architecture/salesforce-classic.md",
+   "evidence": "supported but frozen interface: every new capability lands in Lightning Experience"
+  },
+  {
+   "claim": "Every release widens the feature gap for Classic users.",
+   "source": "articles/platform-architecture/salesforce-classic.md",
+   "evidence": "every release widens the gap in features available to Classic users"
+  },
+  {
+   "claim": "Watch switch-back metrics until they reach zero before cutting Classic off.",
+   "source": "articles/platform-architecture/salesforce-classic.md",
+   "evidence": "then watch switch-back metrics until they reach zero"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/salesforce-classic.md",
+   "id": "kt:salesforce-classic",
+   "title": "Salesforce Classic",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "c59c9aa5a46c84fb41c8c3aabd65b75f84718ed9"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

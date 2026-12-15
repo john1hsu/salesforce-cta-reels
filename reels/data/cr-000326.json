@@ -1,0 +1,172 @@
+{
+ "id": "cr-000326",
+ "title": "The welcome journey that welcomes twice",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "For journeys fed by rapid Data 360 segments I'd set No re-entry, because a publish can overwrite the whole data extension.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "gus",
+  "bolt",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex feeds a rapid Data 360 segment into a welcome journey. New records only, he says.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 55,
+     "y": 25,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: NEW ONLY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But a rapid publish can overwrite the whole data extension, not just add rows.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "!"
+    },
+    {
+     "id": "gus",
+     "x": 74,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Bolt cheerfully welcomes Penny. Again. And again.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 58,
+     "y": 22,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie's fix: set the journey to no re-entry.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 54
+    },
+    {
+     "id": "stop",
+     "x": 54,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: NO RE-ENTRY",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A rapid-publish segment can cause a full overwrite even when the journey evaluates new records only.",
+   "source": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "evidence": "segment can also cause a full overwrite even when the journey evaluates new records"
+  },
+  {
+   "claim": "Activating an existing segment overwrites the whole data extension.",
+   "source": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "evidence": "overwrites the whole data extension and replaces every row"
+  },
+  {
+   "claim": "Trailhead recommends the No re-entry setting for such journeys.",
+   "source": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "evidence": "recommends the No re-entry setting for such journeys"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "id": "kt:data-360-marketing-cloud-engagement-connector",
+   "title": "Data 360 Marketing Cloud Engagement Connector",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "5bff17844c51d1ea13d2290a6936270fde30a866"
+  }
+ ],
+ "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}
