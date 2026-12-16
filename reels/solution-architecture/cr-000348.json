@@ -1,0 +1,172 @@
+{
+ "id": "cr-000348",
+ "title": "Three flows, one email, one more request",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "An email alert when several automations reuse one message; the flow's Send Email action when recipients are set at run time.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the same email from three different flows. By Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 74,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada builds one email alert. Template and recipients live there, reused by all three.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 54,
+     "y": 38,
+     "anim": "pulse",
+     "scale": 4
+    }
+   ],
+   "sign": "ONE ALERT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Now Penny wants recipients computed on each run. An alert can't do that.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 38,
+     "anim": "shake",
+     "scale": 4
+    },
+    {
+     "id": "gear",
+     "x": 62,
+     "y": 44,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: use the Send Email action. Reuse, or run-time control.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ALERT VS ACTION",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An email alert suits a notification reused across several automations.",
+   "evidence": "when the same notification is reused across several automations",
+   "source": "articles/automation/email-alerts.md"
+  },
+  {
+   "claim": "The template and recipients live in the alert, so a flow can't change them per run.",
+   "evidence": "Because the template and recipients live in the alert, a flow can't change them",
+   "source": "articles/automation/email-alerts.md"
+  },
+  {
+   "claim": "The flow Send Email action takes subject, body and recipients at run time.",
+   "evidence": "takes subject, body and recipients as inputs at run time",
+   "source": "articles/automation/email-alerts.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/email-alerts.md",
+   "id": "kt:email-alerts",
+   "title": "Email Alerts",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "3df51263b67c2f06b1745d15ee853ecfa3f767a2"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

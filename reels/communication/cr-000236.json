@@ -148,11 +148,12 @@
    "title": "Total Cost of Ownership",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "7c5a3b47efe89bc8ab2c67d5ecc9590dba8f7ce3"
+   "blob": "00ac319c4f7b43f71200c0ebc392755e043661ad"
   }
  ],
- "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-16"
 }

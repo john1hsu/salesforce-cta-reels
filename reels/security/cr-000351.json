@@ -1,0 +1,202 @@
+{
+ "id": "cr-000351",
+ "title": "Single sign-on, so who checks the second factor",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "Our identity provider performs MFA and passes a claim proving it, with a phishing-resistant method for privileged users.",
+ "backdrop": "ballroom",
+ "cast": [
+  "archie",
+  "penny",
+  "juno",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Everyone in Archie's design logs in through single sign-on.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 54
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: then who actually performs the multi-factor check?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 48
+    },
+    {
+     "id": "lock",
+     "x": 60,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: our identity provider. It passes a signal, so Salesforce doesn't prompt twice.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 36,
+     "anim": "fly-right"
+    },
+    {
+     "id": "cloud",
+     "x": 62,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "IDP DOES MFA",
+   "sfx": "powerup"
+  },
+  {
+   "say": "For administrators, the claim must show a phishing-resistant method, like a security key.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 46,
+     "y": 38,
+     "anim": "pulse",
+     "scale": 4
+    },
+    {
+     "id": "shield",
+     "x": 58,
+     "y": 38
+    }
+   ],
+   "sign": "ADMINS: FIDO2",
+   "sfx": "zap"
+  },
+  {
+   "say": "Juno writes: who, how, and proof.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 38,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With SSO, MFA must happen either at the identity provider or with Salesforce's own MFA.",
+   "evidence": "either at the identity provider or with Salesforce's own free MFA",
+   "source": "articles/identity/multi-factor-authentication.md"
+  },
+  {
+   "claim": "When IdP signals show MFA already occurred, users are not prompted again.",
+   "evidence": "when they show MFA already occurred, users are not prompted again",
+   "source": "articles/identity/multi-factor-authentication.md"
+  },
+  {
+   "claim": "For privileged users the IdP must pass a claim showing a phishing-resistant FIDO2 method was used.",
+   "evidence": "the IdP must pass a claim showing a phishing-resistant (FIDO2) method was used",
+   "source": "articles/identity/multi-factor-authentication.md"
+  },
+  {
+   "claim": "FIDO-based security keys and built-in authenticators are the phishing-resistant methods.",
+   "evidence": "Salesforce points admins to the last two (FIDO-based keys and built-in authenticators)",
+   "source": "articles/identity/multi-factor-authentication.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/multi-factor-authentication.md",
+   "id": "kt:multi-factor-authentication",
+   "title": "Multi-Factor Authentication",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "dc5ebb0d4a7e24c1203fea807f6cffa3f5e5abb1"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

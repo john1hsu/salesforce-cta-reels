@@ -1,0 +1,173 @@
+{
+ "id": "cr-000346",
+ "title": "Two accounts, one capital letter apart",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Outside Salesforce I match on 18-character IDs, because 15-character IDs can differ only by case and some tools ignore it.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex matches record IDs from a report in a spreadsheet.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 54
+    },
+    {
+     "id": "chart",
+     "x": 74
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Two accounts become one. Their fifteen-character IDs differ only by a capital letter.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 48,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 58,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: 15 CHARS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: the eighteen-character form, which stays distinct when a tool ignores case.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 60,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: 18 CHARS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "For reports, one formula field converts it. Dex quietly deletes his Apex.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 42,
+     "y": 60
+    },
+    {
+     "id": "recycle-bin",
+     "x": 58
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Reports show the 15-character form.",
+   "evidence": "Reports, which read the database directly",
+   "source": "articles/data-model/record-id-formats.md"
+  },
+  {
+   "claim": "Two 15-character IDs can differ only by case, so don't match on them in spreadsheets.",
+   "evidence": "Case-sensitive: two IDs can differ only by case",
+   "source": "articles/data-model/record-id-formats.md"
+  },
+  {
+   "claim": "18-character IDs remain distinct if a tool ignores case.",
+   "evidence": "Case-safe: still distinct if a tool ignores case",
+   "source": "articles/data-model/record-id-formats.md"
+  },
+  {
+   "claim": "A CASESAFEID formula field can be added to reports that would show 15 characters.",
+   "evidence": "the field can be added to reports that would otherwise show 15 characters",
+   "source": "articles/data-model/record-id-formats.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/record-id-formats.md",
+   "id": "kt:record-id-formats",
+   "title": "Record ID Formats",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "3b64b9c202f9fe04a26f4ff11931d86f5e4e60ac"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

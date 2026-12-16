@@ -143,11 +143,12 @@
    "title": "Requirements Gathering",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "a28879490db2d88f06365942ec5b21b2c34f4c21"
+   "blob": "6e3475d75d891c87a245ffc6c32a2262225d1bb7"
   }
  ],
- "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-16"
 }

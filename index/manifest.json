@@ -1,4 +1,4 @@
-{"count":338,"reels":[
+{"count":352,"reels":[
 {"id":"cr-000006","file":"communication/cr-000006.json","style":"trap","topics":["communication"],"cast":["archie","juno"]},
 {"id":"cr-000014","file":"communication/cr-000014.json","style":"trap","topics":["communication"],"cast":["dex","penny","archie"]},
 {"id":"cr-000026","file":"communication/cr-000026.json","style":"defend","topics":["communication"],"cast":["archie","juno"]},
@@ -47,6 +47,8 @@
 {"id":"cr-000321","file":"communication/cr-000321.json","style":"trap","topics":["communication"],"cast":["penny","ada","archie","bolt"]},
 {"id":"cr-000325","file":"communication/cr-000325.json","style":"defend","topics":["communication"],"cast":["penny","archie","juno"]},
 {"id":"cr-000336","file":"communication/cr-000336.json","style":"trap","topics":["communication"],"cast":["archie","juno"]},
+{"id":"cr-000344","file":"communication/cr-000344.json","style":"defend","topics":["communication"],"cast":["archie","juno"]},
+{"id":"cr-000350","file":"communication/cr-000350.json","style":"defend","topics":["communication"],"cast":["archie","juno"]},
 {"id":"cr-000002","file":"data/cr-000002.json","style":"fact","topics":["data"],"cast":["dex","gus","ada"]},
 {"id":"cr-000012","file":"data/cr-000012.json","style":"tradeoff","topics":["data"],"cast":["penny","archie","ada"]},
 {"id":"cr-000018","file":"data/cr-000018.json","style":"tradeoff","topics":["data"],"cast":["bolt","ada","dex"]},
@@ -95,6 +97,8 @@
 {"id":"cr-000318","file":"data/cr-000318.json","style":"tradeoff","topics":["data"],"cast":["penny","archie","gus"]},
 {"id":"cr-000326","file":"data/cr-000326.json","style":"trap","topics":["data"],"cast":["dex","gus","bolt","penny","archie"]},
 {"id":"cr-000332","file":"data/cr-000332.json","style":"trap","topics":["data"],"cast":["dex","gus","archie"]},
+{"id":"cr-000339","file":"data/cr-000339.json","style":"trap","topics":["data"],"cast":["dex","gus","archie"]},
+{"id":"cr-000346","file":"data/cr-000346.json","style":"trap","topics":["data"],"cast":["dex","penny","archie","ada"]},
 {"id":"cr-000004","file":"development-lifecycle/cr-000004.json","style":"tradeoff","topics":["development-lifecycle"],"cast":["dex","archie","ada"]},
 {"id":"cr-000009","file":"development-lifecycle/cr-000009.json","style":"defend","topics":["development-lifecycle"],"cast":["archie","juno"]},
 {"id":"cr-000016","file":"development-lifecycle/cr-000016.json","style":"defend","topics":["development-lifecycle"],"cast":["archie","juno","dex"]},
@@ -144,6 +148,8 @@
 {"id":"cr-000324","file":"development-lifecycle/cr-000324.json","style":"defend","topics":["development-lifecycle"],"cast":["dex","archie","juno"]},
 {"id":"cr-000330","file":"development-lifecycle/cr-000330.json","style":"tradeoff","topics":["development-lifecycle"],"cast":["penny","dex","archie"]},
 {"id":"cr-000338","file":"development-lifecycle/cr-000338.json","style":"tradeoff","topics":["development-lifecycle"],"cast":["penny","dex","archie"]},
+{"id":"cr-000341","file":"development-lifecycle/cr-000341.json","style":"defend","topics":["development-lifecycle"],"cast":["archie","juno"]},
+{"id":"cr-000352","file":"development-lifecycle/cr-000352.json","style":"tradeoff","topics":["development-lifecycle"],"cast":["dex","gus","archie"]},
 {"id":"cr-000001","file":"integration/cr-000001.json","style":"tradeoff","topics":["integration"],"cast":["penny","archie","bolt","dex"]},
 {"id":"cr-000010","file":"integration/cr-000010.json","style":"trap","topics":["integration"],"cast":["dex","archie","ada"]},
 {"id":"cr-000015","file":"integration/cr-000015.json","style":"tradeoff","topics":["integration"],"cast":["dex","archie","gus","ada"]},
@@ -192,6 +198,8 @@
 {"id":"cr-000320","file":"integration/cr-000320.json","style":"trap","topics":["integration"],"cast":["dex","gus","archie"]},
 {"id":"cr-000328","file":"integration/cr-000328.json","style":"tradeoff","topics":["integration"],"cast":["dex","bolt","archie","gus"]},
 {"id":"cr-000334","file":"integration/cr-000334.json","style":"defend","topics":["integration"],"cast":["archie","bolt","juno"]},
+{"id":"cr-000343","file":"integration/cr-000343.json","style":"tradeoff","topics":["integration"],"cast":["penny","dex","archie","gus"]},
+{"id":"cr-000349","file":"integration/cr-000349.json","style":"trap","topics":["integration"],"cast":["dex","bolt","archie"]},
 {"id":"cr-000003","file":"security/cr-000003.json","style":"myth","topics":["security"],"cast":["penny","ada"]},
 {"id":"cr-000013","file":"security/cr-000013.json","style":"myth","topics":["security"],"cast":["dex","archie"]},
 {"id":"cr-000019","file":"security/cr-000019.json","style":"defend","topics":["security"],"cast":["archie","juno","dex"]},
@@ -241,6 +249,8 @@
 {"id":"cr-000323","file":"security/cr-000323.json","style":"trap","topics":["security"],"cast":["penny","ada","dex","archie"]},
 {"id":"cr-000331","file":"security/cr-000331.json","style":"trap","topics":["security"],"cast":["penny","ada","dex","bolt","archie"]},
 {"id":"cr-000337","file":"security/cr-000337.json","style":"trap","topics":["security"],"cast":["dex","penny","archie","ada"]},
+{"id":"cr-000345","file":"security/cr-000345.json","style":"defend","topics":["security"],"cast":["archie","bolt","juno"]},
+{"id":"cr-000351","file":"security/cr-000351.json","style":"defend","topics":["security"],"cast":["archie","penny","juno","ada"]},
 {"id":"cr-000005","file":"solution-architecture/cr-000005.json","style":"fact","topics":["solution-architecture"],"cast":["penny","dex","ada","gus"]},
 {"id":"cr-000008","file":"solution-architecture/cr-000008.json","style":"trap","topics":["solution-architecture"],"cast":["penny","archie","bolt","ada"]},
 {"id":"cr-000017","file":"solution-architecture/cr-000017.json","style":"trap","topics":["solution-architecture"],"cast":["dex","ada"]},
@@ -289,6 +299,8 @@
 {"id":"cr-000319","file":"solution-architecture/cr-000319.json","style":"tradeoff","topics":["solution-architecture"],"cast":["penny","archie","dex"]},
 {"id":"cr-000327","file":"solution-architecture/cr-000327.json","style":"tradeoff","topics":["solution-architecture"],"cast":["penny","ada","archie"]},
 {"id":"cr-000333","file":"solution-architecture/cr-000333.json","style":"tradeoff","topics":["solution-architecture"],"cast":["penny","dex","gus","archie","ada"]},
+{"id":"cr-000342","file":"solution-architecture/cr-000342.json","style":"trap","topics":["solution-architecture"],"cast":["penny","dex","archie"]},
+{"id":"cr-000348","file":"solution-architecture/cr-000348.json","style":"tradeoff","topics":["solution-architecture"],"cast":["penny","ada","archie"]},
 {"id":"cr-000007","file":"system-architecture/cr-000007.json","style":"defend","topics":["system-architecture"],"cast":["archie","juno"]},
 {"id":"cr-000011","file":"system-architecture/cr-000011.json","style":"tradeoff","topics":["system-architecture"],"cast":["penny","archie","ada","dex"]},
 {"id":"cr-000020","file":"system-architecture/cr-000020.json","style":"fact","topics":["system-architecture"],"cast":["gus","archie","dex","penny"]},
@@ -336,5 +348,7 @@
 {"id":"cr-000314","file":"system-architecture/cr-000314.json","style":"defend","topics":["system-architecture"],"cast":["archie","juno"]},
 {"id":"cr-000322","file":"system-architecture/cr-000322.json","style":"myth","topics":["system-architecture"],"cast":["penny","dex","gus","ada"]},
 {"id":"cr-000329","file":"system-architecture/cr-000329.json","style":"defend","topics":["system-architecture"],"cast":["archie","ada","juno"]},
-{"id":"cr-000335","file":"system-architecture/cr-000335.json","style":"defend","topics":["system-architecture"],"cast":["archie","penny","juno"]}
+{"id":"cr-000335","file":"system-architecture/cr-000335.json","style":"defend","topics":["system-architecture"],"cast":["archie","penny","juno"]},
+{"id":"cr-000340","file":"system-architecture/cr-000340.json","style":"trap","topics":["system-architecture"],"cast":["dex","gus","archie"]},
+{"id":"cr-000347","file":"system-architecture/cr-000347.json","style":"trap","topics":["system-architecture"],"cast":["dex","gus","archie"]}
 ]}

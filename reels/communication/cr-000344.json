@@ -1,0 +1,161 @@
+{
+ "id": "cr-000344",
+ "title": "Nice arrows, but which call goes first",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "This is Level 2: integration points and data flow. The sequence is on my Level 3 diagram, so each picture carries one message.",
+ "backdrop": "stage",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's diagram shows the integration points, and which way the data flows.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54
+    },
+    {
+     "id": "server",
+     "x": 74
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: nice arrows. Which call happens first?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: not on this one. It's level two. Sequence belongs on level three.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 42,
+     "anim": "bob"
+    }
+   ],
+   "sign": "L2 FLOW, L3 STEPS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "He flips the whiteboard. Numbered steps. One message per picture, and no magnifier needed.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "anim": "spin"
+    },
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 60,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ONE MESSAGE EACH",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Level 2 shows integration points and general data flow direction, without time-based interactions.",
+   "evidence": "adding integration points and the general direction of data flow but no time-based interactions",
+   "source": "articles/architecture-practice/salesforce-diagrams.md"
+  },
+  {
+   "claim": "Time-based sequencing belongs in Level 3, not Level 2.",
+   "evidence": "keep time-based sequencing out of Level 2 and save it for Level 3",
+   "source": "articles/architecture-practice/salesforce-diagrams.md"
+  },
+  {
+   "claim": "Each diagram should convey one message.",
+   "evidence": "to convey one message each, and to stick to the critical information",
+   "source": "articles/architecture-practice/salesforce-diagrams.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-diagrams.md",
+   "id": "kt:salesforce-diagrams",
+   "title": "Salesforce Diagrams",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f727f6c245799a33884097bb6e4f74185911d257"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

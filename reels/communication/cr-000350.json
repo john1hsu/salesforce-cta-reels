@@ -1,0 +1,195 @@
+{
+ "id": "cr-000350",
+ "title": "Did you copy the homework",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I started from a solution kit as a vetted baseline, layered our requirements on top, and rechecked its limits against current docs.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's cross-cloud design starts from a Salesforce solution kit.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52
+    },
+    {
+     "id": "cloud",
+     "x": 64,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: so you copied the homework?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 38
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: I took a vetted baseline, then layered our custom requirements on top.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "puzzle",
+     "x": 50,
+     "y": 44,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BASELINE + OURS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "I also rechecked its product names and limits. The first kits date from twenty nineteen.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 46,
+     "y": 36
+    },
+    {
+     "id": "magnifier",
+     "x": 58,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sign": "KITS SINCE 2019",
+   "sfx": "zap"
+  },
+  {
+   "say": "Juno writes: homework, with sources.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 38,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Kit guidance is vetted by Salesforce experts, so a team starts from an approved pattern.",
+   "evidence": "vetted with its own experts, so a team can start from an approved pattern",
+   "source": "articles/architecture-practice/salesforce-solution-kits.md"
+  },
+  {
+   "claim": "Custom requirements can be layered on top of the kit's baseline.",
+   "evidence": "Custom requirements can be layered on top of the kit's baseline",
+   "source": "articles/architecture-practice/salesforce-solution-kits.md"
+  },
+  {
+   "claim": "The original kits date from 2019 and products have been renamed since.",
+   "evidence": "The original kits date from 2019, and products have been renamed since then",
+   "source": "articles/architecture-practice/salesforce-solution-kits.md"
+  },
+  {
+   "claim": "Confirm any limit a kit lists against current release documentation.",
+   "evidence": "confirm any limit a kit lists against the current release documentation",
+   "source": "articles/architecture-practice/salesforce-solution-kits.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-solution-kits.md",
+   "id": "kt:salesforce-solution-kits",
+   "title": "Salesforce Solution Kits",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "d1f93e90016484d6c2439c25e2eea6e007c8a1ae"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

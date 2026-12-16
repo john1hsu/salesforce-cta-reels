@@ -1,0 +1,164 @@
+{
+ "id": "cr-000345",
+ "title": "A small key to a very big cupboard",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "The pipeline gets Modify Metadata, not Modify All Data, and I still guard it, because Apex it deploys runs in system context.",
+ "backdrop": "dungeon",
+ "cast": [
+  "archie",
+  "bolt",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's pipeline user gets Modify Metadata, not Modify All Data.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sign": "METADATA ONLY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: so it can never reach a customer record?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 52
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: not directly. But it can deploy Apex, and Apex runs in system context.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "sweat"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 44,
+     "y": 36
+    },
+    {
+     "id": "chest",
+     "x": 56,
+     "anim": "shake"
+    }
+   ],
+   "sign": "INDIRECT POWER",
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "So in production, it's for release roles and configuration integrations only. Small key, big cupboard.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 46,
+     "y": 38,
+     "anim": "pulse"
+    },
+    {
+     "id": "chest",
+     "x": 56
+    }
+   ],
+   "sign": "GUARD IT",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce advises choosing Modify Metadata when the user needs metadata but not data.",
+   "evidence": "it advises choosing Modify Metadata when the user needs metadata but not data",
+   "source": "articles/security-and-sharing/modify-metadata-permission.md"
+  },
+  {
+   "claim": "Apex runs in system context, so deploying Apex is indirect power over data.",
+   "evidence": "Apex runs in system context, so the ability to deploy Apex is indirect power",
+   "source": "articles/security-and-sharing/modify-metadata-permission.md"
+  },
+  {
+   "claim": "In production, limit it to release-management roles and configuration or security monitoring integrations.",
+   "evidence": "limiting it to release-management roles and to integrations that perform configuration management",
+   "source": "articles/security-and-sharing/modify-metadata-permission.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/modify-metadata-permission.md",
+   "id": "kt:modify-metadata-permission",
+   "title": "Modify Metadata Through Metadata API Functions",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "922ede8591fe624304f012bc3e5da8d16da68a6d"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

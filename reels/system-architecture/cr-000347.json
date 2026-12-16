@@ -1,0 +1,170 @@
+{
+ "id": "cr-000347",
+ "title": "The slow lane is not a second motorway",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Elastic limits are still beta and throttle the overflow, so I'd cut async waste first and keep them for temporary peaks.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex runs out of async Apex nightly. He ticks elastic limits, still beta, and naps.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 56
+    },
+    {
+     "id": "gear",
+     "x": 74,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: TICK AND NAP",
+   "fx": "dark",
+   "sfx": "blip"
+  },
+  {
+   "say": "The overflow gets throttled. New batch jobs crawl along, one at a time.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 82,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 18,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "snail",
+     "x": 50,
+     "anim": "fly-right",
+     "scale": 4
+    }
+   ],
+   "sign": "ONE AT A TIME",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie's fix: cut the waste first. Check entry criteria before enqueuing anything.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 52
+    },
+    {
+     "id": "recycle-bin",
+     "x": 64
+    }
+   ],
+   "sign": "FIX: CUT WASTE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Elastic suits a temporary peak, not a permanent shortage.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "snail",
+     "x": 52,
+     "anim": "bob"
+    },
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Elastic limits for asynchronous Apex are in beta as of Winter '27.",
+   "evidence": "The feature is in beta as of Winter '27",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  },
+  {
+   "claim": "Above the standard limit, new batch jobs run one active job at a time.",
+   "evidence": "New batch jobs run one active job at a time",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  },
+  {
+   "claim": "Cut waste first, for instance by checking entry criteria before enqueueing.",
+   "evidence": "They recommend cutting waste first: check entry criteria before enqueueing",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  },
+  {
+   "claim": "The feature fits temporary peaks better than a lasting capacity shortage.",
+   "evidence": "fits temporary peaks better than a lasting capacity shortage",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+   "id": "kt:elastic-limits-for-asynchronous-apex",
+   "title": "Elastic Limits for Asynchronous Apex",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7c2b3f6d32c81cdccb1f2a1bf1dcce6b24af0652"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

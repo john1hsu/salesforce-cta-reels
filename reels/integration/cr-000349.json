@@ -1,0 +1,160 @@
+{
+ "id": "cr-000349",
+ "title": "Always latest, until release night",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I pin an explicit API version in production, because behaviour is tied to the version we built and tested against.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex points a production integration at the latest API version alias. Always fresh, he says.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 34,
+     "anim": "bob"
+    },
+    {
+     "id": "server",
+     "x": 74
+    }
+   ],
+   "sign": "TRAP: LATEST",
+   "sfx": "coin"
+  },
+  {
+   "say": "Release night. Latest now means a version nobody here has tested.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 52,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: pin an explicit version, the one we built and tested against.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 38,
+     "anim": "pulse"
+    },
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 38
+    }
+   ],
+   "sign": "FIX: PIN IT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Move up on purpose, after testing. Fresh is for bread.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 38
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The latest alias resolves to the most recently released API version.",
+   "evidence": "alias resolves to the most recently released version",
+   "source": "articles/integration/rest-api.md"
+  },
+  {
+   "claim": "Pinning an explicit version is safer for production integrations.",
+   "evidence": "Pinning an explicit version is the safer habit for production integrations",
+   "source": "articles/integration/rest-api.md"
+  },
+  {
+   "claim": "Behaviour is tied to the version an integration was built and tested against.",
+   "evidence": "behaviour is tied to the version an integration was built and tested against",
+   "source": "articles/integration/rest-api.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/rest-api.md",
+   "id": "kt:rest-api",
+   "title": "REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "0754fb2c536af607663316c0c1f4143de2358654"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

@@ -1,0 +1,159 @@
+{
+ "id": "cr-000342",
+ "title": "The relationship graph that missed the field trip",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I'd use Actionable Relationship Center for desktop users with on-platform data: it doesn't support mobile or external objects.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's bankers love the relationship graph. Every person and company on one screen.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 58
+    },
+    {
+     "id": "puzzle",
+     "x": 58,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "So Dex promises it to the field team. On their phones.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 54,
+     "y": 36,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: ON PHONES",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: check the device before the design. This graph works only on desktop.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 54
+    }
+   ],
+   "sign": "FIX: DEVICE FIRST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And relationships living in external objects? Also not supported. Ask early.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 44,
+     "y": 34
+    },
+    {
+     "id": "stop",
+     "x": 58,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "blip"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ARC shows how records relate as one consolidated picture in an interactive graph.",
+   "evidence": "a user sees one consolidated picture instead of moving between records and tabs",
+   "source": "articles/clouds-and-products/actionable-relationship-center.md"
+  },
+  {
+   "claim": "ARC works only on desktop.",
+   "evidence": "ARC works only on desktop, and right-to-left languages are not supported",
+   "source": "articles/clouds-and-products/actionable-relationship-center.md"
+  },
+  {
+   "claim": "External objects are not supported, making ARC a poor fit for them and for mobile-first teams.",
+   "evidence": "poor fit for mobile-first teams or for relationships held in external objects",
+   "source": "articles/clouds-and-products/actionable-relationship-center.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/actionable-relationship-center.md",
+   "id": "kt:actionable-relationship-center",
+   "title": "Actionable Relationship Center",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "9c2d66ca6ea381f8f1ac7aec311b3e1c3b7db236"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

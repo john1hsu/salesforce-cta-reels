@@ -1,0 +1,168 @@
+{
+ "id": "cr-000343",
+ "title": "Ask, poll, collect: running a report by API",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd run reports asynchronously to escape the two-minute timeout, accepting polling, and never use them for bulk extraction.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny's portal needs the report's totals, exactly as she built them.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 54
+    },
+    {
+     "id": "computer",
+     "x": 76
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Run it synchronously, and the call races a two-minute timeout.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "run",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 54,
+     "y": 36,
+     "anim": "shake",
+     "scale": 4
+    }
+   ],
+   "sign": "2 MINUTES",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie goes asynchronous: ask, poll, collect. Results keep for twenty-four hours.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 48
+    }
+   ],
+   "sign": "SYNC VS ASYNC",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Still, a run returns two thousand rows at most. It's an answer, not an export.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "anim": "pulse"
+    },
+    {
+     "id": "bucket",
+     "x": 60
+    }
+   ],
+   "sign": "ROWS: 2,000",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The API returns a report's aggregated answer as admins defined it.",
+   "evidence": "needs a report's aggregated, grouped answer exactly as admins defined it",
+   "source": "articles/integration/reports-and-dashboards-rest-api.md"
+  },
+  {
+   "claim": "The async path escapes the two-minute API timeout and keeps results for 24 hours.",
+   "evidence": "it escapes the overall two-minute API timeout, tolerates more concurrent requests and keeps results",
+   "source": "articles/integration/reports-and-dashboards-rest-api.md"
+  },
+  {
+   "claim": "An async client polls the instance until it succeeds, then reads the results.",
+   "evidence": "the client then polls the instance until its status reads",
+   "source": "articles/integration/reports-and-dashboards-rest-api.md"
+  },
+  {
+   "claim": "A run returns only the first 2,000 rows, making it a poor extraction tool.",
+   "evidence": "Because of the 2,000-row cap it is a poor extraction tool",
+   "source": "articles/integration/reports-and-dashboards-rest-api.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/reports-and-dashboards-rest-api.md",
+   "id": "kt:reports-and-dashboards-rest-api",
+   "title": "Reports and Dashboards REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "092609c2ca4ed4a9d59c771cbdacfa9288a033e2"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

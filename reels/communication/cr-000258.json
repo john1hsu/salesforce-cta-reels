@@ -136,11 +136,12 @@
    "title": "User Stories",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "771bc33d654f6e4643955403a9628ea863d64d6d"
+   "blob": "4c4ed680bd99f44a840c7495472b104ad324baa7"
   }
  ],
- "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
  "verified_release": "Winter '27",
  "created": "2026-12-11",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-16"
 }

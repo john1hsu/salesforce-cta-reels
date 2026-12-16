@@ -1,0 +1,159 @@
+{
+ "id": "cr-000341",
+ "title": "Sign off like waterfall, build like agile",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I chose hybrid: the customer approves scope and design before build, and priorities still move each sprint, at the price of extra reporting.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's plan: the customer signs off scope and design, then the team builds in sprints.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    },
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: waterfall and agile? Couldn't you decide?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: I did. Approval lands before the build, and priorities still move every sprint.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 36
+    },
+    {
+     "id": "gear",
+     "x": 58,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sign": "HYBRID",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The price: extra reporting, and people who speak both traditions. Juno underlines price.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 52,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sign": "COST: OVERHEAD",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The usual Salesforce shape is to agree scope and design first, then build in sprints.",
+   "evidence": "agree scope and design first, then configure and build in sprints",
+   "source": "articles/architecture-practice/hybrid-delivery.md"
+  },
+  {
+   "claim": "Hybrid fits when a customer must approve scope and design before build but can reprioritize each sprint.",
+   "evidence": "must approve scope and design before build but can still reprioritize work sprint by sprint",
+   "source": "articles/architecture-practice/hybrid-delivery.md"
+  },
+  {
+   "claim": "Hybrid brings extra reporting and needs people who know both traditions.",
+   "evidence": "extra reporting and documentation, a heavy need for communication, and the need for people",
+   "source": "articles/architecture-practice/hybrid-delivery.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/hybrid-delivery.md",
+   "id": "kt:hybrid-delivery",
+   "title": "Hybrid Delivery",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "0638e30b804ce5e8df4ae975a56be873cb417e19"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

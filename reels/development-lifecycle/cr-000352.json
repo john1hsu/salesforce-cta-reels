@@ -1,0 +1,165 @@
+{
+ "id": "cr-000352",
+ "title": "Global is a tattoo",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "For sibling packages in one namespace I'd use public with NamespaceAccessible; global can't be deleted or renamed once released.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex has two sister packages that must share one helper class.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50
+    },
+    {
+     "id": "box",
+     "x": 66
+    },
+    {
+     "id": "gear",
+     "x": 58,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Make it global? Once released, he can never rename or delete it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 78,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 36,
+     "anim": "drop",
+     "scale": 4
+    }
+   ],
+   "sign": "NO UNDO",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: same namespace? Keep it public, marked namespace accessible. Removable later, if nothing breaks.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 54,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GLOBAL VS PUBLIC",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Global is a tattoo. Save it for outside contracts.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Once a managed package version is released, a global class can't be deleted or renamed.",
+   "evidence": "you can't delete or rename a global class, method, variable or enum",
+   "source": "articles/development/apex-access-modifiers.md"
+  },
+  {
+   "claim": "NamespaceAccessible exposes public Apex to sibling packages without making it global.",
+   "evidence": "exposes it to sibling packages without making it global",
+   "source": "articles/development/apex-access-modifiers.md"
+  },
+  {
+   "claim": "The annotation can be removed even on released code if no dependent package or subscriber version would break.",
+   "evidence": "can be added or removed even on released code, provided no dependent package",
+   "source": "articles/development/apex-access-modifiers.md"
+  },
+  {
+   "claim": "Reserve global for deliberate external contracts.",
+   "evidence": "reserve `global` for deliberate external contracts: subscriber-facing APIs",
+   "source": "articles/development/apex-access-modifiers.md"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-access-modifiers.md",
+   "id": "kt:apex-access-modifiers",
+   "title": "Apex Access Modifiers",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "69ebc876a4094823190ea159bf31f7bcf8085568"
+  }
+ ],
+ "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

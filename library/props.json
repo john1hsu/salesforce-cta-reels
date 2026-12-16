@@ -825,6 +825,62 @@
     "kbbbkkkkbbbk..",
     "kkkkk..kkkkk.."
    ]
+  },
+  {
+   "id": "fridge",
+   "description": "Shared office fridge with sticky notes, for pooled resources",
+   "palette": {
+    "k": "#1a1c2c",
+    "w": "#e8edf2",
+    "g": "#a9b4c2",
+    "y": "#f6c945",
+    "r": "#e23b3b"
+   },
+   "rows": [
+    ".kkkkkkkkkk.",
+    "kwwwwwwwwwgk",
+    "kwwyywwwwkgk",
+    "kwwyywwwwkgk",
+    "kwwwwwwwwwgk",
+    "kggggggggggk",
+    "kkkkkkkkkkkk",
+    "kwwwwwwwwkgk",
+    "kwrrwwwwwkgk",
+    "kwrrwwwwwkgk",
+    "kwwwwyywwkgk",
+    "kwwwwyywwwgk",
+    "kwwwwwwwwwgk",
+    "kwwwwwwwwwgk",
+    "kggggggggggk",
+    ".kkkkkkkkkk.",
+    ".kk......kk."
+   ]
+  },
+  {
+   "id": "snail",
+   "description": "Snail, for throttled or slow-lane processing",
+   "palette": {
+    "k": "#1a1c2c",
+    "b": "#d98a2b",
+    "l": "#f6c945",
+    "g": "#8fe0a8",
+    "d": "#5fa873"
+   },
+   "rows": [
+    "....kkkkk.....k.k",
+    "...kbbbbbk....k.k",
+    "..kbblllbbk..kgkk",
+    ".kbblbbblbbk.kggk",
+    ".kblbblbblbkkggkk",
+    ".kblblklblbkkgggk",
+    ".kblbblbblbkkggk.",
+    ".kbblbbblbbkgggk.",
+    "..kbblllbbkgggdk.",
+    "kkkkbbbbbkggggk..",
+    "kggggggggggggdk..",
+    ".kdddddddddddk...",
+    "..kkkkkkkkkkk...."
+   ]
   }
  ]
 }
