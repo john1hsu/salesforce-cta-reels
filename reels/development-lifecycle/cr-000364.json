@@ -1,0 +1,187 @@
+{
+ "id": "cr-000364",
+ "title": "Prove the launch before the launch",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd prove peak load with Scale Test at full production volume in a Full Copy sandbox on Hyperforce, booked two weeks ahead.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny's big sale starts soon. Everyone arrives at once.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 52,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Juno: how do you know the org survives?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: Scale Test. Full production volume, in a freshly refreshed Full Copy sandbox on Hyperforce.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 54,
+     "anim": "shake"
+    }
+   ],
+   "sign": "100% VOLUME",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The price: a paid add-on, and slots need two weeks' notice.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 48,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "coin",
+     "x": 58,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BOOK 2 WEEKS OUT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny asks for Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 74,
+     "anim": "none"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Scale Test is a paid add-on that runs load tests at full production volume.",
+   "source": "articles/architecture-practice/scale-test.md",
+   "evidence": "paid Salesforce add-on that lets teams run load tests at full production volume inside a"
+  },
+  {
+   "claim": "It needs a Full Copy sandbox on Hyperforce.",
+   "source": "articles/architecture-practice/scale-test.md",
+   "evidence": "Scale Test needs a Full Copy sandbox on Hyperforce"
+  },
+  {
+   "claim": "Refresh the sandbox from production first.",
+   "source": "articles/architecture-practice/scale-test.md",
+   "evidence": "Refresh the Full Copy sandbox from production first"
+  },
+  {
+   "claim": "New slots need at least two weeks' notice.",
+   "source": "articles/architecture-practice/scale-test.md",
+   "evidence": "New slots need at least two weeks' notice"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/scale-test.md",
+   "id": "kt:scale-test",
+   "title": "Scale Test",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "249f7e59126c6a02103977c7699556f4c652ed61"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "cr-000363",
+ "title": "A switch you cannot unflip yourself",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd enable Edge Network for distant users, after checking allowlists and pinned certificates, because only Support can reverse it.",
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's users in Tokyo wait on a data center in Britain.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "snail",
+     "x": 52,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So he'd route them through Salesforce Edge Network, via the closest location.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "EDGE: ON",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno: and if something breaks, you switch it off?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: I can't. Only Support can. So allowlists and pinned certificates get checked first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CHECK, THEN FLIP",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A request goes to the closest Salesforce edge location.",
+   "source": "articles/platform-architecture/salesforce-edge-network.md",
+   "evidence": "a request goes to the closest Salesforce edge location"
+  },
+  {
+   "claim": "Only Salesforce Customer Support can reverse the move.",
+   "source": "articles/platform-architecture/salesforce-edge-network.md",
+   "evidence": "only Salesforce Customer Support can reverse it"
+  },
+  {
+   "claim": "Check firewalls, proxies and integration clients that pin certificates or allowlist IPs before switching.",
+   "source": "articles/platform-architecture/salesforce-edge-network.md",
+   "evidence": "check firewalls, proxies and integration clients that pin certificates or allowlist IPs"
+  },
+  {
+   "claim": "It suits users geographically far from the org's data center.",
+   "source": "articles/platform-architecture/salesforce-edge-network.md",
+   "evidence": "users are geographically far from the org's data center"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/salesforce-edge-network.md",
+   "id": "kt:salesforce-edge-network",
+   "title": "Salesforce Edge Network",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "eb74ed1c24a8c6de4fa6b7e843f356b62718ddce"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

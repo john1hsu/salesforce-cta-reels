@@ -158,11 +158,12 @@
    "title": "Einstein Activity Capture",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "b42c8cb945bb63af89e3699512658cfe9ad56980"
+   "blob": "83b7e38b66ec0ea54daccca94d5e13dc9bc76d38"
   }
  ],
- "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-17"
 }

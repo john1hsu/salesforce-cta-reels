@@ -1,0 +1,166 @@
+{
+ "id": "cr-000357",
+ "title": "Half a replacement for the old Outlook client",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Replacing Salesforce for Outlook takes two tools: the Outlook integration for the side panel and Einstein Activity Capture for sync.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Salesforce for Outlook is retiring. Dex installs the Outlook integration and declares victory.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: ONE TOOL",
+   "sfx": "jump"
+  },
+  {
+   "say": "The side panel is back. Calendar sync is not. Penny misses lunch.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: add Einstein Activity Capture. It replaces the sync.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 42,
+     "y": 36,
+     "anim": "fly-right"
+    },
+    {
+     "id": "puzzle",
+     "x": 54,
+     "y": 36,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "FIX: ADD EAC",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And custom field mappings? Rebuild those by hand. Budget for it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "REBUILD MAPPINGS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce for Outlook is due to retire and teams on it need both tools.",
+   "source": "articles/integration/outlook-integration.md",
+   "evidence": "That desktop client is due to retire on January 30, 2027"
+  },
+  {
+   "claim": "The Outlook integration replaces the side panel and EAC replaces its sync.",
+   "source": "articles/integration/outlook-integration.md",
+   "evidence": "replaces its side panel and Einstein Activity Capture replaces its sync"
+  },
+  {
+   "claim": "Custom field mappings and sync filters must be rebuilt by hand.",
+   "source": "articles/integration/outlook-integration.md",
+   "evidence": "such as custom field mappings and sync filters, must be rebuilt by hand"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/outlook-integration.md",
+   "id": "kt:outlook-integration",
+   "title": "Outlook Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "e6aec814236fbfbcbd14251f808d8b6163779172"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

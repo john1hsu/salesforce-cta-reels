@@ -1,0 +1,158 @@
+{
+ "id": "cr-000361",
+ "title": "The case that landed without a sound",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I leave the owner blank on the Email-to-Case routing address, because an explicit owner bypasses our assignment rules.",
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex sets one case owner on the support mailbox. Tidy!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 56,
+     "y": 36,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 72,
+     "anim": "none"
+    }
+   ],
+   "sign": "TRAP: FIXED OWNER",
+   "sfx": "coin"
+  },
+  {
+   "say": "Cases pile up. The assignment rules never run, and by default the owner isn't told.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 44,
+     "y": 30,
+     "anim": "drop"
+    },
+    {
+     "id": "envelope",
+     "x": 58,
+     "y": 38,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada's fix: clear the owner, so the rules can route. Two clicks, one sip.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: LET RULES RUN",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex deletes his notification trigger. All three hundred lines.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 66,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An explicit case owner on the address bypasses assignment rules and owners aren't notified by default.",
+   "source": "articles/clouds-and-products/email-to-case.md",
+   "evidence": "Setting an explicit case owner on the address bypasses auto-assignment rules"
+  },
+  {
+   "claim": "The owner isn't notified by default.",
+   "source": "articles/clouds-and-products/email-to-case.md",
+   "evidence": "so owners and queue members aren't notified by default"
+  },
+  {
+   "claim": "Assignment rules and queues apply when no explicit owner is set.",
+   "source": "articles/clouds-and-products/email-to-case.md",
+   "evidence": "when no explicit owner is set"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/email-to-case.md",
+   "id": "kt:email-to-case",
+   "title": "Email-to-Case",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "c868dbe5111a39f730e196a4aaf7e0550cbbbccc"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

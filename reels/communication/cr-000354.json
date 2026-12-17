@@ -1,0 +1,184 @@
+{
+ "id": "cr-000354",
+ "title": "Six days, says who",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I estimate with three points, not one: four, six and fourteen days gives a mean of seven, and the spread shows the risk.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie's plan says the data load takes six days.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sign": "6 DAYS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: six exactly? How sure are you?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: six is likely. Best case four, worst case fourteen.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54,
+     "anim": "grow"
+    }
+   ],
+   "sign": "4 / 6 / 14",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Weighted, the mean is seven, give or take about one point seven.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 54,
+     "anim": "grow"
+    }
+   ],
+   "sign": "MEAN: 7 DAYS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Juno writes: honest range. Penny still wants Friday.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "anim": "none"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A load judged at 4, 6 and 14 days has a mean of 7 days.",
+   "source": "articles/architecture-practice/project-estimation.md",
+   "evidence": "4, 6 and 14 days has a mean of 7 days"
+  },
+  {
+   "claim": "The standard deviation is about 1.7 days, saying more than a single figure.",
+   "source": "articles/architecture-practice/project-estimation.md",
+   "evidence": "a standard deviation of about 1.7 days, which says more than"
+  },
+  {
+   "claim": "Three-point estimating adds a range to a single figure.",
+   "source": "articles/architecture-practice/project-estimation.md",
+   "evidence": "adds a range to a single figure"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/project-estimation.md",
+   "id": "kt:project-estimation",
+   "title": "Project Estimation",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "9b6d6d014f9977cb224ced94537dc2550c21daf4"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

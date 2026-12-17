@@ -1,0 +1,184 @@
+{
+ "id": "cr-000360",
+ "title": "What if I swap the ID",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "A hard-to-guess ID isn't a control: I use with sharing and user mode, so the platform checks this user against this record.",
+ "backdrop": "dungeon",
+ "cast": [
+  "archie",
+  "juno",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Archie's page sends Apex an invoice ID, and gets the invoice back.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 36,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: and if I send somebody else's ID?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SWAP THE ID",
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Dex whispers: they're hard to guess! That's no control.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 52,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: with sharing, plus user mode queries. The platform checks you, every time.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "anim": "grow"
+    }
+   ],
+   "sign": "CHECK EVERY ACCESS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Juno tries the door. Locked.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 36,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 62,
+     "anim": "none"
+    },
+    {
+     "id": "lock",
+     "x": 62,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Hard-to-guess IDs aren't a control; access must still be blocked.",
+   "source": "articles/security-and-sharing/insecure-direct-object-reference.md",
+   "evidence": "access must still be blocked when an attacker obtains a valid one"
+  },
+  {
+   "claim": "With sharing and user mode make the platform apply the user's sharing and permissions to the lookup.",
+   "source": "articles/security-and-sharing/insecure-direct-object-reference.md",
+   "evidence": "makes the platform apply the user's sharing rules, object permissions and field-level security"
+  },
+  {
+   "claim": "An attacker swaps one ID for another to get someone else's data.",
+   "source": "articles/security-and-sharing/insecure-direct-object-reference.md",
+   "evidence": "the application hands over someone else's data"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/insecure-direct-object-reference.md",
+   "id": "kt:insecure-direct-object-reference",
+   "title": "Insecure Direct Object Reference",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "b6faee4af235ee982709df3b95c8eaf91c7d854c"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

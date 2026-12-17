@@ -1,0 +1,190 @@
+{
+ "id": "cr-000359",
+ "title": "Does the decision fit inside the visit",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd buy the real-time layer only for decisions inside the customer's session; minute-scale aggregates go to cheaper streaming insights.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants everything in real time. Everything! Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Archie asks: must the decision happen while the customer is still here?",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 48,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Next page's recommendation, yes. Real-time layer, with its own licence to buy.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 46,
+     "y": 34,
+     "anim": "drop"
+    },
+    {
+     "id": "bolt",
+     "x": 56,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "REAL-TIME SKU",
+   "sfx": "zap"
+  },
+  {
+   "say": "Totals by the minute? Streaming insights, cheaper.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LIVE VS STREAMING",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny's monthly report stays off the rocket.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "anim": "fly-right"
+    },
+    {
+     "id": "chart",
+     "x": 50,
+     "anim": "none"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use the real-time layer when a decision must happen inside the customer's session.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "when a decision must happen inside the customer's session"
+  },
+  {
+   "claim": "Example: a product recommendation on the next page view.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "a product recommendation on the next page view"
+  },
+  {
+   "claim": "Real-time data graphs need the Real-Time SKU.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "available only with the purchase of the Real-Time SKU"
+  },
+  {
+   "claim": "Streaming insights are cheaper for minute-scale windowed aggregates.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "For minute-scale windowed aggregates, streaming insights are cheaper"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "id": "kt:data-360-real-time-layer",
+   "title": "Data 360 Real-Time Layer",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "b17c9b510f548efa6c394982d71a0ff74165d734"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

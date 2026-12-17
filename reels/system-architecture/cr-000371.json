@@ -1,0 +1,165 @@
+{
+ "id": "cr-000371",
+ "title": "The page that kept visiting itself",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "On Salesforce Sites I avoid pollers, because AJAX requests count as page views; I serve static resources, which don't count, and cache.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "penny",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a live counter on the public site. Dex polls nonstop.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 54,
+     "anim": "none"
+    }
+   ],
+   "sign": "TRAP: POLLING",
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus whistles. Each poll counts as a page view. One visitor looks like a crowd.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "sign": "POLL = PAGE VIEW",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Run far enough over, and Salesforce can disable the org's sites.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 34,
+     "anim": "drop"
+    }
+   ],
+   "sign": "300% IN A MONTH",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada's fix: no poller. Static resources don't count, and caching helps.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: CACHE IT",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "AJAX traffic such as action pollers counts as page views.",
+   "source": "articles/platform-architecture/salesforce-sites.md",
+   "evidence": "AJAX traffic such as JavaScript remoting and action pollers"
+  },
+  {
+   "claim": "At 300% of page views in a single month Salesforce can disable the org's sites.",
+   "source": "articles/platform-architecture/salesforce-sites.md",
+   "evidence": "reach 300% in a single month, Salesforce can disable the org's sites after notifying administrators"
+  },
+  {
+   "claim": "Static resources don't count toward page views.",
+   "source": "articles/platform-architecture/salesforce-sites.md",
+   "evidence": "which do not count toward page views"
+  },
+  {
+   "claim": "Caching is a main defence against hitting the allocations.",
+   "source": "articles/platform-architecture/salesforce-sites.md",
+   "evidence": "Caching of pages and static resources, efficient and selective SOQL"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/salesforce-sites.md",
+   "id": "kt:salesforce-sites",
+   "title": "Salesforce Sites",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7ed9bc93ef756ba8817639bf908d8a9d65d71fc0"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

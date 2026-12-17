@@ -1,0 +1,164 @@
+{
+ "id": "cr-000353",
+ "title": "Async does not buy more DML",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Async doesn't raise the DML caps, so past 10,000 records I'd choose Batch Apex: each execution starts with fresh counters.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Moving a job to asynchronous Apex raises its DML limits.",
+ "beats": [
+  {
+   "say": "Dex must update forty thousand records. Easy: go async and the write limits grow.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "none"
+    }
+   ],
+   "sign": "MYTH: ASYNC = MORE",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles. Ten thousand rows, one hundred fifty statements. Same in async.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 32,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: SAME CAPS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie picks Batch Apex. Every execution starts with fresh counters.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 42,
+     "anim": "fly-right"
+    },
+    {
+     "id": "box",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FRESH PER BATCH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Gus resets his scoreboard, forty thousand rows later. He looks almost proud.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 76,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "At most 150 DML statements and 10,000 records per transaction, the same in sync and async Apex.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "at most 150 DML statements issued and 10,000 records processed, in synchronous and asynchronous"
+  },
+  {
+   "claim": "Moving to ordinary async code doesn't raise the caps.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "Moving to ordinary async code doesn't raise either cap"
+  },
+  {
+   "claim": "For more than 10,000 records choose Batch Apex because each execution has fresh counters.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "choose Batch Apex, because each batch execution starts with fresh counters"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/dml-statement-limits.md",
+   "id": "kt:dml-statement-limits",
+   "title": "DML Statement Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "c193538239b15fcd4ace3fbc87bd49b610977114"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

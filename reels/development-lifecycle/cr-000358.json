@@ -1,0 +1,162 @@
+{
+ "id": "cr-000358",
+ "title": "Green in the test, red in production",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I call out first and save afterwards, because a mocked test can pass with pending DML that production would reject.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex saves the order, then calls the shipping service. His mocked test is green.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 60,
+     "anim": "none"
+    },
+    {
+     "id": "database",
+     "x": 80,
+     "anim": "none"
+    }
+   ],
+   "sign": "TRAP: SAVE FIRST",
+   "sfx": "coin"
+  },
+  {
+   "say": "In production, it fails. A callout can't follow uncommitted changes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "gus",
+     "x": 76,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 52,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "The mock allowed it. Real life doesn't.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 50,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MOCK IS KINDER",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie's fix: callout first, then save. Or move the callout into asynchronous Apex.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 58,
+     "anim": "none"
+    }
+   ],
+   "sign": "FIX: CALL, SAVE",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A callout cannot follow pending DML in the same transaction.",
+   "source": "articles/development/apex-callouts.md",
+   "evidence": "A callout cannot follow pending operations in the same transaction, including DML"
+  },
+  {
+   "claim": "Pending DML is allowed before a mock callout in a test, unlike production.",
+   "source": "articles/development/apex-callouts.md",
+   "evidence": "Pending DML is allowed before a mock callout in a test, which differs from production"
+  },
+  {
+   "claim": "The design is callout first, then DML, or an asynchronous callout.",
+   "source": "articles/development/apex-callouts.md",
+   "evidence": "callout first, then DML, or moving the callout into asynchronous Apex"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-callouts.md",
+   "id": "kt:apex-callouts",
+   "title": "Apex Callouts",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "56a6f7f855d189ac6e2ca766cf12c08cb3466b89"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

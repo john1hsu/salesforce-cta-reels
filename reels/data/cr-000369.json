@@ -1,0 +1,188 @@
+{
+ "id": "cr-000369",
+ "title": "The mask that missed a field",
+ "style": "defend",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Untagged data escapes tag-based policies, so I tag PII first and use parent tags, letting one rule cover the whole category.",
+ "backdrop": "ballroom",
+ "cast": [
+  "archie",
+  "juno",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Archie's Data 360 policy masks anything tagged as personal information.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 52,
+     "y": 36,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: and what does it miss?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: whatever nobody tagged. So we tag personal data first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 54,
+     "y": 36,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO TAG, NO MASK",
+   "sfx": "coin"
+  },
+  {
+   "say": "Tag a field as email address, and the parent tag's policy applies too.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 46,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "shield",
+     "x": 58,
+     "y": 36,
+     "anim": "grow"
+    }
+   ],
+   "sign": "CHILD GETS PARENT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt has tagged the coffee machine. Helpfully.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Untagged data escapes tag-based policies.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "Untagged data escapes tag-based policies, so a policy is only as complete as"
+  },
+  {
+   "claim": "Start tagging with PII.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "advises starting with PII, then sensitive transactional data"
+  },
+  {
+   "claim": "A child tag automatically applies its parent, and the parent's policy is enforced on the field.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "any policy linked to the parent is enforced on that field too"
+  },
+  {
+   "claim": "Parent tags let one rule cover many fields.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "parent tags are what let one rule cover many fields"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "id": "kt:data-360-tagging-and-classification",
+   "title": "Data 360 Tagging and Classification",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "312e9c6ef9809255dfe7b513db48b46a2c18bf6d"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

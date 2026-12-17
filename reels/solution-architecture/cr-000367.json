@@ -1,0 +1,158 @@
+{
+ "id": "cr-000367",
+ "title": "Wait for a click or check what we know",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "In Engagement Studio, a trigger for what the prospect does after entering the program; a rule for data we already hold, like score.",
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's nurture program should branch on interest. But which kind of interest?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 52,
+     "anim": "none"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Will they click this email? A trigger. It listens for activity inside the program.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 36,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRIGGER: LISTENS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Is their score already high? A rule. It checks, and doesn't wait.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "sign": "RULE: CHECKS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Last year's clicks? No trigger will hear those.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRIGGER VS RULE",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A trigger counts only activity after the prospect entered the program.",
+   "source": "articles/clouds-and-products/engagement-studio.md",
+   "evidence": "A trigger counts only activity that happened after the prospect entered the program"
+  },
+  {
+   "claim": "A rule evaluates current data and does not wait for an event.",
+   "source": "articles/clouds-and-products/engagement-studio.md",
+   "evidence": "a rule evaluates current data and does not wait for an event"
+  },
+  {
+   "claim": "Triggers listen for activity such as a link click.",
+   "source": "articles/clouds-and-products/engagement-studio.md",
+   "evidence": "listen for prospect activity within a chosen window"
+  },
+  {
+   "claim": "Rules check data such as score.",
+   "source": "articles/clouds-and-products/engagement-studio.md",
+   "evidence": "check data already in the system when the prospect reaches the step"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/engagement-studio.md",
+   "id": "kt:engagement-studio",
+   "title": "Engagement Studio",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "abf3ef31a1bc7757fb5232865fe2030eee066b06"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

@@ -1,0 +1,159 @@
+{
+ "id": "cr-000362",
+ "title": "The answer was already in the envelope",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "For daily API headroom my client reads the Sforce-Limit-Info header; I call the Limits resource when I need the other allocations.",
+ "backdrop": "wild-west",
+ "cast": [
+  "bolt",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Bolt announces: before every call, I will ask how many calls are left.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 54,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie sighs. Every response already says so, in a header.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 36,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "USED / LIMIT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Need storage, async Apex or event headroom? Then call the Limits resource.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "HEADER VS LIMITS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Just don't hammer it. Its numbers can trail by five minutes.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 48,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "sign": "5 MINUTES",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each REST response carries a usage header, so a client that only cares about daily calls can read it instead of polling.",
+   "source": "articles/integration/rest-api-limits-resource.md",
+   "evidence": "can read the header instead of polling the resource"
+  },
+  {
+   "claim": "The Limits resource covers more than API calls, including async Apex, events and storage.",
+   "source": "articles/integration/rest-api-limits-resource.md",
+   "evidence": "The documented names span far more than API calls"
+  },
+  {
+   "claim": "Values are accurate within five minutes of consumption; rapid requests are advised against.",
+   "source": "articles/integration/rest-api-limits-resource.md",
+   "evidence": "accurate within five minutes of consumption and advises against concurrent or rapid requests"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/rest-api-limits-resource.md",
+   "id": "kt:rest-api-limits-resource",
+   "title": "REST API Limits Resource",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ef202247bc5addfadf085d27c6e48386230a3081"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

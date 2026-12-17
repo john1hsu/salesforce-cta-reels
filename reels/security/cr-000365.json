@@ -1,0 +1,145 @@
+{
+ "id": "cr-000365",
+ "title": "The admin who locked himself out",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "Mutual TLS enforcement goes on a dedicated API-only integration user, because a user who has it can't sign in through the UI.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "The partner link needs mutual TLS. Dex turns on enforcement for his own user.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 54,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "computer",
+     "x": 72,
+     "anim": "none"
+    }
+   ],
+   "sign": "TRAP: OWN USER",
+   "sfx": "coin"
+  },
+  {
+   "say": "The link works. Dex doesn't. He can't log in to the screens any more.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 62,
+     "anim": "none"
+    },
+    {
+     "id": "lock",
+     "x": 62,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: a dedicated, API-only integration user holds that permission.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: API-ONLY USER",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt never wanted the screens anyway.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 76,
+     "anim": "none"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Once enforcement applies to a user, that user can't sign in through the UI.",
+   "source": "articles/identity/mutual-tls-authentication.md",
+   "evidence": "that user can no longer sign in through the UI"
+  },
+  {
+   "claim": "The permission belongs on a dedicated API-only integration user.",
+   "source": "articles/identity/mutual-tls-authentication.md",
+   "evidence": "the permission belongs on a dedicated API-only integration user"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/mutual-tls-authentication.md",
+   "id": "kt:mutual-tls-authentication",
+   "title": "Mutual TLS Authentication",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "09ad41d88a9b521be077210bb4ff446a5d1fc0af"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

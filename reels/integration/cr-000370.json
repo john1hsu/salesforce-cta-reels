@@ -1,0 +1,165 @@
+{
+ "id": "cr-000370",
+ "title": "An assistant at the door or a pipe in the wall",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Hosted MCP servers when a user's AI assistant needs governed, per-user access; REST, Bulk or events when no AI client is involved.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "bolt",
+  "dex",
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants her AI assistant to read Salesforce. And a nightly stock feed.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex offers one all-powerful integration user for both. Juno's pen twitches.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: the assistant gets a hosted MCP server. Every call runs as Penny.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "sign": "RUNS AS THE USER",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The feed has no AI in it. Plain APIs, straight through.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 26,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MCP VS API",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use hosted servers when a user's own AI assistant needs governed, per-user access.",
+   "source": "articles/integration/salesforce-hosted-mcp-servers.md",
+   "evidence": "own AI assistant or an external agent needs governed, per-user access to Salesforce"
+  },
+  {
+   "claim": "Every transaction runs as the authenticated user.",
+   "source": "articles/integration/salesforce-hosted-mcp-servers.md",
+   "evidence": "Every transaction runs as the authenticated user, not as an anonymous service account"
+  },
+  {
+   "claim": "They avoid over-privileged integration users.",
+   "source": "articles/integration/salesforce-hosted-mcp-servers.md",
+   "evidence": "they avoid the over-privileged integration users that custom connectors often need"
+  },
+  {
+   "claim": "System-to-system integration without an AI client uses REST, Bulk or event APIs.",
+   "source": "articles/integration/salesforce-hosted-mcp-servers.md",
+   "evidence": "no AI client in the loop, REST, Bulk or event APIs are still the direct"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/salesforce-hosted-mcp-servers.md",
+   "id": "kt:salesforce-hosted-mcp-servers",
+   "title": "Salesforce Hosted MCP Servers",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "cb8a26f5fbbe44af51b56b08a5d04f4a4e2b5577"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

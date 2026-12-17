@@ -1,0 +1,180 @@
+{
+ "id": "cr-000368",
+ "title": "Selling the bit nobody can see",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I make foundation work visible to the business: it's the runway that lets the next features land without a delaying redesign.",
+ "backdrop": "city-night",
+ "cast": [
+  "archie",
+  "penny",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's roadmap puts an integration framework before Penny's shiny feature.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "anim": "none"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: the sponsor sees nothing new. Defend that.",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: it's runway. Without it, her features wait for a redesign.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 54,
+     "anim": "shake"
+    }
+   ],
+   "sign": "NO RUNWAY, NO LAND",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And it's sliced small, so each piece finishes inside an increment.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 46,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 56,
+     "anim": "drop"
+    }
+   ],
+   "sign": "SMALL SLICES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny asks for a pink runway.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 74,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Runway lets a team implement near-term features without redesign that would delay them.",
+   "source": "articles/architecture-practice/architectural-runway.md",
+   "evidence": "implement its highest-priority near-term features without redesign that would delay them"
+  },
+  {
+   "claim": "Each architectural feature must finish within an increment.",
+   "source": "articles/architecture-practice/architectural-runway.md",
+   "evidence": "each must finish within an increment so the system still runs"
+  },
+  {
+   "claim": "Stability work should be made visible to the business.",
+   "source": "articles/architecture-practice/architectural-runway.md",
+   "evidence": "recommended making stability work visible to the business"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/architectural-runway.md",
+   "id": "kt:architectural-runway",
+   "title": "Architectural Runway",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "cc0b5ba22a1a69582713e9e0fa4824fa139232aa"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "cr-000366",
+ "title": "The full sandbox with the empty profiles",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Even a Full sandbox gets Data 360 configuration without its data, so I budget production credits to ingest realistic test volumes.",
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "ada",
+  "gus"
+ ],
+ "myth": "A Full sandbox copies production's Data 360 records and unified profiles.",
+ "beats": [
+  {
+   "say": "Dex orders a Full sandbox. Surely every Data 360 profile comes along.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 54,
+     "anim": "grow"
+    }
+   ],
+   "sign": "MYTH: DATA COMES",
+   "sfx": "jump"
+  },
+  {
+   "say": "He opens a segment. Nobody home.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 60,
+     "anim": "none"
+    },
+    {
+     "id": "magnifier",
+     "x": 46,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada: you get the configuration. Not one Data 360 record.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 46,
+     "y": 34,
+     "anim": "spin"
+    },
+    {
+     "id": "coffee",
+     "x": 56,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: CONFIG ONLY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Realistic volumes must be ingested. And that spends production's credits.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 74,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 46,
+     "y": 32,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 56,
+     "y": 38,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "COSTS CREDITS",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The sandbox receives Data 360 configuration but none of its data.",
+   "source": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "evidence": "Data 360 configuration but none of its Data 360 data"
+  },
+  {
+   "claim": "Segments are replicated but contain no records.",
+   "source": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "evidence": "insights and segments are replicated, but they contain no records"
+  },
+  {
+   "claim": "Realistic test volumes must be ingested deliberately.",
+   "source": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "evidence": "realistic test volumes must be ingested deliberately, and that ingestion costs credits"
+  },
+  {
+   "claim": "Sandbox use consumes credits from the production org.",
+   "source": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "evidence": "Using a Data 360 sandbox consumes credits from the production org"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "id": "kt:data-360-sandboxes",
+   "title": "Data 360 Sandboxes",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "b0f670fc0a8f8100e51677996b09ab2ac0b3b409"
+  }
+ ],
+ "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}
