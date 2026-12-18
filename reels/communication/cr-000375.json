@@ -1,0 +1,158 @@
+{
+ "id": "cr-000375",
+ "title": "Quoting the framework from an old blog post",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I cite the Architecture Center itself, because program content evolves quickly and dated posts can describe an older structure.",
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "juno",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Archie quotes the Well-Architected themes from an old relaunch blog post.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: OLD POST",
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno writes a note. The Center now presents the framework under five pillars.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "5 PILLARS",
+   "sfx": "error"
+  },
+  {
+   "say": "Program content moves fast, so dated posts can describe an older layout.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 76,
+     "anim": "shake"
+    },
+    {
+     "id": "coffee",
+     "x": 28
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The fix: quote the Architecture Center itself, and treat old posts as history.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 54,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: CHECK CENTER",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Architecture Center today presents the Well-Architected Framework under five pillars.",
+   "source": "articles/architecture-practice/salesforce-architecture-program.md",
+   "evidence": "the Center today presents the framework under five pillars"
+  },
+  {
+   "claim": "The architecture program's content evolves quickly.",
+   "source": "articles/architecture-practice/salesforce-architecture-program.md",
+   "evidence": "the program's content evolves quickly"
+  },
+  {
+   "claim": "Dated posts can describe an older structure of the framework.",
+   "source": "articles/architecture-practice/salesforce-architecture-program.md",
+   "evidence": "dated posts can describe an older structure"
+  },
+  {
+   "claim": "The relaunch post described a different set of refreshed Well-Architected themes.",
+   "source": "articles/architecture-practice/salesforce-architecture-program.md",
+   "evidence": "The relaunch post described one set of refreshed Well-Architected themes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-architecture-program.md",
+   "id": "kt:salesforce-architecture-program",
+   "title": "Salesforce Architecture Program",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a28dfe7ab938c92db411504eecb9fa958f2b1384"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

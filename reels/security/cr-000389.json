@@ -1,0 +1,154 @@
+{
+ "id": "cr-000389",
+ "title": "Assigning an app is not granting data",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Assigning an app isn't data access; I grant object and field permissions too, or users get an empty or partial UI, not an error.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's new app goes to every rep. Done, says Dex.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sign": "TRAP: APP = ACCESS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Reps open it to empty pages. No error, just blanks.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 64,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "App visibility isn't data access: without object or field permissions, the screen is empty or partial.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Fix: grant the object and field permissions alongside the app.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 54,
+     "anim": "spin"
+    },
+    {
+     "id": "coffee",
+     "x": 20
+    }
+   ],
+   "sign": "FIX: GRANT ACCESS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "App visibility is not data access.",
+   "source": "articles/platform-architecture/app-manager.md",
+   "evidence": "App visibility is not data access"
+  },
+  {
+   "claim": "A user given an app but lacking object or field permissions sees an empty or partial UI rather than an error.",
+   "source": "articles/platform-architecture/app-manager.md",
+   "evidence": "a user given an app but lacking object or field permissions"
+  },
+  {
+   "claim": "Such a user sees an empty or partial UI rather than an error.",
+   "source": "articles/platform-architecture/app-manager.md",
+   "evidence": "sees an empty or partial UI rather than an error"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/app-manager.md",
+   "id": "kt:app-manager",
+   "title": "App Manager",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "495b061d1302b8960a6367179429a2692fd6f58b"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

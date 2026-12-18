@@ -1,0 +1,159 @@
+{
+ "id": "cr-000377",
+ "title": "Campaign influence with no contact roles",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Auto-association only matches members with a contact role on an open opportunity, so I make adding contact roles part of the sale.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's dashboard says no campaign influenced any deal.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "The reps never add contact roles to their opportunities.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 56
+    }
+   ],
+   "sign": "TRAP: NO ROLES",
+   "sfx": "boing"
+  },
+  {
+   "say": "Auto-association only matches campaign members holding a contact role on an open opportunity.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 66
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Fix: make adding contact roles part of the sale, before the deal closes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 62
+    }
+   ],
+   "sign": "FIX: ADD ROLES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny's chart springs to life.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Auto-association scans active campaigns for members who also hold a contact role on an open opportunity.",
+   "source": "articles/data-model/campaign-influence.md",
+   "evidence": "scans active campaigns for members who also hold a contact role on an open opportunity"
+  },
+  {
+   "claim": "Teams that don't add contact roles to opportunities will see little influence data.",
+   "source": "articles/data-model/campaign-influence.md",
+   "evidence": "teams that don't add contact roles to opportunities will see little influence data"
+  },
+  {
+   "claim": "No influence records are created once an opportunity is closed.",
+   "source": "articles/data-model/campaign-influence.md",
+   "evidence": "no records are created once an opportunity is closed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/campaign-influence.md",
+   "id": "kt:campaign-influence",
+   "title": "Customizable Campaign Influence",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "b7f66a22d4d90a20b018489f8579c9fb37fd5588"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

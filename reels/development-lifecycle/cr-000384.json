@@ -1,0 +1,152 @@
+{
+ "id": "cr-000384",
+ "title": "A Full sandbox for everyday development",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I give each developer a Developer sandbox and reserve Full for staging, load testing and training, given its 29-day refresh cadence.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex wants a Full sandbox for his everyday feature work. All the data!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 68,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TRAP: FULL FOR DEV",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: a Full sandbox only refreshes every twenty nine days.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "29 DAYS",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Archie gives each developer their own Developer sandbox.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: ONE EACH",
+   "sfx": "coin"
+  },
+  {
+   "say": "Full is saved for staging, load testing and training.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 60,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Avoid Full sandboxes for day-to-day development because of their 29-day refresh cadence.",
+   "source": "articles/platform-architecture/sandbox-types.md",
+   "evidence": "Avoid Full sandboxes for day-to-day development because of their 29-day refresh cadence"
+  },
+  {
+   "claim": "Use a Developer sandbox per person for isolated feature work.",
+   "source": "articles/platform-architecture/sandbox-types.md",
+   "evidence": "Use a Developer sandbox per person for isolated feature work"
+  },
+  {
+   "claim": "Reserve Full sandboxes for staging, load testing and training.",
+   "source": "articles/platform-architecture/sandbox-types.md",
+   "evidence": "reserve Full for staging, load testing and training"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/sandbox-types.md",
+   "id": "kt:sandbox-types",
+   "title": "Sandbox Types",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "d81a22838abe1cfed45105ec235e97b97948565a"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "cr-000372",
+ "title": "The quick one nobody priced",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Every addition comes through one door and gets costed with its trade-offs; once approved it's a change, not scope creep.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny pops in with just a quick one: one more approval page.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie quietly adds it to the build. Nobody priced it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 58,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 64,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: SILENT YES",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, route every request through one door, cost it, and explain the trade-offs.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 54
+    },
+    {
+     "id": "coin",
+     "x": 64,
+     "y": 38,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: PRICE IT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Approved, it's a change, not creep. Penny still wants it Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 76,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Scope creep is adding features without dealing with the effect on time, cost and resources.",
+   "source": "articles/architecture-practice/scope-creep.md",
+   "evidence": "adding features without dealing with the effect on time, cost and resources"
+  },
+  {
+   "claim": "Requests should be routed through one place, since unmanaged client-team contact is a source of creep.",
+   "source": "articles/architecture-practice/scope-creep.md",
+   "evidence": "route requests through one place"
+  },
+  {
+   "claim": "When functionality is added mid-project, assess the cost and explain the trade-offs.",
+   "source": "articles/architecture-practice/scope-creep.md",
+   "evidence": "assess the cost and explain the trade-offs"
+  },
+  {
+   "claim": "An approved expansion is not scope creep, however large.",
+   "source": "articles/architecture-practice/scope-creep.md",
+   "evidence": "an expansion which has been approved is not scope creep at all"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/scope-creep.md",
+   "id": "kt:scope-creep",
+   "title": "Scope Creep",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "2290c160406001ae8501da2021d00a8490dbbf56"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

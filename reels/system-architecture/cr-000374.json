@@ -1,0 +1,166 @@
+{
+ "id": "cr-000374",
+ "title": "Async does not stretch the ten-minute clock",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Async raises CPU and heap, not the 10-minute ceiling; for very large jobs I use Batch Apex so each chunk gets fresh limits.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "Moving a long Apex transaction to asynchronous Apex gives it more than ten minutes of run time.",
+ "beats": [
+  {
+   "say": "Dex's import takes nine minutes, so he moves it to a Queueable.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 66,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH: ASYNC LONGER",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles. Async raises the CPU and heap budgets, not the wall clock.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "The ten minute ceiling is identical for synchronous and asynchronous Apex.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED: 10 MIN",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie's answer: Batch Apex, where each chunk gets fresh limits.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 58,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 64,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The ten-minute maximum execution time is the same for synchronous and asynchronous Apex.",
+   "source": "articles/platform-architecture/maximum-transaction-execution-time.md",
+   "evidence": "the value is the same for synchronous and asynchronous Apex"
+  },
+  {
+   "claim": "Moving work to Queueable or future Apex raises CPU and heap budgets but not this ceiling.",
+   "source": "articles/platform-architecture/maximum-transaction-execution-time.md",
+   "evidence": "raises the CPU and heap budgets, but not this ceiling"
+  },
+  {
+   "claim": "Very large data jobs belong in Batch Apex, where each chunk gets fresh limits.",
+   "source": "articles/platform-architecture/maximum-transaction-execution-time.md",
+   "evidence": "Very large data jobs belong in Batch Apex, where each chunk gets"
+  },
+  {
+   "claim": "The limit measures elapsed wall-clock time, not processor time.",
+   "source": "articles/platform-architecture/maximum-transaction-execution-time.md",
+   "evidence": "This limit measures elapsed time, not processor time"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/maximum-transaction-execution-time.md",
+   "id": "kt:maximum-transaction-execution-time",
+   "title": "Maximum Transaction Execution Time",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "056add3211e6f5738b5379c20ec67753fcdce463"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

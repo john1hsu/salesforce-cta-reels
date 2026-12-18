@@ -1,0 +1,148 @@
+{
+ "id": "cr-000382",
+ "title": "Carrying JavaScript buttons into Lightning",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "JavaScript buttons don't run in Lightning, so I map each one to a web component action, a quick action, or a trigger for pre-save logic.",
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Migrating to Lightning, Dex keeps his trusty JavaScript buttons.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 66,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: JS BUTTONS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. OnClick JavaScript buttons were a Classic feature; Lightning won't run them.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Archie maps each job: confirm pop-ups and API calls become Lightning web component actions.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 66
+    }
+   ],
+   "sign": "FIX: MAP EACH JOB",
+   "sfx": "coin"
+  },
+  {
+   "say": "Prefilled records go to quick actions; pre-save logic goes to triggers.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "JavaScript buttons don't run in Lightning Experience; OnClick JavaScript buttons were a Classic feature.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "JavaScript buttons don't run in Lightning Experience"
+  },
+  {
+   "claim": "Confirmation pop-ups, API calls and third-party integrations fit Lightning web component actions.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "Confirmation pop-ups, API calls and third-party integrations fit"
+  },
+  {
+   "claim": "Field checks, prefilled record creation and list view mass actions fit quick actions.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "Field checks, prefilled record creation and list view mass actions fit"
+  },
+  {
+   "claim": "Logic that must run before a record saves belongs in Apex triggers.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "Logic that must run before a record saves belongs in"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-buttons-and-links.md",
+   "id": "kt:custom-buttons-and-links",
+   "title": "Custom Buttons and Links",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "8744b41fbaf49939bd3c0c37ef3705114ccc5ecf"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "cr-000388",
+ "title": "Apex Crypto is not encryption at rest",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Apex Crypto protects data in transit, like signing callouts or checking webhook HMACs; for fields at rest I use Shield Platform Encryption.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "The Apex Crypto class is how you encrypt stored fields at rest.",
+ "beats": [
+  {
+   "say": "Penny needs sensitive fields encrypted at rest. Dex grins: the Apex Crypto class!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: CRYPTO=REST",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. Crypto is aimed at data in transit and application protocols.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 36,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "For stored fields, Salesforce points to Shield Platform Encryption.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Crypto still earns its keep: signing callouts and verifying a partner's webhook signature.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Crypto class is aimed at data in transit and at application-level protocols.",
+   "source": "articles/development/apex-crypto-class.md",
+   "evidence": "It is aimed at data in transit and at application-level protocols"
+  },
+  {
+   "claim": "Salesforce points to Shield Platform Encryption for encryption at rest.",
+   "source": "articles/development/apex-crypto-class.md",
+   "evidence": "Salesforce points to Shield Platform Encryption for encryption at rest"
+  },
+  {
+   "claim": "Crypto fits signing requests to an external API and verifying webhook HMACs.",
+   "source": "articles/development/apex-crypto-class.md",
+   "evidence": "signing requests to an external API, verifying webhook HMACs"
+  },
+  {
+   "claim": "Crypto is not a substitute for platform encryption of stored fields.",
+   "source": "articles/development/apex-crypto-class.md",
+   "evidence": "It is not a substitute for platform encryption of stored fields"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-crypto-class.md",
+   "id": "kt:apex-crypto-class",
+   "title": "Crypto Class",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "311afab6e2c34a8ab9e011d8b5ea84a2b4b16361"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

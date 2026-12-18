@@ -1,0 +1,162 @@
+{
+ "id": "cr-000385",
+ "title": "Data action or a Data Cloud-triggered flow",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "A data action when a Data 360 signal must leave the platform; a Data Cloud-triggered flow when the logic stays inside Salesforce.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants churn-risk alerts pushed to an outside system, fast.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 50,
+     "y": 38,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Leaving the platform within minutes? Archie picks a data action, out through a webhook.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 22,
+     "y": 44,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "ACTION VS FLOW",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Staying inside Salesforce from a data model object change? A Data Cloud-triggered flow is simpler.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 54,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt offers to alert everyone. Penny says just the webhook.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 50,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a data action when a Data 360 signal must leave the platform within minutes.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "a Data 360 signal must leave the platform"
+  },
+  {
+   "claim": "An example is alerting a webhook on a churn-risk threshold.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "alerting a webhook on a churn-risk threshold"
+  },
+  {
+   "claim": "For logic that stays inside Salesforce and starts from a data model object change, a Data Cloud-triggered flow is simpler.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "logic that stays inside Salesforce and starts from a data model object"
+  },
+  {
+   "claim": "A Data Cloud-triggered flow is the simpler option for in-org logic.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "a Data Cloud-triggered flow is simpler"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-actions.md",
+   "id": "kt:data-actions",
+   "title": "Data Actions",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "eedf762dbcc004ad0b40bf17b978921c37585c3d"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

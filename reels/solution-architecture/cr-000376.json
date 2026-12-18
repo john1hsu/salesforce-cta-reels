@@ -1,0 +1,158 @@
+{
+ "id": "cr-000376",
+ "title": "Mass quick action or the old list button",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "For a guided screen over hand-picked records I'd use the mass quick action; list buttons cap at 95 Ids, and big volumes go background.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants agents to tick cases and reassign them in a table.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex reaches for an old list button calling the flow's URL.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 56
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie picks the mass quick action: a modal screen flow, related lists too.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ACTION VS BUTTON",
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus whistles: list buttons cap at ninety five Ids. Big volumes go background.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 22,
+     "anim": "drop"
+    },
+    {
+     "id": "gear",
+     "x": 78,
+     "anim": "spin"
+    }
+   ],
+   "sign": "95 IDS MAX",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Winter '27 mass quick action passes every selected record Id to a screen flow that opens in a modal.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "The flow receives every selected record Id and opens in a new modal"
+  },
+  {
+   "claim": "The mass quick action also works from related lists.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "It opens in a modal and also works from related lists"
+  },
+  {
+   "claim": "List views can send 95 or fewer Ids to a flow through a custom list button.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "can send 95 or fewer Ids to a flow through a custom list button"
+  },
+  {
+   "claim": "Large-volume changes belong in background automation rather than a user-launched flow.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "large-volume changes belong in background automation rather than a user-launched flow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "id": "kt:bulk-screen-flows-from-list-views",
+   "title": "Bulk Screen Flows from List Views",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "54f2beb379e5ba7771a956f1d7824bc4d551129c"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

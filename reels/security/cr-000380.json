@@ -1,0 +1,163 @@
+{
+ "id": "cr-000380",
+ "title": "Why the nightly sync does not need full",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "I grant api plus refresh token, never full, and let a dedicated integration user's permission sets decide objects and fields.",
+ "backdrop": "review-board",
+ "cast": [
+  "dex",
+  "juno",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's nightly sync requests the full scope, just in case.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 36,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SCOPE: FULL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why does a data sync need access to everything?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: it doesn't. Api, plus refresh token so it runs unattended. Nothing broader.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "sign": "API + REFRESH",
+   "sfx": "coin"
+  },
+  {
+   "say": "Scopes don't decide objects or fields; an integration user's permission sets do.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The full scope grants far more than most integrations need.",
+   "source": "articles/identity/oauth-scopes.md",
+   "evidence": "grants far more than most integrations need"
+  },
+  {
+   "claim": "For data integrations, pick api, plus refresh_token if the app must run unattended.",
+   "source": "articles/identity/oauth-scopes.md",
+   "evidence": "plus refresh_token if the app must run unattended"
+  },
+  {
+   "claim": "Scopes alone don't decide which objects and fields the token can touch.",
+   "source": "articles/identity/oauth-scopes.md",
+   "evidence": "scopes alone don't decide which objects and fields the token can touch"
+  },
+  {
+   "claim": "Constrain data access with a dedicated integration user and permission sets.",
+   "source": "articles/identity/oauth-scopes.md",
+   "evidence": "constrain data access with a dedicated integration user and permission sets"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/oauth-scopes.md",
+   "id": "kt:oauth-scopes",
+   "title": "OAuth Scopes in Salesforce",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "c121638f51134e1a86ac7c601ca75a1e435244a6"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

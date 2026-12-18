@@ -1,0 +1,160 @@
+{
+ "id": "cr-000390",
+ "title": "Generated types or hand-written wrappers",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "When an API has a spec, I let External Services generate typed Apex-defined types instead of hand-writing wrappers and parsing JSON.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's flow must read a nested API response. Dex starts hand-writing wrappers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: if the API has an OpenAPI spec, register it with External Services instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GENERATED VS HAND",
+   "sfx": "coin"
+  },
+  {
+   "say": "It generates strongly typed classes that Flow offers as Apex-defined types. No manual JSON.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 36,
+     "anim": "spin"
+    },
+    {
+     "id": "puzzle",
+     "x": 60
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "No spec? Then Dex's wrappers it is.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 22
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Registering an OpenAPI spec with External Services generates Apex classes.",
+   "source": "articles/development/apex-defined-types.md",
+   "evidence": "Registering an OpenAPI spec generates Apex classes"
+  },
+  {
+   "claim": "Those generated types appear as Apex-Defined choices in Flow.",
+   "source": "articles/development/apex-defined-types.md",
+   "evidence": "those generated types appear as Apex-Defined choices in Flow"
+  },
+  {
+   "claim": "Prefer an External Services registration to hand-written wrappers when it can generate the classes.",
+   "source": "articles/development/apex-defined-types.md",
+   "evidence": "prefer it to hand-written wrappers"
+  },
+  {
+   "claim": "The generated types are strongly typed and avoid manual JSON handling.",
+   "source": "articles/development/apex-defined-types.md",
+   "evidence": "the generated types are strongly typed and avoid manual JSON handling"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-defined-types.md",
+   "id": "kt:apex-defined-types",
+   "title": "Apex-Defined Types",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "d6a3b20704ba0391c39437c034e1ca805296b80e"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

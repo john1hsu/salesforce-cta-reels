@@ -1,0 +1,163 @@
+{
+ "id": "cr-000378",
+ "title": "SOAP for the WSDL crowd, REST for the light",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "SOAP for middleware that builds typed clients from a WSDL, REST for web and mobile, and Bulk API for very large loads.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "The finance system's middleware needs to call Salesforce. SOAP or REST?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: its stack builds typed clients from a WSDL and wants a strict contract.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 24
+    }
+   ],
+   "sign": "SOAP VS REST",
+   "sfx": "coin"
+  },
+  {
+   "say": "That's SOAP. A web or mobile client? REST is lighter.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 66,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 46,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus: SOAP writes cap at two hundred records a call. Huge loads go Bulk.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 20,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 28,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 78,
+     "anim": "drop"
+    }
+   ],
+   "sign": "200 PER CALL",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "SOAP API fits middleware and enterprise stacks that generate typed clients from WSDLs and value a strict contract.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "middleware and enterprise stacks that already generate typed clients from WSDLs"
+  },
+  {
+   "claim": "REST is lighter for web and mobile clients.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "REST is lighter for web and mobile clients"
+  },
+  {
+   "claim": "SOAP API writes are capped at 200 records per synchronous call.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "writes are capped at 200 records per synchronous call"
+  },
+  {
+   "claim": "Very large loads are usually better served by Bulk API 2.0.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "very large loads are usually better served by"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/soap-api.md",
+   "id": "kt:soap-api",
+   "title": "SOAP API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "a12a1daedfe1c23e0b44b7d215260a1ada3447bd"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

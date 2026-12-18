@@ -1,0 +1,144 @@
+{
+ "id": "cr-000379",
+ "title": "A new integration built on SOAP login",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "New integrations get their session through OAuth with an external client app, because SOAP login() is off by default and retiring.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex wires a new integration with a password and the SOAP login call.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 66,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: LOGIN CALL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: it's off by default in new orgs, and set to retire in Summer twenty seven.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Archie gets the session through OAuth with an external client app.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "INSTEAD: OAUTH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces it is forgetting passwords now.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 76
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The SOAP login() call is now disabled by default in new orgs.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "call is now disabled by default in new orgs"
+  },
+  {
+   "claim": "Salesforce has scheduled login() for retirement in Summer '27.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "has scheduled login() for retirement in Summer '27"
+  },
+  {
+   "claim": "New integrations should obtain a session through OAuth 2.0 with a connected app or external client app.",
+   "source": "articles/integration/soap-api.md",
+   "evidence": "obtain a session through OAuth 2.0 with a connected app or external client app"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/soap-api.md",
+   "id": "kt:soap-api",
+   "title": "SOAP API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "a12a1daedfe1c23e0b44b7d215260a1ada3447bd"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

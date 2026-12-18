@@ -1,0 +1,156 @@
+{
+ "id": "cr-000381",
+ "title": "Continuations no longer dodge a limit",
+ "style": "myth",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I use a continuation when a user waits on slow callouts; since Winter '20 callouts don't count toward the long-running limit anyway.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "penny"
+ ],
+ "myth": "You need a continuation so slow callouts don't count toward the concurrent long-running request limit.",
+ "beats": [
+  {
+   "say": "Dex wraps every slow callout in a continuation to dodge the long-running request limit.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "snail",
+     "x": 68,
+     "anim": "none"
+    }
+   ],
+   "sign": "MYTH: DODGES LIMIT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus shrugs. Since Winter twenty, every callout is excluded from that limit anyway.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "The real win is for a waiting user: parallel, non-blocking calls, longer timeout.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 32,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 56,
+     "y": 44,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Nobody waiting? Archie sends it to Queueable instead.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Continuation callouts originally did not count toward the org limit on concurrent synchronous long-running requests.",
+   "source": "articles/development/apex-continuations.md",
+   "evidence": "continuation callouts did not count toward the org limit on concurrent synchronous requests"
+  },
+  {
+   "claim": "Since Winter '20 all callouts are excluded from that limit.",
+   "source": "articles/development/apex-continuations.md",
+   "evidence": "Since Winter '20 all callouts are excluded from that limit"
+  },
+  {
+   "claim": "The remaining benefit is non-blocking, parallel callouts and a longer timeout for a waiting user.",
+   "source": "articles/development/apex-continuations.md",
+   "evidence": "non-blocking, parallel callouts and a longer timeout for a user"
+  },
+  {
+   "claim": "When the user doesn't need to wait, a fire-and-forget job such as Queueable Apex fits better.",
+   "source": "articles/development/apex-continuations.md",
+   "evidence": "a fire-and-forget job such as Queueable Apex is the better fit"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-continuations.md",
+   "id": "kt:apex-continuations",
+   "title": "Apex Continuations",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "0327e159ebc3f937d4986ac56df820334a31c7a7"
+  }
+ ],
+ "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}
