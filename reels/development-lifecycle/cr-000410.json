@@ -1,0 +1,165 @@
+{
+ "id": "cr-000410",
+ "title": "Stub API or an HTTP callout mock",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd stub Apex collaborators with the Stub API and use an HTTP callout mock for web calls, knowing a mock can mask a broken credential.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's discount class calls a pricing class and an outside API.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 62,
+     "y": 34,
+     "anim": "spin"
+    },
+    {
+     "id": "cloud",
+     "x": 82,
+     "y": 22,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "For the Apex collaborator: the Stub API, injected through the constructor.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 46,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "puzzle",
+     "x": 46,
+     "y": 56
+    }
+   ],
+   "sign": "STUB VS HTTP MOCK",
+   "sfx": "coin"
+  },
+  {
+   "say": "For the outside API, the narrower route: an HTTP callout mock.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 40,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips: a mock can still mask a broken named credential.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 50
+    },
+    {
+     "id": "mask",
+     "x": 25,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use the Stub API when a unit test needs to control what a collaborating Apex class returns.",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "when a unit test needs to control what a collaborating Apex class returns"
+  },
+  {
+   "claim": "The code under test must accept the dependency from outside, such as through a constructor parameter.",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "the code under test must accept the dependency from outside"
+  },
+  {
+   "claim": "For HTTP callouts, implement HttpCalloutMock and register it with Test.setMock().",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "implement HttpCalloutMock and register it with Test.setMock()"
+  },
+  {
+   "claim": "A mock can mask a broken named credential or payload.",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "a mock can mask a broken named credential or payload"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-stub-api.md",
+   "id": "kt:apex-stub-api",
+   "title": "Apex Stub API",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "a32724e5ec29acbaec1a14b16817a02428e2a010"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

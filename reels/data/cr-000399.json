@@ -1,0 +1,160 @@
+{
+ "id": "cr-000399",
+ "title": "One Data 360 home org or an instance per org",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd run one Data 360 home org with companions, and split instances only for compliance, residency or business-unit independence.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Penny runs three Salesforce orgs and wants Data 360 in every one. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "float",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 24,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie prefers Data Cloud One: one home org, the others as companions.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 20
+    }
+   ],
+   "sign": "ONE VS MANY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Every extra instance adds cost and repeats identity resolution and segmentation.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Split them only when compliance, residency or business-unit independence demands it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 45,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce recommends Data Cloud One with one home org for enterprises with several Salesforce orgs.",
+   "source": "articles/data-cloud-and-ai/data-cloud-one.md",
+   "evidence": "recommends Data Cloud One with one home org for enterprises that have several"
+  },
+  {
+   "claim": "A single home org hosts the Data 360 instance and other orgs attach as companions.",
+   "source": "articles/data-cloud-and-ai/data-cloud-one.md",
+   "evidence": "a single home org hosts the Data 360 instance"
+  },
+  {
+   "claim": "Each extra Data 360 instance adds cost and repeats identity resolution and segmentation.",
+   "source": "articles/data-cloud-and-ai/data-cloud-one.md",
+   "evidence": "each extra one adds cost and repeats identity resolution and segmentation"
+  },
+  {
+   "claim": "Separate Data 360 instances make sense only when compliance, residency or business-unit independence requires them.",
+   "source": "articles/data-cloud-and-ai/data-cloud-one.md",
+   "evidence": "Separate Data 360 instances make sense only when compliance, residency or business-unit independence requires them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-cloud-one.md",
+   "id": "kt:data-cloud-one",
+   "title": "Data Cloud One",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "2ffbc9d05d053ddad243c33ba8933dde6aaff115"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

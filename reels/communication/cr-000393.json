@@ -1,0 +1,148 @@
+{
+ "id": "cr-000393",
+ "title": "Does a slipped task move go-live",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "A slip on the critical path moves go-live; to recover I'd fast-track, crash, or change the dependency logic.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: the data migration slips five days. Does your go-live move?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie checks: migration has zero total float. It's on the critical path.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "FLOAT: 0",
+   "sfx": "coin"
+  },
+  {
+   "say": "So any slip there moves the finish, unless later critical work lands early.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 62,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "His levers: fast tracking or crashing. Juno writes a note, approvingly.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 56,
+     "y": 46,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FAST-TRACK/CRASH",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Activities with zero total float form the critical path.",
+   "source": "articles/architecture-practice/critical-path-method.md",
+   "evidence": "Activities with zero total float form the critical path"
+  },
+  {
+   "claim": "A delay on the critical path delays the project unless later critical work finishes early.",
+   "source": "articles/architecture-practice/critical-path-method.md",
+   "evidence": "delays the project unless later critical work is finished early"
+  },
+  {
+   "claim": "Levers for a schedule that is too long include fast tracking, crashing, and changing dependency logic or resources.",
+   "source": "articles/architecture-practice/critical-path-method.md",
+   "evidence": "fast tracking, crashing, changing dependency logic and changing resources"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/critical-path-method.md",
+   "id": "kt:critical-path-method",
+   "title": "Critical Path Method",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "591acb5777a801e9e27362d9de3cbc0a72a4ee4b"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

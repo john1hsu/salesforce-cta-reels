@@ -1,0 +1,148 @@
+{
+ "id": "cr-000405",
+ "title": "Safe navigation or a thrown exception",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Safe navigation for optional data; a custom exception when the value is required, since a silent null is worse than a clear error.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex sprinkles safe navigation everywhere. No more null pointer errors!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 70,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Optional data, like a contact's account city? Fine: no parent, just null.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SAFE NAV VS THROW",
+   "sfx": "coin"
+  },
+  {
+   "say": "But a required tax rate? A silent null is worse than a clear exception.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 48,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie adds an explicit check that throws a custom exception. Intent, stated.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 82
+    }
+   ],
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "contact.Account?.BillingCity returns null when the contact has no parent account.",
+   "source": "articles/development/apex-safe-navigation-operator.md",
+   "evidence": "returns null when the contact has no parent account"
+  },
+  {
+   "claim": "A silently null result may be worse than a clear exception when a value is genuinely required.",
+   "source": "articles/development/apex-safe-navigation-operator.md",
+   "evidence": "a silently null result may be worse than a clear exception"
+  },
+  {
+   "claim": "An explicit check that throws a custom exception communicates intent better.",
+   "source": "articles/development/apex-safe-navigation-operator.md",
+   "evidence": "an explicit check that throws a custom exception communicates intent better"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-safe-navigation-operator.md",
+   "id": "kt:apex-safe-navigation-operator",
+   "title": "Apex Safe Navigation Operator",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "ffa0db72f88b6af59073394d3e31d9b88e991918"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "cr-000395",
+ "title": "List view queue or report for the summary",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd give reps a list view as their work queue, and use reports and dashboards for cross-object, scheduled summaries.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a work queue for reps and a scheduled cross-object summary for execs.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Work queue? A list view: filtered, inline-editable, even Kanban.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "computer",
+     "x": 22
+    }
+   ],
+   "sign": "VIEW VS REPORT",
+   "sfx": "coin"
+  },
+  {
+   "say": "The exec summary needs cross-object grouping and scheduled distribution. That's reports and dashboards.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 46,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex charts the list view anyway. It only summarises its own records.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 66,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "List views fit day-to-day work queues.",
+   "source": "articles/platform-architecture/list-views.md",
+   "evidence": "List views fit day-to-day work queues"
+  },
+  {
+   "claim": "People act on list view records in place, in bulk or on a Kanban board.",
+   "source": "articles/platform-architecture/list-views.md",
+   "evidence": "people act on in place, in bulk or on a Kanban board"
+  },
+  {
+   "claim": "For cross-object grouping, summaries or scheduled distribution, reports and dashboards are the better tool.",
+   "source": "articles/platform-architecture/list-views.md",
+   "evidence": "cross-object grouping, summaries or scheduled distribution, reports and dashboards are the better tool"
+  },
+  {
+   "claim": "A list view chart only summarises the records in its own view.",
+   "source": "articles/platform-architecture/list-views.md",
+   "evidence": "a list view chart only summarises the records in its own view"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/list-views.md",
+   "id": "kt:list-views",
+   "title": "List Views",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "08ebe6f62781df8fa40acffa19365877b5bc7b21"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

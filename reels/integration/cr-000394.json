@@ -1,0 +1,157 @@
+{
+ "id": "cr-000394",
+ "title": "All-or-none statement or partial-success Database method",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "For integration loads I'd use Database methods with allOrNone false; for a parent and its children, an all-or-none statement.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's nightly feed loads thousands of contacts with one plain insert.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 36,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "One bad row, and the whole statement fails. Nothing lands.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 40,
+     "anim": "shake"
+    },
+    {
+     "id": "database",
+     "x": 20
+    }
+   ],
+   "sign": "STMT VS DATABASE",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie switches to a Database insert, all-or-none off. Good rows commit; failures come back to log.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 30,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 30,
+     "y": 55
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "But a parent with its children? Ada keeps the statement: all or nothing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A DML statement is all-or-none: one failed record throws an exception.",
+   "source": "articles/development/apex-dml.md",
+   "evidence": "A DML statement is all-or-none"
+  },
+  {
+   "claim": "With allOrNone false, Database methods commit the valid records and report the failures.",
+   "source": "articles/development/apex-dml.md",
+   "evidence": "committing the valid records and reporting the failures instead of throwing"
+  },
+  {
+   "claim": "Database methods with allOrNone false suit batch-style loads and integrations where one invalid row should not block the rest.",
+   "source": "articles/development/apex-dml.md",
+   "evidence": "for batch-style loads and integrations, where one invalid row should not block the rest"
+  },
+  {
+   "claim": "A DML statement fits transactional work such as creating a parent and its children together.",
+   "source": "articles/development/apex-dml.md",
+   "evidence": "such as creating a parent and its children together"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-dml.md",
+   "id": "kt:apex-dml",
+   "title": "Apex DML",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "b4d026827c9606f4cbd0befbaecc744af38e74c1"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

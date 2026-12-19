@@ -1,0 +1,153 @@
+{
+ "id": "cr-000401",
+ "title": "Apex formula evaluation or a formula field",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd evaluate admin-owned formula text in Apex for a rule engine; if every user and report needs the value, a formula field.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "ada",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants admins to own the discount criteria.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie stores each rule as formula text in custom metadata, evaluated in Apex.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "gear",
+     "x": 20,
+     "y": 44,
+     "anim": "spin"
+    }
+   ],
+   "sign": "APEX VS FIELD",
+   "sfx": "coin"
+  },
+  {
+   "say": "But if every user and report needs the value? A plain formula field is simpler.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 54,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Apex evaluation answers only the code that asked. Ada sips.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A good fit is a rule engine where administrators store criteria as formula text in custom metadata.",
+   "source": "articles/development/apex-formula-evaluation.md",
+   "evidence": "administrators store criteria as formula text in custom metadata or custom settings"
+  },
+  {
+   "claim": "If every user and report needs the value, a formula field remains the simpler choice.",
+   "source": "articles/development/apex-formula-evaluation.md",
+   "evidence": "If every user and report needs the value, a formula field remains the simpler choice"
+  },
+  {
+   "claim": "Apex formula evaluation returns a result only to the code that asked for it.",
+   "source": "articles/development/apex-formula-evaluation.md",
+   "evidence": "Apex evaluation returns a result only to the code that asked for it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-formula-evaluation.md",
+   "id": "kt:apex-formula-evaluation",
+   "title": "Formula Evaluation in Apex",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "ebc5c62ff132e3cd332bcad4f4dec82f8e915b24"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

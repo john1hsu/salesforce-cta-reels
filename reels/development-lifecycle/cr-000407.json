@@ -1,0 +1,156 @@
+{
+ "id": "cr-000407",
+ "title": "Debug logs are not an audit trail",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Debug logs aren't an audit trail; for lasting application logs I'd build a framework that stores its own records.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs integration errors kept for a year. Dex reaches for debug logs.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 22,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 46,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: DEBUG LOGS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. System debug logs last twenty-four hours; monitoring logs, seven days.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 32,
+     "anim": "spin"
+    }
+   ],
+   "sign": "24H / 7 DAYS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Volume caps switch tracing off, too. Logs aren't an audit trail.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 65,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, Archie builds a logging framework that stores its own records.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 82
+    }
+   ],
+   "sign": "FIX: OWN RECORDS",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "System debug logs are kept 24 hours and monitoring debug logs seven days.",
+   "source": "articles/development/apex-logging-and-debug-logs.md",
+   "evidence": "System debug logs are kept 24 hours and monitoring debug logs seven days"
+  },
+  {
+   "claim": "Debug logs are not an audit trail.",
+   "source": "articles/development/apex-logging-and-debug-logs.md",
+   "evidence": "so logs are not an audit trail"
+  },
+  {
+   "claim": "Debug log volume caps switch tracing off.",
+   "source": "articles/development/apex-logging-and-debug-logs.md",
+   "evidence": "volume caps switch tracing off"
+  },
+  {
+   "claim": "Long-lived application logging needs a custom framework that stores its own records.",
+   "source": "articles/development/apex-logging-and-debug-logs.md",
+   "evidence": "long-lived application logging needs a custom framework that stores its own records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-logging-and-debug-logs.md",
+   "id": "kt:apex-logging-and-debug-logs",
+   "title": "Apex Logging and Debug Logs",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "10e741075d88dade0e2abcf476fa22a1b1b9d601"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

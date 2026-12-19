@@ -1,0 +1,157 @@
+{
+ "id": "cr-000403",
+ "title": "A briefcase that primes everything",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd scope briefcases by role and filter to active work, since lean rules sync faster and one rule caps at fifty thousand records.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Technicians work offline. Dex builds one briefcase holding every work order ever.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 68,
+     "anim": "grow"
+    },
+    {
+     "id": "box",
+     "x": 82
+    }
+   ],
+   "sign": "TRAP: PRIME IT ALL",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles: one rule caps at fifty thousand matches; sort order decides what's kept.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "50,000 PER RULE",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Ada filters to open orders and gives each group only what it needs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72,
+     "scale": 2
+    },
+    {
+     "id": "magnifier",
+     "x": 25,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: LEAN RULES",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Leaner briefcases, shorter sync. The technicians head out.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "exit-left"
+    },
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 85
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "recordLimit caps one briefcase rule at 50,000 matching records.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "caps one rule at 50,000 matching records"
+  },
+  {
+   "claim": "When more records match, orderBy decides which are kept.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "When more records match, orderBy decides which are kept"
+  },
+  {
+   "claim": "Filtering work orders to New or In Progress keeps the briefcase lean and cuts sync time.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "which keeps the briefcase lean and cuts sync time"
+  },
+  {
+   "claim": "Group users by role and give each group only the objects and records it needs.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "give each group only the objects and records it needs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/briefcase-builder.md",
+   "id": "kt:briefcase-builder",
+   "title": "Briefcase Builder",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "87c579cdb4500f342f55944b66e12855749d1375"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

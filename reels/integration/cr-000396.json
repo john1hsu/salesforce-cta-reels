@@ -1,0 +1,159 @@
+{
+ "id": "cr-000396",
+ "title": "Email service or a custom endpoint for inbound",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "An email service when the sender can only send email; a custom endpoint when it can call HTTP and needs a synchronous reply.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's partner has no API access. They can only send email.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 34,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So Archie picks an Apex email service to parse each message.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 22,
+     "y": 50
+    }
+   ],
+   "sign": "EMAIL VS REST",
+   "sfx": "coin"
+  },
+  {
+   "say": "Can the sender make an HTTP call? Then a custom endpoint: synchronous replies, structured payloads.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 45,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "And support mail that just becomes Cases? Ada sips: On-Demand Email-to-Case.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 78
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Email services fit when the sender can only send email, such as partners without API access.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "Email services fit when the sender can only send email"
+  },
+  {
+   "claim": "Partners without API access are a typical email service sender.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "legacy systems, partners without API access"
+  },
+  {
+   "claim": "When the caller can make an HTTP request, a custom endpoint gives synchronous responses and structured payloads.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "a custom endpoint gives synchronous responses and structured payloads instead of parsing free text"
+  },
+  {
+   "claim": "For support mail that just needs to become Cases, On-Demand Email-to-Case is the standard alternative.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "On-Demand Email-to-Case is the standard alternative"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-email-services.md",
+   "id": "kt:apex-email-services",
+   "title": "Apex Email Services",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "8fbf564b89964cc510b2108031bd0b2f954bb862"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

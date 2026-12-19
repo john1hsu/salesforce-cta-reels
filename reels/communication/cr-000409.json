@@ -1,0 +1,151 @@
+{
+ "id": "cr-000409",
+ "title": "Why start with a capability map",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I start with business capabilities, because each technical choice should trace back to one, and TOGAF feeds them to the other domains.",
+ "backdrop": "office",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: why start with a capability map, not the data model?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the business view comes first; TOGAF feeds it into the other domains.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 52,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Every technical choice then traces back to a capability.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 62,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "WHY > WHAT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The map ignores the org chart, so a reorg won't redraw it. Juno nods.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Start the business view before designing data and applications, since TOGAF treats it as the input to the other domains.",
+   "source": "articles/architecture-practice/business-architecture.md",
+   "evidence": "TOGAF treats it as the input to the other domains"
+  },
+  {
+   "claim": "Each technical choice should trace back to a capability or value stream the business says matters.",
+   "source": "articles/architecture-practice/business-architecture.md",
+   "evidence": "each technical choice should trace back to a capability or value stream"
+  },
+  {
+   "claim": "Keep capabilities independent of today's org chart and system names.",
+   "source": "articles/architecture-practice/business-architecture.md",
+   "evidence": "keep capabilities independent of today's org chart and system names"
+  },
+  {
+   "claim": "Otherwise the capability map will change with every reorganization.",
+   "source": "articles/architecture-practice/business-architecture.md",
+   "evidence": "the map will change with every reorganization"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-architecture.md",
+   "id": "kt:business-architecture",
+   "title": "Business Architecture",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a6aa1e5ec4c7542e5adf8c56a65a6c02be594303"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

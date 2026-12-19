@@ -1,0 +1,158 @@
+{
+ "id": "cr-000392",
+ "title": "A SOQL for loop does not lift the row cap",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "A SOQL for loop saves heap, not rows; past fifty thousand rows I'd move the work to Batch Apex.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "myth": "A SOQL for loop gets around the 50,000-row query limit.",
+ "beats": [
+  {
+   "say": "Dex must read ninety thousand rows. His plan: a SOQL for loop.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    }
+   ],
+   "sign": "MYTH: NO ROW CAP",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. The loop saves heap, not rows. Fifty thousand is still the cap.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "50,000 ROWS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie moves the job to Batch Apex, where every execute gets fresh counters.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "gear",
+     "x": 45,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FACT: BATCH IT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips. Loops for heap, batch for volume.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 64,
+     "y": 52,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A SOQL for loop reduces heap use but does not raise the row limit.",
+   "source": "articles/platform-architecture/soql-query-limits.md",
+   "evidence": "A SOQL for loop saves heap, not rows"
+  },
+  {
+   "claim": "An Apex transaction can retrieve 50,000 rows across all SOQL queries.",
+   "source": "articles/platform-architecture/soql-query-limits.md",
+   "evidence": "50,000 across all SOQL queries in the transaction"
+  },
+  {
+   "claim": "To read more than 50,000 records, move the work to Batch Apex.",
+   "source": "articles/platform-architecture/soql-query-limits.md",
+   "evidence": "To read more than 50,000 records, move the work to Batch Apex"
+  },
+  {
+   "claim": "In Batch Apex each execute call gets fresh limit counters.",
+   "source": "articles/platform-architecture/soql-query-limits.md",
+   "evidence": "where each execute call gets fresh counters"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/soql-query-limits.md",
+   "id": "kt:soql-query-limits",
+   "title": "SOQL Query Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "1f0835f7e2f3fb4ee59cb5966e1177d03702d49a"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

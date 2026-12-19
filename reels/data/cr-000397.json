@@ -1,0 +1,160 @@
+{
+ "id": "cr-000397",
+ "title": "Take an on-demand backup before the risky load",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Before a risky data load I'd take an on-demand backup, because changes between two daily backups may not be captured.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "gus",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Backup and Recover Next runs daily. So Dex starts a risky load mid-afternoon.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72
+    },
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 30
+    }
+   ],
+   "sign": "TRAP: NIGHTLY ONLY",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles. Changes made and undone between two backups may never be captured.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Archie runs an on-demand backup first. Up to three a day.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 55,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 80,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 30,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: BACKUP FIRST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex loads. Ada sips, holding a fresh restore point.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 50
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Backup & Recover Next takes a daily incremental backup of added, changed and deleted records.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "A daily incremental backup then captures added, changed and deleted records"
+  },
+  {
+   "claim": "Changes made and undone between two backups may not be captured.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "changes made and undone between two backups may not be captured"
+  },
+  {
+   "claim": "Run an on-demand backup before a risky data load.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "run an on-demand backup before a risky data load"
+  },
+  {
+   "claim": "The product allows three on-demand backups per day.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "three on-demand backups per day"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/backup-and-recover-next.md",
+   "id": "kt:backup-and-recover-next",
+   "title": "Salesforce Backup & Recover Next",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e7b21860c2f9d8053fecc52cad982fc8f829056b"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

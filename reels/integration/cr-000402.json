@@ -1,0 +1,154 @@
+{
+ "id": "cr-000402",
+ "title": "Defending lenient JSON deserialization",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd deserialize third-party payloads leniently, since they add fields over time, and go strict only where surprises must fail fast.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie's design reads a partner API with the lenient deserialize method.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "idle"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 36,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not strict, so every field gets checked?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: third-party APIs add fields over time. Lenient ignores unknown attributes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 36,
+     "anim": "grow"
+    }
+   ],
+   "sign": "LENIENT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Strict is for when an unexpected field must fail fast. Juno nods.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 54,
+     "y": 46,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STRICT = FAIL FAST",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Prefer the lenient methods for third-party APIs that add fields over time.",
+   "source": "articles/development/apex-json-serialization.md",
+   "evidence": "Prefer the lenient methods for third-party APIs that add fields over time"
+  },
+  {
+   "claim": "Lenient deserialize returns an instance of the type and ignores unknown attributes.",
+   "source": "articles/development/apex-json-serialization.md",
+   "evidence": "returns an instance of the given type and ignores unknown attributes"
+  },
+  {
+   "claim": "Use the strict methods when an unexpected field should fail fast.",
+   "source": "articles/development/apex-json-serialization.md",
+   "evidence": "the strict methods when an unexpected field should fail fast"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-json-serialization.md",
+   "id": "kt:apex-json-serialization",
+   "title": "Apex JSON Serialization",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "46c731cafcc6da38900c08c7f95367c6127a7502"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

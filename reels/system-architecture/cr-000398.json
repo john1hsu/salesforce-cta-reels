@@ -1,0 +1,143 @@
+{
+ "id": "cr-000398",
+ "title": "Reordering the flex queue adds no capacity",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Reordering the flex queue lets an urgent batch jump the line, but five queued or active jobs is still the bottleneck.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Reordering the Apex flex queue makes batch jobs run faster overall.",
+ "beats": [
+  {
+   "say": "Penny's month-end batch waits in the flex queue. Dex says reordering speeds everything up.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH: REORDER=FAST",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie moves her job to the front. It jumps the line.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 42,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But reordering only picks which held job takes the next free slot.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 30
+    }
+   ],
+   "sign": "FACT: STILL 5",
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus holds up five fingers: five queued or active jobs, still the bottleneck.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "snail",
+     "x": 25
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Reordering is useful when a time-sensitive job must jump the line.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "a time-sensitive job must jump the line"
+  },
+  {
+   "claim": "Reordering only changes which held job takes the next free slot.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "reordering only changes which held job takes the next free slot"
+  },
+  {
+   "claim": "The limit of five queued or active batch jobs stays the bottleneck.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "the limit of five queued or active jobs stays the bottleneck"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-flex-queue.md",
+   "id": "kt:apex-flex-queue",
+   "title": "Apex Flex Queue",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "30890104ede7a12990e9251b21339ef4a520ed6f"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

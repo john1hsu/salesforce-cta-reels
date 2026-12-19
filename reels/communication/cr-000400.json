@@ -1,0 +1,150 @@
+{
+ "id": "cr-000400",
+ "title": "The business analyst joins on day one",
+ "style": "myth",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd involve the business analyst from the start, because analysis before architecture means clearer requirements and less rework.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "A business analyst can join a Salesforce project after kickoff.",
+ "beats": [
+  {
+   "say": "Penny plans to bring the business analyst in after kickoff. Requirements can wait.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: BA LATER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie disagrees. Analysis should come before architecture and build.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bring the analyst in from the start. Clearer requirements, less rework.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 35,
+     "y": 36,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FACT: DAY ONE",
+   "sfx": "coin"
+  },
+  {
+   "say": "And the role goes well beyond writing requirements. Penny cancels the wait.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The BA should be involved from the start of a project rather than after kickoff.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "the BA should be involved from the start of a project rather than after kickoff"
+  },
+  {
+   "claim": "Analysis should come before architecture and build.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "analysis should come before architecture and build"
+  },
+  {
+   "claim": "Good analysis reduces rework through clearer requirements.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "reduces rework through clearer requirements"
+  },
+  {
+   "claim": "The BA job goes well beyond writing requirements.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "the job goes well beyond writing requirements"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-analyst.md",
+   "id": "kt:business-analyst",
+   "title": "Salesforce Business Analyst",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "ab1f21bf9575189641deb79d15dd0e50ba3ce536"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

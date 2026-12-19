@@ -1,0 +1,158 @@
+{
+ "id": "cr-000406",
+ "title": "Pinned certificates before a Hyperforce move",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Before Hyperforce, I'd run Hyperforce Assistant and remove hard-coded instance URLs and certificate pinning.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Hyperforce migration can't be deferred. Dex's integration pins the old instance's certificate.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "calendar",
+     "x": 82,
+     "y": 30
+    }
+   ],
+   "sign": "TRAP: PINNED CERT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: pinned certificates from the source instance won't be valid on the target.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Ada runs Hyperforce Assistant. It scans code for hard-coded instance references.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72
+    },
+    {
+     "id": "magnifier",
+     "x": 25,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: ASSISTANT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex unpins and drops the instance URLs. Ada sips.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 50
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Starting July 1, 2026, Hyperforce migrations can no longer be deferred.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "migrations can no longer be deferred"
+  },
+  {
+   "claim": "Pinned certificates from the source instance aren't valid on the target.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "pinned certificates from the source instance aren't valid on the target"
+  },
+  {
+   "claim": "Hyperforce Assistant scans code for hard-coded instance references.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "scan code for hard-coded instance references"
+  },
+  {
+   "claim": "Preparation includes removing instance-specific URLs and certificate pinning.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "Remove instance-specific URLs and certificate pinning"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce.md",
+   "id": "kt:hyperforce",
+   "title": "Hyperforce",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6170510c17cee881b9ca8f179b32557302aa7b92"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

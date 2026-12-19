@@ -1,0 +1,155 @@
+{
+ "id": "cr-000408",
+ "title": "Describe access checks do not enforce security",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Describe access checks only report; to enforce CRUD and field-level security on records I'd use Apex user mode or stripInaccessible.",
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Checking describe isAccessible results enforces field-level security.",
+ "beats": [
+  {
+   "say": "Dex calls the describe access checks, so his code must be secure.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 68,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: DESCRIBE=FLS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: those methods only report access as booleans. They don't enforce it.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: REPORT ONLY",
+   "sfx": "boing"
+  },
+  {
+   "say": "To enforce it on records, use Apex user mode or strip inaccessible.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 30,
+     "y": 36,
+     "anim": "grow"
+    },
+    {
+     "id": "mask",
+     "x": 82,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Keep describes for UI decisions and metadata discovery. Dex takes notes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 46
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Describe permission methods only report access as booleans; they do not enforce it.",
+   "source": "articles/development/apex-schema-describe-methods.md",
+   "evidence": "the permission methods only report access as booleans; they do not enforce it"
+  },
+  {
+   "claim": "Enforcing CRUD and field-level security on records is a different job from describes.",
+   "source": "articles/development/apex-schema-describe-methods.md",
+   "evidence": "For enforcing CRUD and field-level security on the records themselves"
+  },
+  {
+   "claim": "For record enforcement, use Apex user mode and Security.stripInaccessible.",
+   "source": "articles/development/apex-schema-describe-methods.md",
+   "evidence": "look at Apex user mode and Security.stripInaccessible instead"
+  },
+  {
+   "claim": "Keep describes for UI decisions and metadata discovery.",
+   "source": "articles/development/apex-schema-describe-methods.md",
+   "evidence": "keep describes for UI decisions and metadata discovery"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-schema-describe-methods.md",
+   "id": "kt:apex-schema-describe-methods",
+   "title": "Apex Schema Describe Methods",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "7141de7e66341d709001316ca929087b397d3e40"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

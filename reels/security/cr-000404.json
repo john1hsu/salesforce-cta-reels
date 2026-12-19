@@ -1,0 +1,150 @@
+{
+ "id": "cr-000404",
+ "title": "Regex scrubbing instead of a bind variable",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "I'd pass user input into SOQL with bind variables, not regex sanitising; Pattern quote only makes text literal inside a regex.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A search box feeds user text into a query. Dex scrubs it with regex.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: REGEX SCRUB",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie winces. Pattern quote makes text literal inside a regex, not inside SOQL.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 48,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Untrusted text reaching a query string is exactly the injection risk.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 48,
+     "anim": "spin"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, a bind variable. Dex deletes his regex, a little sadly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 36,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: BIND IT",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "To put user input safely into a query, prefer bind variables over hand-built regex sanitising.",
+   "source": "articles/development/apex-pattern-and-matcher-classes.md",
+   "evidence": "prefer bind variables over hand-built regex sanitising"
+  },
+  {
+   "claim": "Pattern.quote() only makes text literal inside a regex, not inside SOQL.",
+   "source": "articles/development/apex-pattern-and-matcher-classes.md",
+   "evidence": "Pattern.quote() only makes text literal inside a regex, not inside SOQL"
+  },
+  {
+   "claim": "SOQL injection is the risk that arises when untrusted text reaches a query string.",
+   "source": "articles/development/apex-pattern-and-matcher-classes.md",
+   "evidence": "the risk that arises when untrusted text reaches a query string"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-pattern-and-matcher-classes.md",
+   "id": "kt:apex-pattern-and-matcher-classes",
+   "title": "Apex Pattern and Matcher Classes",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "eb4ae716a5edab51114b692ae6f12c11ad63712c"
+  }
+ ],
+ "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}
