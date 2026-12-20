@@ -1,0 +1,158 @@
+{
+ "id": "cr-000414",
+ "title": "A deleted field still holds its slot",
+ "style": "myth",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Deleted fields count against allocations for up to fifteen days, so I treat field count as a budget on wide objects.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "gus",
+  "dex",
+  "ada"
+ ],
+ "myth": "Deleting a custom field immediately frees its slot in the object's field allocation.",
+ "beats": [
+  {
+   "say": "Account hits its custom field limit. Penny wants one more.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "gus",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Dex: easy, I'll delete an old field to free a slot.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: INSTANT SLOT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Deleted fields linger up to fifteen days, still counted.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED: 15 DAYS",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada sips: Performance and Unlimited can Purge to start the hard delete at once. Still, budget fields.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 55
+    },
+    {
+     "id": "chart",
+     "x": 60,
+     "y": 30
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A deleted custom field and its data are kept for up to 15 days.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "A deleted field and its data are kept for up to 15 days"
+  },
+  {
+   "claim": "Until hard-deleted, a deleted field keeps counting against the field allocations.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "keep counting against both the overall field allocation and the allocation for its type"
+  },
+  {
+   "claim": "In Performance and Unlimited editions, Purge starts the hard delete of a deleted field immediately.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "In Performance and Unlimited, Purge starts the hard delete immediately"
+  },
+  {
+   "claim": "Treat field count as a budget on wide objects such as Account and Opportunity.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "treat field count as a budget on wide objects such as Account"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-fields.md",
+   "id": "kt:custom-fields",
+   "title": "Custom Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "41e114027382644fc8347a0ddda9e7e61d862119"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active",
+ "supersedes": "cr-000291"
+}

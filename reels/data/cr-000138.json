@@ -148,11 +148,12 @@
    "title": "Polymorphic Relationships",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "e33c365926c1bd2f7e83ca466f461b721267cca7"
+   "blob": "73702197a4875ad748e973d82aaf142adedaf1e9"
   }
  ],
- "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

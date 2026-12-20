@@ -1,0 +1,147 @@
+{
+ "id": "cr-000417",
+ "title": "An org design that ignores the enterprise",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I settle org strategy and systems of record against the enterprise target state, since they're portfolio questions, not one platform's.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex pitches a gleaming org design that ignores every other enterprise system.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: CRM ISLAND",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But single versus multi org, and each system of record, are portfolio questions.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 50,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: start from the enterprise team's principles, target state and governance checkpoints.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 75
+    }
+   ],
+   "sign": "FIX: FIT THE EA",
+   "sfx": "coin"
+  },
+  {
+   "say": "Then show how your org, integrations and data model fit in.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 55,
+     "y": 35,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Decisions such as single-org versus multi-org and the system of record for each data entity are settled at the enterprise architecture level.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "decisions such as single-org versus multi-org, the system of record for each data entity"
+  },
+  {
+   "claim": "Those questions concern the whole portfolio, not one platform.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "Those questions concern the whole portfolio, not one platform"
+  },
+  {
+   "claim": "The enterprise architecture team supplies the principles, target state and governance checkpoints.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "the enterprise architecture team supplies the principles, target state and governance checkpoints"
+  },
+  {
+   "claim": "The Salesforce team shows how its org design, integrations and data model fit the enterprise's systems and target state.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "how its org design, integrations and data model fit the enterprise's systems"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/enterprise-architecture.md",
+   "id": "kt:enterprise-architecture",
+   "title": "Enterprise Architecture",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "ee3a2d57ba3ab2d8fb3d63539a8499a7f8c38154"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

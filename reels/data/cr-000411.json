@@ -158,11 +158,12 @@
    "title": "Data 360 Segmentation",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "8c712885d99155ceaedb2cfe23c099cd24dcf11c"
+   "blob": "77a8f91aa12d2647606e590eba1bf29d62887385"
   }
  ],
- "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
  "verified_release": "Winter '27",
  "created": "2026-12-19",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

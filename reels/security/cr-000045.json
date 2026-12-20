@@ -158,11 +158,12 @@
    "title": "Classic Encryption",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "a4202a6d7d410332586aba6d5b61414d8bd353f6"
+   "blob": "989e1ace8c0ea38f2057553d65a9a4508f550e2b"
   }
  ],
- "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

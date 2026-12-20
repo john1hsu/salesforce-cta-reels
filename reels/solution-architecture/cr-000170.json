@@ -145,11 +145,12 @@
    "title": "Context Service",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "6ef7ea14e5b51b02d14fa576a5f0849a9dd3af52"
+   "blob": "fcbdae9b6a06c0e030cf9ac084d3081b09f71b8b"
   }
  ],
- "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
  "verified_release": "Winter '27",
  "created": "2026-12-07",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

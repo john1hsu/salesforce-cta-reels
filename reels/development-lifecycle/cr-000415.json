@@ -1,0 +1,134 @@
+{
+ "id": "cr-000415",
+ "title": "An enum switch with no when else",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "development"
+ ],
+ "board_line": "Every switch on a packaged enum gets a final when else, because a later package version can add values.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex switches on a managed package's status enum. One branch per value, nothing else.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The package upgrades and adds a value. Nothing matches, so no code runs.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 72,
+     "anim": "drop"
+    },
+    {
+     "id": "cactus",
+     "x": 90
+    }
+   ],
+   "sign": "TRAP: NO ELSE",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: end with a when else block. New values still land somewhere.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85
+    }
+   ],
+   "sign": "FIX: WHEN ELSE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips coffee and adds it to the review checklist.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If no when value matches and there is no when else, no code runs; when present, when else must be the final block.",
+   "source": "articles/development/apex-switch-statement.md",
+   "evidence": "no code runs; when present, when else must be the final block"
+  },
+  {
+   "claim": "A when else is recommended for enums, especially from managed packages, because a later version can add values.",
+   "source": "articles/development/apex-switch-statement.md",
+   "evidence": "is recommended for enums, especially from managed packages, since a later version can add values"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-switch-statement.md",
+   "id": "kt:apex-switch-statement",
+   "title": "Apex Switch Statement",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "39092b682251fe628acadac6b9de88f7fc4ce455"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

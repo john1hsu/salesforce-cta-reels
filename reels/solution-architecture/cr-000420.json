@@ -1,0 +1,139 @@
+{
+ "id": "cr-000420",
+ "title": "Data 360 signal or CRM record change",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I use a Data Cloud-triggered flow when the signal lives in Data 360, and a record-triggered flow when the change is on a CRM record.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny: when a loyalty tier hits Diamond in Data 360, email the guest.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "The signal lives in Data 360, so Archie picks a Data Cloud-triggered flow.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 85,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DC FLOW VS RTF",
+   "sfx": "coin"
+  },
+  {
+   "say": "Change on a CRM record, Data 360 just for lookups? Record-triggered flow.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 75
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus warns: oversized records get skipped with no error on the flow.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a Data Cloud-triggered flow when a Data 360 signal, such as a tier change, should create or update CRM records or notify people.",
+   "source": "articles/data-cloud-and-ai/data-cloud-triggered-flows.md",
+   "evidence": "Use a Data Cloud-triggered flow when a Data 360 signal"
+  },
+  {
+   "claim": "Use a record-triggered flow when the change happens on a CRM record and Data 360 only supplies lookup data.",
+   "source": "articles/data-cloud-and-ai/data-cloud-triggered-flows.md",
+   "evidence": "record-triggered flow when the change happens on a CRM record and Data 360"
+  },
+  {
+   "claim": "Records over the data change event size limit are skipped with no error on the flow.",
+   "source": "articles/data-cloud-and-ai/data-cloud-triggered-flows.md",
+   "evidence": "Records over the limit are skipped with no error on the flow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-cloud-triggered-flows.md",
+   "id": "kt:data-cloud-triggered-flows",
+   "title": "Data Cloud-Triggered Flow",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "1c449adb12c4b7f25cb11fc08d9db71716cd53b5"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

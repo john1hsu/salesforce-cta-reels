@@ -1,0 +1,145 @@
+{
+ "id": "cr-000421",
+ "title": "Fulfillment plan per order or one fixed process",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "For fulfillment I'd use DRO: it generates each order's plan from decomposition, so one plan serves a family of similar products.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny sells laptop bundles, licences and warranties. Every order needs different fulfillment steps.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex sketches one giant fixed process for everything.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: Dynamic Revenue Orchestrator generates a plan per order, from decomposition and fulfillment scenarios.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 85,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DRO VS FIXED PLAN",
+   "sfx": "coin"
+  },
+  {
+   "say": "Many catalog products share one technical product, so one plan serves the whole family.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 55,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A DRO plan is generated per order from decomposition output and product fulfillment scenarios.",
+   "source": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "evidence": "a DRO plan is generated per order from decomposition output and product fulfillment scenarios"
+  },
+  {
+   "claim": "A DRO plan is not designed as one fixed process, unlike the general-purpose Flow Orchestrator.",
+   "source": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "evidence": "not designed as one fixed process"
+  },
+  {
+   "claim": "Many commercial products can decompose to the same technical product, so one fulfillment plan can serve a whole family of similar products.",
+   "source": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "evidence": "one fulfillment plan can serve a whole family of similar products"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "id": "kt:dynamic-revenue-orchestrator",
+   "title": "Dynamic Revenue Orchestrator",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "4da20d9bfa68100e16be6861999d03814e438b2e"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

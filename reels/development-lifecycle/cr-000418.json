@@ -1,0 +1,139 @@
+{
+ "id": "cr-000418",
+ "title": "A test suite that never learns new classes",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd use wildcard patterns in test suites, because a suite lists class names and leaves new test classes out otherwise.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds a billing test suite, naming every class one by one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "New billing tests arrive. The suite never runs them.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "anim": "bob"
+    },
+    {
+     "id": "fridge",
+     "x": 90
+    }
+   ],
+   "sign": "TRAP: FROZEN LIST",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: put a wildcard pattern in the suite file, so new tests get caught.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 85,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: WILDCARD",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips coffee: keep the suite beside its classes, so reviewers spot a dropped test.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 72
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A suite lists class names, so new test classes are left out unless someone adds them or a wildcard pattern catches them.",
+   "source": "articles/devops-and-alm/apex-test-suites.md",
+   "evidence": "test classes are left out unless someone adds them or a wildcard pattern catches"
+  },
+  {
+   "claim": "A deployed suite's class name entries may use wildcard patterns.",
+   "source": "articles/devops-and-alm/apex-test-suites.md",
+   "evidence": "entries may use wildcards: a pattern such as"
+  },
+  {
+   "claim": "Keep the suite file next to its classes so reviewers see when a test is added or dropped.",
+   "source": "articles/devops-and-alm/apex-test-suites.md",
+   "evidence": "next to its classes so reviewers see when a test is added or dropped"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-test-suites.md",
+   "id": "kt:apex-test-suites",
+   "title": "Apex Test Suites",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "682b6ac55bdfce3942565fb1d56aa4a54c83960a"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

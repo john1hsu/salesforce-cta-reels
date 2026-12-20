@@ -1,0 +1,158 @@
+{
+ "id": "cr-000419",
+ "title": "An orchestrator refreshing CRM Analytics",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd trigger CRM Analytics refreshes from the orchestrator through its REST API, pinned to an explicit API version.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's nightly orchestrator must refresh CRM Analytics before morning.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "anim": "pulse"
+    },
+    {
+     "id": "chart",
+     "x": 88
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: how does an outside orchestrator start that refresh?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the CRM Analytics REST API starts a dataflow job; a recipe passes its target dataflow.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And we pin an explicit API version, each supported at least three years.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 55,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PIN THE VERSION",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use the CRM Analytics REST API to automate data refreshes from an orchestrator.",
+   "source": "articles/integration/crm-analytics-rest-api.md",
+   "evidence": "for example to automate data refreshes from an orchestrator"
+  },
+  {
+   "claim": "The API starts a dataflow job; for a recipe, you pass its target dataflow ID.",
+   "source": "articles/integration/crm-analytics-rest-api.md",
+   "evidence": "for a recipe, pass its target dataflow ID"
+  },
+  {
+   "claim": "Pin an explicit API version in the URI.",
+   "source": "articles/integration/crm-analytics-rest-api.md",
+   "evidence": "pin an explicit API version in the URI"
+  },
+  {
+   "claim": "The platform's end-of-life policy supports each API version for at least three years.",
+   "source": "articles/integration/crm-analytics-rest-api.md",
+   "evidence": "which supports each version for at least three years"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/crm-analytics-rest-api.md",
+   "id": "kt:crm-analytics-rest-api",
+   "title": "CRM Analytics REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "c2b9d2cb7306245efe38000af7214128075b3535"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

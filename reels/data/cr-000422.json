@@ -1,0 +1,149 @@
+{
+ "id": "cr-000422",
+ "title": "The weekly export is not a recovery plan",
+ "style": "myth",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "The weekly export is a snapshot, not recovery; for scheduled, restorable backups I'd use Backup and Recover or an AppExchange tool.",
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "The weekly Data Export on its own is a complete backup and recovery plan.",
+ "beats": [
+  {
+   "say": "Penny: we run the weekly export, so backup is done!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70
+    }
+   ],
+   "sign": "MYTH: IT'S BACKUP",
+   "sfx": "jump"
+  },
+  {
+   "say": "Busted. It's a point-in-time snapshot with no automated recovery tools.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 85,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: it can't restore related records across objects, or roll back metadata.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 30,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "For scheduled, restorable backups, he reaches for Backup and Recover or an AppExchange tool.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 20,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Data Export service is not a recovery solution.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "It is not a recovery solution"
+  },
+  {
+   "claim": "Weekly exports are manual, point-in-time snapshots without automated recovery tools.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "manual, point-in-time snapshots without automated recovery tools"
+  },
+  {
+   "claim": "Weekly exports can't restore related records across objects or roll back metadata.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "can't restore related records across objects or roll back metadata"
+  },
+  {
+   "claim": "For scheduled, restorable backups, use Backup & Recover or an AppExchange tool.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "for scheduled, restorable backups, use Backup & Recover or an AppExchange tool"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-export-service.md",
+   "id": "kt:data-export-service",
+   "title": "Data Export Service",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e692c584358ea98e2f4f5bdf873d75208848e5a5"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "cr-000416",
+ "title": "All Hyperforce checks green, so ready?",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd run the Hyperforce Assistant in a sandbox first, then cover allowlists, certificate pinning and job timing beyond its checks.",
+ "backdrop": "space",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Before the Hyperforce move, Archie runs Verify in a sandbox, fixes the flags, then repeats in production.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno asks: every check is green. So you're ready?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 85,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: passing the checks isn't the whole job. We review IP allowlists and remove certificate pinning.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 55,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "And no large jobs within seventy-two hours.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 55,
+     "anim": "spin"
+    }
+   ],
+   "sign": "72 HRS CLEAR",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Run Verify in a sandbox, fix what it flags, then repeat in production before the date.",
+   "source": "articles/platform-architecture/hyperforce-assistant.md",
+   "evidence": "run Verify in a sandbox, fix what it flags, then repeat in production"
+  },
+  {
+   "claim": "Passing the Hyperforce Assistant checks is not the whole preparation job.",
+   "source": "articles/platform-architecture/hyperforce-assistant.md",
+   "evidence": "Passing the checks is not the whole job"
+  },
+  {
+   "claim": "Help guidance also asks admins to review IP allowlists, remove certificate pinning and avoid large jobs within 72 hours of the window.",
+   "source": "articles/platform-architecture/hyperforce-assistant.md",
+   "evidence": "review IP allowlists, remove certificate pinning and avoid large jobs within 72 hours"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce-assistant.md",
+   "id": "kt:hyperforce-assistant",
+   "title": "Hyperforce Assistant",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "07f3a56ebeb79f0a7707074e09afecbf73e9453c"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

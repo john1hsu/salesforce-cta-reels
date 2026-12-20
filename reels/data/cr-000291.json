@@ -153,5 +153,6 @@
  "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "active"
+ "status": "superseded",
+ "superseded_by": "cr-000414"
 }

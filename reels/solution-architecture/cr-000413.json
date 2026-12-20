@@ -1,0 +1,159 @@
+{
+ "id": "cr-000413",
+ "title": "Why extend the standard context definition",
+ "style": "defend",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I'd extend the standard context definition so it keeps getting Industry Cloud updates, and clone only when I need full edit control.",
+ "backdrop": "ballroom",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: you extended the standard context definition. Why not clone it?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 26
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: an extension inherits the standard parts read-only and gets Industry Cloud updates automatically.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 46,
+     "anim": "pulse"
+    },
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 22,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "A clone is fully editable, but we only needed additions.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 58
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Catch: if an automatic update fails, we can apply it by hand.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An extended standard definition inherits the standard nodes, attributes and mappings as read-only.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "inherits the standard nodes, attributes and mappings as read-only"
+  },
+  {
+   "claim": "An extended definition receives Industry Cloud updates automatically.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "receives Industry Cloud updates automatically"
+  },
+  {
+   "claim": "You can clone a standard or custom definition into a fully editable copy.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "Clone a standard or custom definition into a fully editable copy"
+  },
+  {
+   "claim": "If an automatic update to an extended definition fails, you have the option to update it manually.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "If an automatic update fails, you have the option to update it manually"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/context-service.md",
+   "id": "kt:context-service",
+   "title": "Context Service",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "fcbdae9b6a06c0e030cf9ac084d3081b09f71b8b"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active",
+ "supersedes": "cr-000171"
+}

@@ -144,11 +144,12 @@
    "title": "Data 360 Limits and Guidelines",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "a7fe6f52d94457272bc65ed404ab07a66f2d65d7"
+   "blob": "eb2c5b84df39e11e1b8296cf7236909b67694c40"
   }
  ],
- "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

@@ -1,0 +1,153 @@
+{
+ "id": "cr-000412",
+ "title": "Lifetime value now, browsing nudge in minutes",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "Calculated insights for reusable metrics like lifetime value; streaming only for minute-level calls where Count or Sum suffices.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants lifetime value per customer, and a nudge for heavy browsers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: lifetime value is a calculated insight, reusable across many sources.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 28,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 20
+    }
+   ],
+   "sign": "CALC VS STREAMING",
+   "sfx": "coin"
+  },
+  {
+   "say": "The nudge must fire within minutes. That's a streaming insight.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus adds a condition: only if Count or Sum measures will do.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "sign": "COUNT OR SUM?",
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a calculated insight when a metric spans many records or sources and has to be reused.",
+   "source": "articles/data-cloud-and-ai/calculated-insights.md",
+   "evidence": "when a metric spans many records or sources and has to be reused"
+  },
+  {
+   "claim": "Lifetime value per unified profile is an example of a calculated insight.",
+   "source": "articles/data-cloud-and-ai/calculated-insights.md",
+   "evidence": "for example lifetime value, order counts or engagement scores per unified profile"
+  },
+  {
+   "claim": "Use a streaming insight only when a decision must be made within minutes.",
+   "source": "articles/data-cloud-and-ai/calculated-insights.md",
+   "evidence": "Use a streaming insight only when a decision must be made within minutes"
+  },
+  {
+   "claim": "Use a streaming insight only when a decision must be made within minutes and Count or Sum measures are enough.",
+   "source": "articles/data-cloud-and-ai/calculated-insights.md",
+   "evidence": "and the Count or Sum measures are enough"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/calculated-insights.md",
+   "id": "kt:calculated-insights",
+   "title": "Calculated Insights",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "9d20e0772bf3636b79e20ff9648971087979451b"
+  }
+ ],
+ "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active",
+ "supersedes": "cr-000252"
+}
