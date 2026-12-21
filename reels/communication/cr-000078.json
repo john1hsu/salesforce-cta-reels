@@ -172,11 +172,12 @@
    "title": "Hypercare",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "8beefcc1b12c41f2b10d41f43eb02536cce9b6f1"
+   "blob": "891f9a373722bf894beed67a9724d59e861b0146"
   }
  ],
- "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "source_commit": "123e1d1c7f3ce24fec9417282c119f5ae62df24d",
  "verified_release": "Winter '27",
  "created": "2026-12-02",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

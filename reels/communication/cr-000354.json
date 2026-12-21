@@ -174,11 +174,12 @@
    "title": "Project Estimation",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "9b6d6d014f9977cb224ced94537dc2550c21daf4"
+   "blob": "b0e7f155873b0810882f7bc0ae0a65a82ec6b792"
   }
  ],
- "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "source_commit": "123e1d1c7f3ce24fec9417282c119f5ae62df24d",
  "verified_release": "Winter '27",
  "created": "2026-12-17",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

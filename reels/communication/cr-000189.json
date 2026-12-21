@@ -148,5 +148,6 @@
  "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "active"
+ "status": "retired",
+ "retired_reason": "source article removed from the knowledge graph as off-topic for the CTA (generic project management)"
 }

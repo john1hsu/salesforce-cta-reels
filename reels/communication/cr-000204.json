@@ -152,11 +152,12 @@
    "title": "Success Metrics and KPIs",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "b1632072c09417fe8b0d883590859a09dce01d68"
+   "blob": "b80097893fdc85968d417f07e60c6724c2190020"
   }
  ],
- "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "source_commit": "123e1d1c7f3ce24fec9417282c119f5ae62df24d",
  "verified_release": "Winter '27",
  "created": "2026-12-09",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }
