@@ -142,11 +142,12 @@
    "title": "Sandbox Types",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "d81a22838abe1cfed45105ec235e97b97948565a"
+   "blob": "1d9b64ae402051f97e4ecfe7ccc60bc131eae23f"
   }
  ],
- "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-18",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

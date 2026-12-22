@@ -156,11 +156,12 @@
    "title": "Data Skew",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "cadacb4348fb2d82a3176b989a2c963d61316931"
+   "blob": "b0142078c2527ea8ee36144205faaa73417a8f4b"
   }
  ],
- "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

@@ -145,11 +145,12 @@
    "title": "Record-Triggered Flow",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "3ec0295bbbc6bd6d8a4362283c943617baef3931"
+   "blob": "8abb4df44402253362f3161908b97a2d5ee201dc"
   }
  ],
- "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

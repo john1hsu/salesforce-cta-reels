@@ -126,11 +126,12 @@
    "title": "Query Optimizer Selectivity",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "bba9a2828b23bdc1881ba0170403adb3957bc830"
+   "blob": "443402403b0c94a913b7d1e9871fa9cb61fd00c5"
   }
  ],
- "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

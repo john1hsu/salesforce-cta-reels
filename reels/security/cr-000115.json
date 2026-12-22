@@ -151,11 +151,12 @@
    "title": "Einstein Trust Layer",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "ef070e152c93350d4c3aa1ccea4a1f1cfba27792"
+   "blob": "4c636e84d1fadc4f32ff011a91a942dfe9f5b61f"
   }
  ],
- "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-04",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

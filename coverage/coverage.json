@@ -1,9 +1,9 @@
 {
  "reels_in_feed": 408,
  "by_status": {
-  "active": 392,
+  "active": 402,
   "retired": 11,
-  "stale": 16,
+  "stale": 6,
   "superseded": 4
  },
  "articles_covered": 392,

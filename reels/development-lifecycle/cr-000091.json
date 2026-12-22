@@ -153,11 +153,12 @@
    "title": "Kanban",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "1aed4868755d785835cfdb33c92bf9ca43814a09"
+   "blob": "76dc4a6da609a0b8defd1f42a04a30e22023aeb2"
   }
  ],
- "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

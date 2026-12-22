@@ -160,11 +160,12 @@
    "title": "Composite API",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "8e67578a881b2a48f8e1b948305fc3cefbec0b25"
+   "blob": "087806317d47e0e606e0dd794c0c76ed096963ee"
   }
  ],
- "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-09",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

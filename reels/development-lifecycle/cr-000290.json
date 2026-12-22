@@ -147,12 +147,12 @@
    "title": "Waterfall Delivery",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "0201d808bcdd3a333a693be8c211bc5df0ef1be8"
+   "blob": "de02a42013d2c73783b20025cfcda516e9c76ca2"
   }
  ],
- "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "stale",
- "verified": "2026-12-16"
+ "status": "active",
+ "verified": "2026-12-22"
 }

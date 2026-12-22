@@ -149,11 +149,12 @@
    "title": "Hybrid Delivery",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "0638e30b804ce5e8df4ae975a56be873cb417e19"
+   "blob": "1ac5f3c9057fa7700509e75db22e6dc51119b8db"
   }
  ],
- "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-16",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

@@ -144,11 +144,12 @@
    "title": "Process Automation",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "82c92557919af3d3845423780ce300929c8f215e"
+   "blob": "a453210489df054b86f3286af9a47bf2a0aa9c20"
   }
  ],
- "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

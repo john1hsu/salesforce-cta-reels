@@ -158,11 +158,12 @@
    "title": "Lookup vs. Master-Detail Relationships",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "a4c58ed6d5cd847270520ae8008b7a81993ceb90"
+   "blob": "4e0c69c9d423528e6cf6ddc567199bb5f4672f65"
   }
  ],
- "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-04",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

@@ -148,12 +148,12 @@
    "title": "Object Relationships",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "44c3337a7809c84258b71d42f59cb81e7929c2a5"
+   "blob": "9eef8fac2cac50389531a5db657d85b6084a5fcf"
   }
  ],
- "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
  "status": "active",
- "verified": "2026-12-20"
+ "verified": "2026-12-22"
 }
