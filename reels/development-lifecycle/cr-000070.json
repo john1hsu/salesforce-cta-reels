@@ -153,11 +153,12 @@
    "title": "Environment Strategy",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "f948cd269fdbff8fd8cf94b77aacc21f612d0300"
+   "blob": "12f96a83895e52503b3ca281652964bcc1116ac4"
   }
  ],
- "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-02",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

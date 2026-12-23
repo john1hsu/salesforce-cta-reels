@@ -161,11 +161,12 @@
    "title": "Record Locking",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "9d2cbb847859b6e750e4764a25416d4e7c389219"
+   "blob": "f613b9c6dadb52d2b873c5a24baff06551cffae6"
   }
  ],
- "source_commit": "59775e3e3faeafd8077879e59a47a83914a66e9f",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-09",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

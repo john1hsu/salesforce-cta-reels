@@ -147,12 +147,12 @@
    "title": "Platform Events",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "01de9d70bd0301d35b4352c0dca4acae3576bcb8"
+   "blob": "bc589b91238414ce4631e8c6a3d062d7781a7230"
   }
  ],
- "source_commit": "f4fb75534b87f5de872830cc76ec06329f278106",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
  "status": "active",
- "verified": "2026-12-22"
+ "verified": "2026-12-23"
 }

@@ -150,11 +150,12 @@
    "title": "REST API",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "0754fb2c536af607663316c0c1f4143de2358654"
+   "blob": "2eb51343e1fc7c022bda8ef69bda7acfdaaadd08"
   }
  ],
- "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-16",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

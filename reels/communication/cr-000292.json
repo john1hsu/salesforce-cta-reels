@@ -166,11 +166,12 @@
    "title": "Salesforce Well-Architected Framework",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "f34357ad89a82131079d054eafe0b0532c7d5687"
+   "blob": "edff93a193ce68e93d278e4ffba665a8e757514b"
   }
  ],
- "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

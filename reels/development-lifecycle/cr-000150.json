@@ -136,11 +136,12 @@
    "title": "Metadata-Driven Architecture",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "fcde4a3f42a701ec566ee7f2112e1d1c8659c70c"
+   "blob": "18090655d90b887c5a5fcb977dc6abf10bbc7d3f"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

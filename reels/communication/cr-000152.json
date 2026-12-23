@@ -140,12 +140,12 @@
    "title": "Salesforce Certification Program",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "899f087ddda23601bbcadbbac28b2df5dd0fd0fc"
+   "blob": "977bf699a4b06f8f6ae9f33846b2ba4460bd344e"
   }
  ],
- "source_commit": "123e1d1c7f3ce24fec9417282c119f5ae62df24d",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
  "status": "active",
- "verified": "2026-12-21"
+ "verified": "2026-12-23"
 }

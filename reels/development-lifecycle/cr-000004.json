@@ -145,11 +145,12 @@
    "title": "Unlocked Packages",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "b907121e994e8f21467f184723b90b37c04b1548"
+   "blob": "37ef40c52016c01534281cfd362791f9d73619f1"
   }
  ],
- "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

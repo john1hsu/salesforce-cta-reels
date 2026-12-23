@@ -149,11 +149,12 @@
    "title": "Large Data Volumes",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "9f572399c388483719453c9b72cb423de92731a9"
+   "blob": "7ae277a3903a06f7aa74317ea749b953e836b6ab"
   }
  ],
- "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

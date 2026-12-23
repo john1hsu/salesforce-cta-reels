@@ -148,11 +148,12 @@
    "title": "Governor Limits",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "e782f2c498b1136ea90f5baed2344672e4e57cea"
+   "blob": "b538c860be1043401cf620863900c5aa847467c0"
   }
  ],
- "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
  "verified_release": "Winter '27",
  "created": "2026-12-02",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-23"
 }
