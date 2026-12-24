@@ -146,11 +146,12 @@
    "title": "Data Residency",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "6f5b6bd27b20b7f7bccb8dc333d2c003dce3132e"
+   "blob": "483725055e7b7df23d75f75d59564cca73eb58d5"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

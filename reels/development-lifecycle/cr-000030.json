@@ -155,11 +155,12 @@
    "title": "Test Data Factory",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "9264e9e0346946ef058f03cd4d56a20fa1755c18"
+   "blob": "a525c7cdaed6a400e10e58896ff781e1e579c175"
   }
  ],
- "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

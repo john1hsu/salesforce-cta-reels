@@ -159,11 +159,12 @@
    "title": "Salesforce Architecture Center",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "82d86b712a23ec1dda5cbb05962234e1d985545c"
+   "blob": "d0116dac18f3234c9bc312464997ab0aacd15f6f"
   }
  ],
- "source_commit": "fff455dafadba1fb9ad4507217f701aacd83e632",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

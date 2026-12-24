@@ -152,11 +152,12 @@
    "title": "Named Credentials",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "2f3245201749e51bd50641a02a911dc856391bc0"
+   "blob": "27226b48ff79bff5f8f219e69b19602ca2f97600"
   }
  ],
- "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-14",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

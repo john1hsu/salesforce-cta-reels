@@ -154,11 +154,12 @@
    "title": "Data Migration Strategy",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "1ed4603dba6832d9cb6646c789873c963da0b37e"
+   "blob": "078aa4e5879ed26d004aded5a890284acc056785"
   }
  ],
- "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

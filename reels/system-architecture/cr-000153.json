@@ -151,11 +151,12 @@
    "title": "Multitenancy",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "ef21718d84575e6f8cea665a527acfa88c07b663"
+   "blob": "12937f1ead21447f187b39457ea5dfed6ef91d19"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-24"
 }

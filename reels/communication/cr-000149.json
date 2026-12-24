@@ -161,11 +161,12 @@
    "title": "Salesforce Center of Excellence",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "fb91eeda88f9fbc8692e2ad2934b340a44e47123"
+   "blob": "26bf9c35da815401b3fd4fff94ef080d5680f2ec"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

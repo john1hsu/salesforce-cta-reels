@@ -153,11 +153,12 @@
    "title": "SOAP API",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "a12a1daedfe1c23e0b44b7d215260a1ada3447bd"
+   "blob": "0f2edf15ee7477055d53f7d62bcc98c1ff7fcecb"
   }
  ],
- "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "source_commit": "310aae97c732a48baa8bc07d3dd5c91e30eb264c",
  "verified_release": "Winter '27",
  "created": "2026-12-18",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }
