@@ -1,0 +1,160 @@
+{
+ "id": "cr-000427",
+ "title": "Adopting Blueprint does not govern the content",
+ "style": "myth",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Blueprint is a framework, so I'd still configure governance in Tableau through permissions, projects and certification.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Adopting Tableau Blueprint puts governance controls in place on its own.",
+ "beats": [
+  {
+   "say": "Dex plants a flag: we adopted Tableau Blueprint, so we're governed!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: IT GOVERNS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: Blueprint is a framework, not a product or enforced controls.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "You still configure governance in the platform: permissions, projects, certification.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 42,
+     "anim": "drop"
+    },
+    {
+     "id": "key",
+     "x": 56,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ad hoc work stays in sandbox projects, apart from certified content.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45
+    },
+    {
+     "id": "trophy",
+     "x": 58,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Tableau Blueprint is a framework, not a product or a set of enforced controls.",
+   "source": "articles/architecture-practice/tableau-blueprint.md",
+   "evidence": "It is a framework, not a product or a set of enforced controls"
+  },
+  {
+   "claim": "Governance still has to be configured in the platform through permissions, projects and certification.",
+   "source": "articles/architecture-practice/tableau-blueprint.md",
+   "evidence": "governance still has to be configured in the platform through permissions, projects and certification"
+  },
+  {
+   "claim": "Sandbox projects hold ad hoc, uncertified content apart from certified production content.",
+   "source": "articles/architecture-practice/tableau-blueprint.md",
+   "evidence": "sandbox projects holding ad hoc, uncertified content apart from certified production content"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/tableau-blueprint.md",
+   "id": "kt:tableau-blueprint",
+   "title": "Tableau Blueprint",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "d4ff6214b07b3fff9e30f011632197f096ef1e4f"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

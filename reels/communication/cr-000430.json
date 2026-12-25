@@ -1,0 +1,149 @@
+{
+ "id": "cr-000430",
+ "title": "Can the admin be the analyst too",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "On a large program I'd staff business analysis as a separate project role, leaving the admin on day-to-day operations.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny: our admin can gather requirements for the whole rollout. A quick one!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 90
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Business analysis is one of her fourteen core skills.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55
+    }
+   ],
+   "sign": "14 SKILLS",
+   "sfx": "coin"
+  },
+  {
+   "say": "But her job runs every day: users, data, security and analytics.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ADMIN VS BA",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: in a larger program, analysis is often a separate, project-based role.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Business analysis is one of the admin's 14 core skills.",
+   "source": "articles/architecture-practice/salesforce-administrator.md",
+   "evidence": "Business analysis is one of the admin's 14 core skills"
+  },
+  {
+   "claim": "The admin role is operational and continuous, keeping users, data, security and analytics working day to day.",
+   "source": "articles/architecture-practice/salesforce-administrator.md",
+   "evidence": "it keeps users, data, security and analytics working day to day"
+  },
+  {
+   "claim": "In larger programs business analysis is often a separate project-based role.",
+   "source": "articles/architecture-practice/salesforce-administrator.md",
+   "evidence": "in larger programs it is often a separate project-based role"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-administrator.md",
+   "id": "kt:salesforce-administrator",
+   "title": "Salesforce Administrator",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "33300053a0009836d63dc77bb9333515e5c11c49"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

@@ -1,0 +1,164 @@
+{
+ "id": "cr-000425",
+ "title": "Reports can wait for phase two",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I put analytics in the MVP and get dashboard mock-ups signed off before solution design, so the data model can produce them.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny: launch now, reports can wait for phase two. A quick one!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 55,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: PHASE TWO",
+   "sfx": "blip"
+  },
+  {
+   "say": "Next year, her research lead stitches about twenty exports, three days every quarter.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 68,
+     "anim": "drop"
+    },
+    {
+     "id": "clock",
+     "x": 82,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: analytics belongs in the minimum viable product.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Sign off dashboard mock-ups before design, so the data model can produce them.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIX: MOCKUPS FIRST",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Architects article calls for analytics to be part of the minimum viable product rather than a later phase.",
+   "source": "articles/architecture-practice/reporting-and-analytics-strategy.md",
+   "evidence": "analytics to be part of the minimum viable product"
+  },
+  {
+   "claim": "In the article's example, a head of research spent three days each quarter assembling a board report from about 20 exported reports.",
+   "source": "articles/architecture-practice/reporting-and-analytics-strategy.md",
+   "evidence": "three days each quarter assembling a board report from about 20 exported reports"
+  },
+  {
+   "claim": "Get stakeholder sign-off on report and dashboard mock-ups before solution design, so the data model is built to produce them.",
+   "source": "articles/architecture-practice/reporting-and-analytics-strategy.md",
+   "evidence": "so the data model is built to produce them"
+  },
+  {
+   "claim": "Stakeholder sign-off on report and dashboard mock-ups comes before solution design.",
+   "source": "articles/architecture-practice/reporting-and-analytics-strategy.md",
+   "evidence": "Get stakeholder sign-off on report and dashboard mock-ups before solution design"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/reporting-and-analytics-strategy.md",
+   "id": "kt:reporting-and-analytics-strategy",
+   "title": "Reporting and Analytics Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "cfac5b102139b08d64f6e91f016fa308780cc9c7"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

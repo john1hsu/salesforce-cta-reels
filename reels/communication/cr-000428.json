@@ -1,0 +1,154 @@
+{
+ "id": "cr-000428",
+ "title": "Where did that number come from",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I treat MVP posts as supporting sources and confirm every limit in the official documentation.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie quotes a limit from a community post. Juno writes a note.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: where does that number come from?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: an MVP's post pointed me there. MVPs are recognized experts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 38
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But posts are community content, so I confirmed it in the official docs.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 38,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "POST + DOCS",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MVPs are recognized product experts.",
+   "source": "articles/architecture-practice/salesforce-mvp-program.md",
+   "evidence": "MVPs are recognized product experts"
+  },
+  {
+   "claim": "MVP posts are still community content.",
+   "source": "articles/architecture-practice/salesforce-mvp-program.md",
+   "evidence": "Their posts are still community content"
+  },
+  {
+   "claim": "MVP posts are treated as supporting sources, with limits and behavior confirmed in official documentation.",
+   "source": "articles/architecture-practice/salesforce-mvp-program.md",
+   "evidence": "treats them as supporting sources and confirms limits and behavior in official documentation"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-mvp-program.md",
+   "id": "kt:salesforce-mvp-program",
+   "title": "Salesforce MVP Program",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "492ab29e508a76f2793616c87c8a06d9a72c94cc"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

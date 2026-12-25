@@ -148,12 +148,12 @@
    "title": "Junction Object",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "0bb3e955cdd0128f7307bdbfa31d402501d7d283"
+   "blob": "20d2305fb7f968d2dd22aba84e660e23ab610bdd"
   }
  ],
- "source_commit": "a3d88dec771bdece5d6d9c9f0748f02c5e2cf468",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
  "status": "active",
- "verified": "2026-12-20"
+ "verified": "2026-12-25"
 }

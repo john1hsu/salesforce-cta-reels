@@ -135,11 +135,12 @@
    "title": "Atlas Reasoning Engine",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "905c7bd0e2a2d6b7b4671bbe1da6ca7e731515b2"
+   "blob": "7b8aa4b7281722c74db5aa2bab4e5b773b677a64"
   }
  ],
- "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

@@ -1,0 +1,153 @@
+{
+ "id": "cr-000432",
+ "title": "A stack of credentials is not judgement",
+ "style": "myth",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Certifications prove knowledge; at the board I show judgement by justifying my design under questioning.",
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie",
+  "juno"
+ ],
+ "myth": "Holding the architect certifications proves you have the advisory judgement the role needs.",
+ "beats": [
+  {
+   "say": "Dex fans out his architect credentials. Proof I can advise anyone!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 38,
+     "anim": "spin"
+    },
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 42,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH: CERTS=ADVICE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: certifications validate knowledge, not the advisory judgement the role is hired for.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "That's why the review board exists: to test justifying a design under questioning.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Juno asks why not the other option. Dex drops the paper and reasons.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Certifications validate knowledge, not the advisory judgement the architect role is hired for.",
+   "source": "articles/architecture-practice/salesforce-architect.md",
+   "evidence": "Certifications validate knowledge, not the advisory judgement the role is hired for"
+  },
+  {
+   "claim": "The review board exists to test the ability to justify a design under questioning.",
+   "source": "articles/architecture-practice/salesforce-architect.md",
+   "evidence": "the review board exists precisely to test the ability to justify a design under questioning"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-architect.md",
+   "id": "kt:salesforce-architect",
+   "title": "Salesforce Architect",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "0b8d93a891e6cec8da8c44ec465606e58e1042b7"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

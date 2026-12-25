@@ -158,11 +158,12 @@
    "title": "Reports and Dashboards REST API",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "092609c2ca4ed4a9d59c771cbdacfa9288a033e2"
+   "blob": "944cacb20d94550ef79879cdf26d06df21325686"
   }
  ],
- "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-16",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

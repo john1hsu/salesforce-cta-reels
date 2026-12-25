@@ -145,11 +145,12 @@
    "title": "Data Breach Risk",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "3e24baf5a8744603eed47cc5d1ba908d80b8d483"
+   "blob": "eccc1ec2b4f7fec744e146a8df00fbf2c79ab57c"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

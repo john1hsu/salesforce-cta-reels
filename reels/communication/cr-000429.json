@@ -1,0 +1,147 @@
+{
+ "id": "cr-000429",
+ "title": "The volume number nobody checked",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I log significant assumptions, like unverified volumes, as risks with one owner and the impact if they prove false.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex sizes the whole design on Penny's volume number. Nobody checked it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TRAP: UNLOGGED",
+   "sfx": "blip"
+  },
+  {
+   "say": "An unverified volume target is a classic assumption to record.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 60,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie logs it as a risk: the assumption, and the impact if it proves false.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sign": "FIX: LOG AS RISK",
+   "sfx": "coin"
+  },
+  {
+   "say": "Each risk gets one named owner. Ada takes it, mug in hand.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 30
+    }
+   ],
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An unverified volume or performance target is a classic assumption to record.",
+   "source": "articles/architecture-practice/risk-and-assumption-logs.md",
+   "evidence": "an unverified volume or performance target in"
+  },
+  {
+   "claim": "Significant assumptions should be logged as risks, stating the assumption and the impact if it turns out to be false.",
+   "source": "articles/architecture-practice/risk-and-assumption-logs.md",
+   "evidence": "stating the assumption and the impact if it turns out to be false"
+  },
+  {
+   "claim": "Every risk needs one named owner.",
+   "source": "articles/architecture-practice/risk-and-assumption-logs.md",
+   "evidence": "Every risk needs one named owner with the authority or expertise"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/risk-and-assumption-logs.md",
+   "id": "kt:risk-and-assumption-logs",
+   "title": "Risk and Assumption Logs",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "b468aa5319f941b96ebab99e22b0b770361f6cc0"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

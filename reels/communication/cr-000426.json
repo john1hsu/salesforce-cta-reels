@@ -1,0 +1,158 @@
+{
+ "id": "cr-000426",
+ "title": "Two names in the Accountable column",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd give every RACI row exactly one Accountable, because two invite disputes and none means the work gets dropped.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny and Dex both sign off the data model. Two Accountables.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "TRAP: DOUBLE A",
+   "sfx": "blip"
+  },
+  {
+   "say": "Two invite disputes. None, and the work gets dropped.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie redraws it: one Accountable per row. Helpers become Support, not extra Responsibles.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 22
+    }
+   ],
+   "sign": "FIX: ONE A PER ROW",
+   "sfx": "coin"
+  },
+  {
+   "say": "Everyone agrees the grid before work starts. Handshakes all round.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 50
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Two names in the Accountable column invite disputes, and an empty Accountable column means work gets dropped.",
+   "source": "articles/architecture-practice/raci-matrix.md",
+   "evidence": "invite disputes and an empty A column means work gets dropped"
+  },
+  {
+   "claim": "Only one Accountable is allowed per row.",
+   "source": "articles/architecture-practice/raci-matrix.md",
+   "evidence": "Cornell allows only one A per row"
+  },
+  {
+   "claim": "Prefer one Responsible and mark helpers as Support.",
+   "source": "articles/architecture-practice/raci-matrix.md",
+   "evidence": "prefer one R and mark helpers as Support"
+  },
+  {
+   "claim": "Agreement on responsibilities should be settled before work starts.",
+   "source": "articles/architecture-practice/raci-matrix.md",
+   "evidence": "settle it before work starts"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/raci-matrix.md",
+   "id": "kt:raci-matrix",
+   "title": "RACI Matrix",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "703de8fd160c890b483681b88799dcf7851955ff"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

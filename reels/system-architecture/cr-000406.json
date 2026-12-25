@@ -148,11 +148,12 @@
    "title": "Hyperforce",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "6170510c17cee881b9ca8f179b32557302aa7b92"
+   "blob": "6fa11fcf97e6573d8521bdcfa2818bd0dd6142ce"
   }
  ],
- "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-19",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-25"
 }

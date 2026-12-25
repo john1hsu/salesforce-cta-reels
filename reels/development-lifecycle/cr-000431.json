@@ -1,0 +1,149 @@
+{
+ "id": "cr-000431",
+ "title": "Planning Intervals that ignore the release calendar",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "Under SAFe, I'd fit each Planning Interval and change freeze around Salesforce's three major releases a year.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's company runs SAFe. Dex plans the next interval without a glance at the platform calendar.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: NO CALENDAR",
+   "sfx": "blip"
+  },
+  {
+   "say": "But Salesforce ships three major releases a year, on a fixed seasonal schedule.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 60,
+     "y": 38,
+     "anim": "drop"
+    }
+   ],
+   "sign": "3 RELEASES/YR",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: fit the intervals and change freezes around those releases.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 38
+    }
+   ],
+   "sign": "FIX: PI + RELEASES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Then the planning board surfaces shared objects and deployment order early.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce ships three major releases a year.",
+   "source": "articles/architecture-practice/scaled-agile-framework.md",
+   "evidence": "Salesforce now ships three major releases a year"
+  },
+  {
+   "claim": "A SAFe program on the platform has to fit its PIs and change freezes around the fixed seasonal release schedule.",
+   "source": "articles/architecture-practice/scaled-agile-framework.md",
+   "evidence": "has to fit its PIs and change freezes around that fixed seasonal schedule"
+  },
+  {
+   "claim": "The ART planning board surfaces cross-team dependencies early, such as shared objects and the order of metadata deployments.",
+   "source": "articles/architecture-practice/scaled-agile-framework.md",
+   "evidence": "shared objects, integrations and the order of metadata deployments between teams"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/scaled-agile-framework.md",
+   "id": "kt:scaled-agile-framework",
+   "title": "Scaled Agile Framework",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "99b622dfded980c0748cff9c574057b07662cba9"
+  }
+ ],
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

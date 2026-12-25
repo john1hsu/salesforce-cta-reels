@@ -116,11 +116,12 @@
    "title": "Order of Execution",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "a753a212ed1580d3eaddc63c30d1033949d8833c"
+   "blob": "58febf73ada95e378544d6abd5cfd521a6b4eca1"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-25"
 }

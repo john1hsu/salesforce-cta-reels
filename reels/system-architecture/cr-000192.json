@@ -140,11 +140,12 @@
    "title": "LimitException",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "c369ae43dcbc10f497a4d2d91496245b6a3a35c5"
+   "blob": "e2949bae6cf1778c0ab0c6c36f0c8b41cdae8291"
   }
  ],
- "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-25"
 }

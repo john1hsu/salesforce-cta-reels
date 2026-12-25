@@ -162,11 +162,12 @@
    "title": "AgentExchange Security Review",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "5b74c5a5a77eb68ee8b488bdf1382deebe45c5db"
+   "blob": "a77a79464897306ff082257c588f4ea9adeacb39"
   }
  ],
- "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "source_commit": "23042f128169fd6a1399e0adbdef9efa61ec97fb",
  "verified_release": "Winter '27",
  "created": "2026-12-04",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }
