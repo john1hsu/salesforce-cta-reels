@@ -1,0 +1,163 @@
+{
+ "id": "cr-000445",
+ "title": "Required delivery passwords and public links",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "I treat public links as a security decision: restrict who creates them, add expiries, and audit them with Event Monitoring.",
+ "backdrop": "mailroom",
+ "cast": [
+  "bolt",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt sets delivery passwords to required, org-wide, and announces every link is locked.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 60,
+     "y": 35,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 45
+    }
+   ],
+   "sign": "TRAP: REQUIRED PW",
+   "sfx": "blip"
+  },
+  {
+   "say": "Not quite. That required setting isn't enforced on public links.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Ada treats link creation as a security call, and restricts who may create them.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: RESTRICT IT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Add expiries, and audit the distributions with SOQL and Event Monitoring.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 55
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The org-wide required password setting is not enforced on public links.",
+   "source": "articles/data-model/content-deliveries.md",
+   "evidence": "password setting is not enforced on public links"
+  },
+  {
+   "claim": "Treat creation of public links as a security decision: restrict the permission, prefer passwords and expiries.",
+   "source": "articles/data-model/content-deliveries.md",
+   "evidence": "public links as a security decision: restrict the permission, prefer passwords and expiries"
+  },
+  {
+   "claim": "Audit distributions with SOQL and Event Monitoring.",
+   "source": "articles/data-model/content-deliveries.md",
+   "evidence": "audit distributions with SOQL and Event Monitoring"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/content-deliveries.md",
+   "id": "kt:content-deliveries",
+   "title": "Content Deliveries",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "51a92b115fe4a26945727d90f7a962ecf490c44d"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

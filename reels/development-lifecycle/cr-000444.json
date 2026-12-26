@@ -1,0 +1,158 @@
+{
+ "id": "cr-000444",
+ "title": "The emergency fix made straight in production",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "After an emergency production fix, I'd track it into source control, or the next deployment from source can overwrite it.",
+ "backdrop": "wild-west",
+ "cast": [
+  "juno",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: an urgent fix went straight into production. What happens next?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the repo doesn't know that fix yet, so we bring it into source control.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SOURCE = TRUTH",
+   "sfx": "coin"
+  },
+  {
+   "say": "Otherwise the next deploy from source can silently overwrite it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 60,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "bug",
+     "x": 82,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "The Setup Audit Trail shows who made it. Juno nods.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When an emergency fix must be made in production, treat it as a change the repository does not yet know about.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "treat it as a change the repository does not yet know about"
+  },
+  {
+   "claim": "Tracking changes made directly in an org lets the team know what to move into source control.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "so the team knows what to move into source control"
+  },
+  {
+   "claim": "A production-only Setup edit can be silently overwritten by the next deployment from source.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "the next deployment from source can silently overwrite it or fail against it"
+  },
+  {
+   "claim": "The Setup Audit Trail shows that a change happened and who made it.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "It shows that a change happened and who made it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "id": "kt:changes-made-directly-in-production",
+   "title": "Changes Made Directly in Production",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "8516c6716131d01f33eeb3888e489b65adc1a6d0"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

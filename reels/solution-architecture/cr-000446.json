@@ -1,0 +1,160 @@
+{
+ "id": "cr-000446",
+ "title": "One optimization run across both scheduling engines",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "I'd move to Enhanced Scheduling territory by territory, since one optimization request can't mix engines.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Mid-cutover, Dex runs one optimization across a legacy territory and an enhanced one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 60,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "rocket",
+     "x": 82,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: MIXED ENGINE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: one request can't mix engines; every territory in it must match.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: cut over territory by territory, simple ones first.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "FIX: BY TERRITORY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Then pin tomorrow, unschedule the rest, and re-optimize off-hours to avoid double-booking.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "One optimization request, bulk schedule action or batch must not mix engines.",
+   "source": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "evidence": "One optimization request, bulk schedule action or batch must not mix engines"
+  },
+  {
+   "claim": "Every appointment and resource territory involved has to use the same engine.",
+   "source": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "evidence": "every appointment and resource territory involved has to use the same one"
+  },
+  {
+   "claim": "Enhanced Optimization per Territory lets simpler territories move first while complex ones stay on the legacy engine.",
+   "source": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "evidence": "simpler territories move first while complex ones stay on the legacy engine"
+  },
+  {
+   "claim": "Pin the next day's appointments, unschedule everything after that, and re-optimize with the enhanced engine off-hours to avoid double-booking.",
+   "source": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "evidence": "re-optimizing with the enhanced engine during off-hours to avoid double-booking"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "id": "kt:enhanced-scheduling-and-optimization",
+   "title": "Enhanced Scheduling and Optimization",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "636bde777311371e1440b6a7a6d502ef7821ede8"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

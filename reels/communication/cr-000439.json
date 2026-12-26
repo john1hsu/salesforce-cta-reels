@@ -1,0 +1,158 @@
+{
+ "id": "cr-000439",
+ "title": "One roll-up credential is not enough for the CTA",
+ "style": "myth",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "The CTA asks me to combine every domain into a single coherent design for the whole enterprise scenario.",
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "gus",
+  "juno",
+  "archie"
+ ],
+ "myth": "Earn one architect roll-up credential and you can go straight to the CTA review board.",
+ "beats": [
+  {
+   "say": "Dex just earned System Architect. He's booking the review board tonight.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 60,
+     "anim": "bob"
+    },
+    {
+     "id": "calendar",
+     "x": 80,
+     "y": 35
+    }
+   ],
+   "sign": "MYTH: ONE WILL DO",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus blows the whistle. You need both System Architect and Application Architect to qualify.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED: NEED BOTH",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Then come two judged steps: the board evaluation, followed by the board exam.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the CTA wants every domain fused into one design.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 52,
+     "y": 35,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Candidates need both System Architect and Application Architect to initially qualify for the CTA.",
+   "source": "articles/architecture-practice/certified-technical-architect.md",
+   "evidence": "candidates need both System Architect and Application Architect to initially qualify for the CTA"
+  },
+  {
+   "claim": "The CTA is awarded after two judged steps: the Architect Review Board Evaluation, then the Technical Architect Review Board Exam.",
+   "source": "articles/architecture-practice/certified-technical-architect.md",
+   "evidence": "the Architect Review Board Evaluation and then the Technical Architect Review Board Exam"
+  },
+  {
+   "claim": "The CTA asks a candidate to combine the domains into a single coherent design for a whole enterprise scenario.",
+   "source": "articles/architecture-practice/certified-technical-architect.md",
+   "evidence": "combine them into a single coherent design for a whole enterprise scenario"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/certified-technical-architect.md",
+   "id": "kt:certified-technical-architect",
+   "title": "Certified Technical Architect",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "47f7537f3146304cfc0b8444925e9d1d0f6f3d88"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

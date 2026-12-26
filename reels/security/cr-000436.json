@@ -1,0 +1,149 @@
+{
+ "id": "cr-000436",
+ "title": "Threat-modeling an agent at its everyday access",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I model each agent at the highest privilege it can reach, including attempts to bypass human-in-the-loop controls.",
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex threat-models Bolt, the service agent, only at its everyday permissions.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: DAILY ACCESS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt proudly announces that on some paths, it runs with far more access.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 85,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "So model each agent at the highest privilege it can operate at.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: MAX PRIVILEGE",
+   "sfx": "zap"
+  },
+  {
+   "say": "And add stories where someone tries to slip past the human in the loop.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead advises modelling each agent at the highest privilege level at which it can operate.",
+   "source": "articles/architecture-practice/threat-modeling.md",
+   "evidence": "modelling each agent at the highest privilege level at which it can operate"
+  },
+  {
+   "claim": "The agent threat model includes attempts to bypass human-in-the-loop controls.",
+   "source": "articles/architecture-practice/threat-modeling.md",
+   "evidence": "including attempts to bypass human-in-the-loop controls"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/threat-modeling.md",
+   "id": "kt:threat-modeling",
+   "title": "Threat Modeling",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "84b152173190b023ecaff1c5f10a6db40a12ecc2"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

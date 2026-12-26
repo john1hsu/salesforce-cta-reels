@@ -1,0 +1,157 @@
+{
+ "id": "cr-000433",
+ "title": "Why threat-model the agent design now",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I threat-model during design, when fixes cost least, and focus on trust boundaries such as external MCP servers.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your agent calls an external server. Why bother with a threat model now?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: because a finding costs least to fix during design.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DESIGN = CHEAP FIX",
+   "sfx": "coin"
+  },
+  {
+   "say": "He draws the data flow and circles the trust boundaries, where most issues appear.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    },
+    {
+     "id": "cloud",
+     "x": 82,
+     "y": 25,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then STRIDE at every crossing. Juno writes no note.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 35,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Threat modeling is best done early, during design, when a finding costs least to fix.",
+   "source": "articles/architecture-practice/threat-modeling.md",
+   "evidence": "best done early, during design, when a finding costs least to fix"
+  },
+  {
+   "claim": "Trust boundaries are where most issues appear.",
+   "source": "articles/architecture-practice/threat-modeling.md",
+   "evidence": "Trust boundaries are where most issues appear"
+  },
+  {
+   "claim": "Low-trust examples include third-party LLM APIs and external MCP servers.",
+   "source": "articles/architecture-practice/threat-modeling.md",
+   "evidence": "third-party LLM APIs and external MCP servers"
+  },
+  {
+   "claim": "STRIDE is applied to each diagram element and interaction point.",
+   "source": "articles/architecture-practice/threat-modeling.md",
+   "evidence": "applied to each diagram element and interaction point"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/threat-modeling.md",
+   "id": "kt:threat-modeling",
+   "title": "Threat Modeling",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "84b152173190b023ecaff1c5f10a6db40a12ecc2"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

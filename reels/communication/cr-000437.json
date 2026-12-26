@@ -1,0 +1,156 @@
+{
+ "id": "cr-000437",
+ "title": "Will the CRM team run the whole TOGAF method",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd map our design onto the enterprise's TOGAF principles, target state and checkpoints, not run the full ADM ourselves.",
+ "backdrop": "stage",
+ "cast": [
+  "juno",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: the enterprise runs TOGAF. Will your team run the whole method?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: no. We map our design onto their principles, target state and governance checkpoints.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The touchpoints that count: gap analysis, the roadmap, and compliance reviews.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 55,
+     "y": 35
+    },
+    {
+     "id": "magnifier",
+     "x": 80,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GAP ROADMAP REVIEW",
+   "sfx": "coin"
+  },
+  {
+   "say": "For platform limits, he still turns to Salesforce guidance. Gus approves.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Salesforce team usually receives architecture principles, a target state and governance checkpoints from the enterprise.",
+   "source": "articles/architecture-practice/togaf.md",
+   "evidence": "receives architecture principles, a target state and governance checkpoints from the enterprise"
+  },
+  {
+   "claim": "The team's job is to map its solution design onto them rather than run the full ADM itself.",
+   "source": "articles/architecture-practice/togaf.md",
+   "evidence": "map its solution design onto them rather than run the full ADM itself"
+  },
+  {
+   "claim": "Gap analysis, the roadmap and the compliance reviews are the touchpoints that matter most in practice.",
+   "source": "articles/architecture-practice/togaf.md",
+   "evidence": "the compliance reviews of Phase G are the touchpoints that matter most"
+  },
+  {
+   "claim": "TOGAF does not replace platform-specific guidance on Salesforce limits or design patterns.",
+   "source": "articles/architecture-practice/togaf.md",
+   "evidence": "does not replace platform-specific guidance on Salesforce limits or design patterns"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/togaf.md",
+   "id": "kt:togaf",
+   "title": "TOGAF",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "b2f66696f9fc6f40510da67e8f82cbbd45cea952"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

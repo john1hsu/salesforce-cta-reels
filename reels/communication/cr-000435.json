@@ -1,0 +1,159 @@
+{
+ "id": "cr-000435",
+ "title": "Leaving frontline users off the stakeholder map",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I manage the high-power, high-interest deciders closely and keep frontline users informed, since they spot issues first.",
+ "backdrop": "office",
+ "cast": [
+  "archie",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Archie's stakeholder plan: weekly meetings with the sponsor. Nobody else.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The frontline reps? Low power, so he leaves them off the list.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: SKIP REPS",
+   "sfx": "error"
+  },
+  {
+   "say": "But that high interest, low power group knows the process detail and spots issues first.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 62,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "bug",
+     "x": 78,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Instead: manage the deciders closely, and keep the frontline adequately informed.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 50
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 50,
+     "y": 25,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: INFORM THEM",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "High power, high interest stakeholders are the decision makers; manage their expectations closely.",
+   "source": "articles/architecture-practice/stakeholder-mapping.md",
+   "evidence": "the decision makers with the most impact; manage their expectations closely"
+  },
+  {
+   "claim": "Low power, high interest stakeholders should be kept adequately informed; they often know the process detail and spot issues first.",
+   "source": "articles/architecture-practice/stakeholder-mapping.md",
+   "evidence": "keep them adequately informed; they often know the process detail and spot issues first"
+  },
+  {
+   "claim": "In Salesforce terms the high-interest, low-power group is frequently the frontline user population.",
+   "source": "articles/architecture-practice/stakeholder-mapping.md",
+   "evidence": "this is frequently the frontline user population"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/stakeholder-mapping.md",
+   "id": "kt:stakeholder-mapping",
+   "title": "Stakeholder Mapping",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "27a2bb11790f6a2403cf9ab6d21ff9d3c872cff2"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

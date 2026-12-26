@@ -141,11 +141,12 @@
    "title": "Lightning Web Security",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "57873258a4965a5fa3202d8d3e670197439e2090"
+   "blob": "e4c6d331daf064df78469f7539e7c506bdb89e7e"
   }
  ],
- "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-26"
 }

@@ -1,0 +1,165 @@
+{
+ "id": "cr-000442",
+ "title": "Tableau row filter on an embedded data source",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I'd use a published data source with locked-down permissions, because an embedded, downloadable one voids row-level security.",
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex adds a username filter to the workbook. Secure!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 62,
+     "y": 35
+    },
+    {
+     "id": "lock",
+     "x": 82,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But the data source is embedded and downloadable, so the filter is effectively gone.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: EMBEDDED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada's fix: publish the data source, and lock down download and web edit.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: PUBLISH IT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Better still: a data policy filters every query on the server.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    },
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 25,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If an embedded data source can be web edited or downloaded, the RLS is effectively gone.",
+   "source": "articles/data-cloud-and-ai/row-level-security.md",
+   "evidence": "users can web edit or download it, the RLS is effectively gone"
+  },
+  {
+   "claim": "The recommended flow uses a published rather than an embedded data source.",
+   "source": "articles/data-cloud-and-ai/row-level-security.md",
+   "evidence": "rather than an embedded data source"
+  },
+  {
+   "claim": "A user who can save, download or web edit a workbook can remove a workbook-level filter, so lock down permissions.",
+   "source": "articles/data-cloud-and-ai/row-level-security.md",
+   "evidence": "a user who can save, download or web edit a workbook can remove"
+  },
+  {
+   "claim": "A data policy on a virtual connection filters rows on the server for every query.",
+   "source": "articles/data-cloud-and-ai/row-level-security.md",
+   "evidence": "a policy on a virtual connection filters rows on the server for every query"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/row-level-security.md",
+   "id": "kt:row-level-security",
+   "title": "Row-Level Security in Tableau",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "cb3597c4416e818cdf6b43e75116ee3de749f86c"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

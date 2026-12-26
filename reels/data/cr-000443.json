@@ -1,0 +1,164 @@
+{
+ "id": "cr-000443",
+ "title": "Chatter feed tracking as the audit log",
+ "style": "myth",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "For audit I'd use field history tracking; Chatter feed tracking is a notification aid, not a compliance record.",
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "myth": "Chatter feed tracking gives us the compliance record of every field change.",
+ "beats": [
+  {
+   "say": "Penny: compliance wants every change logged. Feed tracking does that, right?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: FEED = AUDIT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: feed tracking is a notification aid, capped at twenty tracked fields per object.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "And formula, roll-up and encrypted fields can't be tracked at all.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "For a change history, he picks field history tracking, built for exactly that.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 35,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Feed tracking is a notification aid, not a record of every change for compliance.",
+   "source": "articles/platform-architecture/chatter.md",
+   "evidence": "it is a notification aid, not a record of every change for compliance"
+  },
+  {
+   "claim": "Admins choose up to 20 fields to track per object.",
+   "source": "articles/platform-architecture/chatter.md",
+   "evidence": "Admins enable feed tracking per object and choose up to 20 fields to track"
+  },
+  {
+   "claim": "Formula, roll-up summary and encrypted fields can't be feed-tracked.",
+   "source": "articles/platform-architecture/chatter.md",
+   "evidence": "formula and roll-up summary fields, encrypted fields and read-only system fields can't be feed-tracked"
+  },
+  {
+   "claim": "Field history tracking is the feature built to keep a change history.",
+   "source": "articles/platform-architecture/chatter.md",
+   "evidence": "which is the feature built to keep a change history"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/chatter.md",
+   "id": "kt:chatter",
+   "title": "Chatter",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "f49ad58e78a58b360b1167123d9d498277c9ae0e"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

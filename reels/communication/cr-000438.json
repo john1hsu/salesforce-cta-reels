@@ -1,0 +1,159 @@
+{
+ "id": "cr-000438",
+ "title": "A value stream is not a swimlane process",
+ "style": "myth",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I keep value streams outside-in with no branching, then cross-map each stage to the capabilities that enable it.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "A value stream is just a business process flow, with branches and swimlanes.",
+ "beats": [
+  {
+   "say": "Penny's value stream: swimlanes, decision diamonds, every department.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: = PROCESS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: value streams don't branch. They roll up every path and read left to right.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Stages look outside-in; each maps to one or more processes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 60
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Then link each stage to its capabilities and heat-map the gaps.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 35,
+     "anim": "grow"
+    },
+    {
+     "id": "flame",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A value stream aggregates all paths, has no branching logic, and reads left to right.",
+   "source": "articles/architecture-practice/value-streams.md",
+   "evidence": "aggregates all paths, has no branching logic, and reads left to right"
+  },
+  {
+   "claim": "A stage can map to one or more processes; streams are outside-in.",
+   "source": "articles/architecture-practice/value-streams.md",
+   "evidence": "A stage can map to one or more processes; streams are outside-in"
+  },
+  {
+   "claim": "The real payoff comes from linking each stage to the capabilities that enable it.",
+   "source": "articles/architecture-practice/value-streams.md",
+   "evidence": "The real payoff comes from linking each stage to the capabilities that enable it"
+  },
+  {
+   "claim": "Architects heat-map the stage-to-capability cross-map to show gaps.",
+   "source": "articles/architecture-practice/value-streams.md",
+   "evidence": "Architects then heat-map the cross-map"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/value-streams.md",
+   "id": "kt:value-streams",
+   "title": "Value Streams",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "fee3acadb4e756df4bc66f31558a5f4cb56d16d3"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

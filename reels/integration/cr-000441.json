@@ -1,0 +1,157 @@
+{
+ "id": "cr-000441",
+ "title": "Gateway rate limiting or spike control",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd use rate limiting for per-client quotas, and spike control to queue and retry bursts, with a queuing limit.",
+ "backdrop": "stadium",
+ "cast": [
+  "archie",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Partners hit the gateway in bursts. Archie weighs two policies.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Rate limiting: once a client's quota is spent, reply four twenty nine, never touching the backend.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "RATE VS SPIKE",
+   "sfx": "zap"
+  },
+  {
+   "say": "Spike control: queue the excess and retry it after a delay.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But queued requests hold threads and connections, so set a queuing limit.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 78,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CAP THE QUEUE",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Rate Limiting policy can keep a separate quota per identifier such as a client.",
+   "source": "articles/integration/api-throttling-and-rate-limiting.md",
+   "evidence": "can keep a separate quota per identifier such as a client"
+  },
+  {
+   "claim": "Rate Limiting returns HTTP 429 without passing the request to the backend.",
+   "source": "articles/integration/api-throttling-and-rate-limiting.md",
+   "evidence": "returns HTTP 429 without passing the request to the backend"
+  },
+  {
+   "claim": "Spike Control queues excess requests and retries them after a delay.",
+   "source": "articles/integration/api-throttling-and-rate-limiting.md",
+   "evidence": "it queues excess requests and retries them after a delay"
+  },
+  {
+   "claim": "Queued requests hold a thread and a connection, so a queuing limit is advised.",
+   "source": "articles/integration/api-throttling-and-rate-limiting.md",
+   "evidence": "queued requests hold a thread and a connection, so a queuing limit is advised"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-throttling-and-rate-limiting.md",
+   "id": "kt:api-throttling-and-rate-limiting",
+   "title": "API Throttling and Rate Limiting",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ad3e36e39a3ba3b73b3d218d379a50e7d632a673"
+  }
+ ],
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "verified_release": "Winter '27",
+ "created": "2026-12-26",
+ "status": "active"
+}

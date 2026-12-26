@@ -157,11 +157,12 @@
    "title": "Org Strategy",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "6605401c8c6e6579ded6a2782ae5c9836ab65f82"
+   "blob": "cdc8ce6ca7197a0a590475f67e07449cdbeb1b48"
   }
  ],
- "source_commit": "4846449ba0d0f8d03769f311d0e57b8f5594ef22",
+ "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-26"
 }
