@@ -151,11 +151,12 @@
    "title": "Content Security Policy",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "5f2e142d6c151354bcad0b54d701511caaa72ffb"
+   "blob": "850b4ceb328d9eae3396617165902259a677bcb2"
   }
  ],
- "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

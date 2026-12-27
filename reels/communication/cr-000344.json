@@ -151,11 +151,12 @@
    "title": "Salesforce Diagrams",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "f727f6c245799a33884097bb6e4f74185911d257"
+   "blob": "414f73ca64e9c51b608b8670910f85f8754ace6a"
   }
  ],
- "source_commit": "a84ed84d8668fa0fc6790c1096d5162eea388c7d",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-16",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

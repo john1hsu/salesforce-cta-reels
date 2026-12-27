@@ -1,0 +1,155 @@
+{
+ "id": "cr-000450",
+ "title": "Judging an implementation partner",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd judge a partner by its Competency in our area, since it's tied to certifications, delivered projects and CSAT.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your plan names an implementation partner. How did you judge them?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: not by tier alone. I check their Competency in our area.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "COMPETENCY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Each one is measured by certifications, completed projects and customer satisfaction.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 60,
+     "anim": "grow"
+    },
+    {
+     "id": "scroll",
+     "x": 82,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CERT+PROJECT+CSAT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That ties it to one specific area, not overall volume. Juno nods.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under FY27, the Competency is the more useful signal when a customer picks an implementation partner.",
+   "source": "articles/architecture-practice/salesforce-partner-program.md",
+   "evidence": "Under FY27 the more useful signal is the Competency"
+  },
+  {
+   "claim": "Each Competency is measured by certifications, completed projects and customer satisfaction.",
+   "source": "articles/architecture-practice/salesforce-partner-program.md",
+   "evidence": "each measured by certifications, completed projects and customer satisfaction (CSAT)"
+  },
+  {
+   "claim": "A Competency is tied to a specific area rather than to overall volume.",
+   "source": "articles/architecture-practice/salesforce-partner-program.md",
+   "evidence": "in a specific area rather than to overall volume"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-partner-program.md",
+   "id": "kt:salesforce-partner-program",
+   "title": "Salesforce Partner Program",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "6ae2a2af2a58033001647e6b91ef5f5ee4de0a16"
+  }
+ ],
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-27",
+ "status": "active"
+}

@@ -1,0 +1,174 @@
+{
+ "id": "cr-000448",
+ "title": "Operating Zone for a one-country requirement",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "For one specific EU country I'd use a standard Hyperforce country choice; the Operating Zone can't pin to one.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "The customer wants every record in one EU country.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 65
+    },
+    {
+     "id": "key",
+     "x": 82,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex picks the Hyperforce Operating Zone. Strongest residency, surely.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 65,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: ONE COUNTRY",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles: the EU zone spans all twenty-seven member states. No pinning.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "27 STATES = 1 ZONE",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, a standard Hyperforce country choice gives one specific country.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: HF COUNTRY",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Keep the zone for in-region support and transfer limits.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 55,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the EU Operating Zone, customer data is handled across the 27 member states as a single zone.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "across the 27 member states as a single zone"
+  },
+  {
+   "claim": "Customers cannot pin storage, processing or support to one EU country in the Operating Zone.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "Neither customers nor partners can pin storage, processing or support to one EU country"
+  },
+  {
+   "claim": "Only a standard Hyperforce country choice can offer a specific EU country.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "which only a standard Hyperforce country choice can offer"
+  },
+  {
+   "claim": "The Operating Zone is chosen for contractual limits on Salesforce-initiated transfers and support staff inside the region.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "contractual limits on Salesforce-initiated transfers and support staff who sit inside the region"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "id": "kt:hyperforce-operating-zones",
+   "title": "Hyperforce Operating Zones",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "3f19bbfdd790f58fbeaa821f1ed16d66129f347a"
+  }
+ ],
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-27",
+ "status": "active"
+}

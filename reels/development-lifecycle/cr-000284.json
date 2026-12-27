@@ -164,11 +164,12 @@
    "title": "Scratch Org Allocations",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "c5c64b48c370788ce8bfc14813d9712b7b0b848b"
+   "blob": "9c046a239741d2a7ac00984421018d77ffbe9025"
   }
  ],
- "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

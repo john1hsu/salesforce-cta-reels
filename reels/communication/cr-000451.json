@@ -1,0 +1,173 @@
+{
+ "id": "cr-000451",
+ "title": "Training customer admins in the partner-only camp",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd train customer teams on Trailhead; Partner Learning Camp is private to partners and its badges aren't public.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's plan: train the customer's admins in Partner Learning Camp.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65
+    }
+   ],
+   "sign": "TRAP: PLC FOR ALL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Problem: it's behind the gated Partner Community. Customer admins can't get in.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    },
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Their badges wouldn't show publicly either.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 62,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, Ada sips her coffee: Trailhead, for skills customers also need.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: TRAILHEAD",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The camp stays for partner-only enablement.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Partner Learning Camp sits behind the gated Salesforce Partner Community.",
+   "source": "articles/architecture-practice/partner-learning-camp.md",
+   "evidence": "PLC sits behind the gated Salesforce Partner Community"
+  },
+  {
+   "claim": "PLC is private to partners, so PLC achievements do not appear on a public Trailhead profile.",
+   "source": "articles/architecture-practice/partner-learning-camp.md",
+   "evidence": "is private to partners, so PLC achievements do not appear"
+  },
+  {
+   "claim": "For skills that customers and individuals also need, Trailhead is the better home.",
+   "source": "articles/architecture-practice/partner-learning-camp.md",
+   "evidence": "For skills that customers and individuals also need"
+  },
+  {
+   "claim": "PLC is the place for partner-only product enablement.",
+   "source": "articles/architecture-practice/partner-learning-camp.md",
+   "evidence": "PLC is the place for partner-only product enablement"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/partner-learning-camp.md",
+   "id": "kt:partner-learning-camp",
+   "title": "Partner Learning Camp",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "37a3ae7691d75d6483079ece26eaf2b941252cba"
+  }
+ ],
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-27",
+ "status": "active"
+}

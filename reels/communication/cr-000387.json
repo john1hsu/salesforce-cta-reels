@@ -141,11 +141,12 @@
    "title": "Architecture Decision Records",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "e6c3d67a86772524c3e275fdcc8901af59d956da"
+   "blob": "05ca046c38dbd7203869f2d80aae6d34852666ab"
   }
  ],
- "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-18",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

@@ -142,11 +142,12 @@
    "title": "Connect REST API",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "366cfae652c549fa1c194d3a11d8e52ea0a6141c"
+   "blob": "cd741297f12744d2459cdeec821e9ee5e1b77220"
   }
  ],
- "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

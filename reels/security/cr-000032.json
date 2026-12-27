@@ -178,11 +178,12 @@
    "title": "Agentforce Guardrails",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "ec8b85a98ccb839fb8497a7f1d839bf0206a6f62"
+   "blob": "0453addaa005dc29a89907d3c21b2ec42f464292"
   }
  ],
- "source_commit": "4d833c9bff7541bd26ea53d7bdcd37d4a6572b07",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

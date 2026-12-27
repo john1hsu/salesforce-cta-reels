@@ -1,0 +1,187 @@
+{
+ "id": "cr-000452",
+ "title": "A departed consultant still in the partner portal",
+ "style": "trap",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "When staff leave, our partner admin removes or reassigns their Partner Community access; an admin invites new hires.",
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "penny",
+  "gus",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A consultant leaves the partner firm. Nobody touches his portal access.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "exit-left"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: NO OFFBOARD",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles: access is per person and per company. The admin must act.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, the partner admin removes or reassigns it.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62
+    },
+    {
+     "id": "lock",
+     "x": 82,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: ADMIN REMOVES",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "That's anyone with Manage Users, like Ada.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 70,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "New hires are invited the same way.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Partner Community access is per person and per company.",
+   "source": "articles/architecture-practice/salesforce-partner-community.md",
+   "evidence": "Access is per person and per company"
+  },
+  {
+   "claim": "Leaving an employer means the partner admin must remove or reassign access.",
+   "source": "articles/architecture-practice/salesforce-partner-community.md",
+   "evidence": "the partner admin must remove or reassign access"
+  },
+  {
+   "claim": "A new hire must be invited by an admin.",
+   "source": "articles/architecture-practice/salesforce-partner-community.md",
+   "evidence": "a new hire must be invited by an admin"
+  },
+  {
+   "claim": "Anyone with the Manage Users permission is an admin and invites colleagues.",
+   "source": "articles/architecture-practice/salesforce-partner-community.md",
+   "evidence": "permission is an admin and invites colleagues"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/salesforce-partner-community.md",
+   "id": "kt:salesforce-partner-community",
+   "title": "Salesforce Partner Community",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "64c4a9079d8077b1f8ad0fe6ad2e97f6a285706c"
+  }
+ ],
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-27",
+ "status": "active"
+}

@@ -1,0 +1,176 @@
+{
+ "id": "cr-000447",
+ "title": "Fir for the new portal, unless it needs peering",
+ "style": "tradeoff",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd pick Fir for new apps, but Cedar when the design needs VPC peering, VPN, Heroku CI or autoscaling.",
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a new portal on Heroku. A quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Heroku recommends Fir for new apps under active development.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 40,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIR VS CEDAR",
+   "sfx": "coin"
+  },
+  {
+   "say": "But Dex's design needs VPC peering and a VPN.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 62
+    },
+    {
+     "id": "lock",
+     "x": 82,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles: neither is on Fir yet. Nor are autoscaling or Heroku CI.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "NOT ON FIR YET",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: those needs make this one Cedar.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 58,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Heroku recommends Fir for new applications and for projects under active development.",
+   "source": "articles/platform-architecture/heroku-fir.md",
+   "evidence": "it recommends Fir for new applications and for projects under active development"
+  },
+  {
+   "claim": "Dyno autoscaling, Heroku CI, VPC peering and VPN connections are not yet on Fir.",
+   "source": "articles/platform-architecture/heroku-fir.md",
+   "evidence": "Not yet on Fir: dyno autoscaling, Heroku CI, internal routing, VPC peering"
+  },
+  {
+   "claim": "Cedar is still the right answer when a design depends on VPC peering or VPN, Heroku CI or autoscaling, because those are Cedar-only today.",
+   "source": "articles/platform-architecture/heroku-fir.md",
+   "evidence": "Heroku CI, autoscaling or Docker-based builds, because those are Cedar-only today"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/heroku-fir.md",
+   "id": "kt:heroku-fir",
+   "title": "Heroku Fir",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "3a0db2501e2d0ed5de3c4200663e56afa7951d9e"
+  }
+ ],
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-27",
+ "status": "active"
+}

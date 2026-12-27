@@ -147,11 +147,12 @@
    "title": "Agentforce Subagents",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "f54fb4ae9e0df5c904d4ab8f117268ddbe6781b9"
+   "blob": "4f2cca6e5cda27b8975d0e011a2988ae2116b869"
   }
  ],
- "source_commit": "a9358e68055d7df54030daca7bd2a45d39d56d7b",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

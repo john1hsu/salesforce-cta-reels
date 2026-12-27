@@ -140,11 +140,12 @@
    "title": "Release Management",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "1d1f3c38e383c2b531fdd978834889f7610e7ab0"
+   "blob": "de2f00362ead7c2e2413fe144f7bab94c5c24aa2"
   }
  ],
- "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }

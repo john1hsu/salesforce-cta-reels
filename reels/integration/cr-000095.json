@@ -156,11 +156,12 @@
    "title": "Change Data Capture Allocations",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "ce26ebc63cc6ab29a98ee3b3409915b8598fdb07"
+   "blob": "77e8fcc545a95169ee6c6610f0b3fea671e4d047"
   }
  ],
- "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-27"
 }
