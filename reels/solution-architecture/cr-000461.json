@@ -1,0 +1,155 @@
+{
+ "id": "cr-000461",
+ "title": "Escalation rule or Entitlement Management",
+ "style": "tradeoff",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "automation"
+ ],
+ "board_line": "For a simple open-too-long safety net I'd use an escalation rule; contracted service levels go to Entitlement Management.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants stale cases moved to a senior queue, with the manager alerted.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: that's an escalation rule. A simple open-too-long safety net.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 44,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "clock",
+     "x": 20,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ESC VS ENTITLEMENT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Contracted service levels with timers and violation actions? Entitlement Management.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "idle",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips: only one rule can be active, so variations become entries.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 62,
+     "anim": "none"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Escalation rules suit simple open-too-long safety nets: reroute stale cases to a senior queue and alert a manager.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "reroute stale cases to a senior queue and alert a manager"
+  },
+  {
+   "claim": "When customers have contracted service levels, Entitlement Management is the purpose-built tool.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "Entitlement Management is the purpose-built tool"
+  },
+  {
+   "claim": "Contracted service levels come with timers per entitlement, success and violation actions, and milestone tracking.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "with timers per entitlement, success and violation actions, and milestone tracking on the case"
+  },
+  {
+   "claim": "Only one escalation rule can be active at a time, so the usual design is one rule with many entries.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "so the usual design is one rule with many entries"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/escalation-rules.md",
+   "id": "kt:escalation-rules",
+   "title": "Escalation Rules",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "0c5bd2ec39c035e0904a758e0eff44657e342800"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

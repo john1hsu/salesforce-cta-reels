@@ -1,0 +1,158 @@
+{
+ "id": "cr-000460",
+ "title": "Data graph lookups or SQL on the objects",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "For one customer's related records in a single fast lookup I'd use a data graph; for ad hoc analysis, SQL on the DMOs.",
+ "backdrop": "space",
+ "cast": [
+  "bolt",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt announces: joining five tables live, while the customer waits.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 54,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: one customer's related records? A data graph, joined ahead of time, so lookups are fast.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GRAPH VS SQL",
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ad hoc analysis across many rows? Query the objects with SQL instead.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 36,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 64,
+     "y": 34,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The cost: big graphs take hours to build. Plan before launch.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Use a data graph when an app, flow, bot or agent needs a customer's related records in a single fast lookup.",
+   "source": "articles/data-cloud-and-ai/data-graphs.md",
+   "evidence": "needs a customer's related records in a single fast lookup"
+  },
+  {
+   "claim": "A data graph's joins are computed ahead of time and materialized, so requests return quickly.",
+   "source": "articles/data-cloud-and-ai/data-graphs.md",
+   "evidence": "the joins are computed ahead of time and materialized"
+  },
+  {
+   "claim": "For ad-hoc analysis across many rows, query the DMOs with SQL through the Query API.",
+   "source": "articles/data-cloud-and-ai/data-graphs.md",
+   "evidence": "for ad-hoc analysis across many rows, query the DMOs with SQL through the Query API"
+  },
+  {
+   "claim": "A new or large data graph can take hours to build, so plan it before a launch.",
+   "source": "articles/data-cloud-and-ai/data-graphs.md",
+   "evidence": "A new or large graph can take hours to build"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-graphs.md",
+   "id": "kt:data-graphs",
+   "title": "Data Graphs",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "5d2335c57ab467f92a3acf104e83cdcd2c808e1a"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

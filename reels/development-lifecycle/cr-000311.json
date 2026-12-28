@@ -143,11 +143,12 @@
    "title": "LWC Lifecycle Hooks",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "4216c849ceab160fc9c1d57c5f7a7d610087b35f"
+   "blob": "d621823dac0b7e48f358c8cae0cbcae3625fa23f"
   }
  ],
- "source_commit": "9f08a5b35f7c5e0e2e7e35e6d401436cff771893",
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
  "verified_release": "Winter '27",
  "created": "2026-12-14",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-28"
 }

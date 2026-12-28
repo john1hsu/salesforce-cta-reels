@@ -168,11 +168,12 @@
    "title": "SOQL Injection",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "922da1f6e0eb5b4d6380891d94fd5205647a8fe7"
+   "blob": "a1fc9f34af39425ec0d246157596d2d176c6bf42"
   }
  ],
- "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-28"
 }

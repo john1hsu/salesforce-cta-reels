@@ -1,0 +1,161 @@
+{
+ "id": "cr-000464",
+ "title": "Re-running a flaky test until it goes green",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd fix flaky tests by having each test own its data, because org data in parallel runs causes row-lock failures.",
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "A test fails sometimes overnight. Dex re-runs it until green.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "jump",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 66,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRAP: RE-RUN IT",
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "The cause: it reads org data. Parallel runs touch the same records and fail to lock a row.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "database",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: instead, own the data. Build every record in the test, once per class with test setup.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 84,
+     "anim": "none"
+    },
+    {
+     "id": "box",
+     "x": 46,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FIX: OWN THE DATA",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Deterministic tests, not lucky re-runs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "anim": "none"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When tests update the same records at once, typically because they use org data, they can fail with UNABLE_TO_LOCK_ROW.",
+   "source": "articles/devops-and-alm/flaky-apex-tests.md",
+   "evidence": "typically because they use org data, they can fail with UNABLE_TO_LOCK_ROW"
+  },
+  {
+   "claim": "Create every record a test needs inside the test class.",
+   "source": "articles/devops-and-alm/flaky-apex-tests.md",
+   "evidence": "Create every record a test needs inside the test class"
+  },
+  {
+   "claim": "Use @TestSetup methods to build data once per class rather than reading org records.",
+   "source": "articles/devops-and-alm/flaky-apex-tests.md",
+   "evidence": "to build data once per class rather than reading org records"
+  },
+  {
+   "claim": "Salesforce's guidance points to deterministic tests rather than re-runs.",
+   "source": "articles/devops-and-alm/flaky-apex-tests.md",
+   "evidence": "Salesforce's guidance points to deterministic tests rather than re-runs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/flaky-apex-tests.md",
+   "id": "kt:flaky-apex-tests",
+   "title": "Flaky Apex Tests",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "3999363cb094ef46eb65574f7bc9982fc09e3a5d"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

@@ -1,0 +1,159 @@
+{
+ "id": "cr-000458",
+ "title": "Retry the blip, break the circuit on the outage",
+ "style": "tradeoff",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd retry faults that clear soon, behind a circuit breaker that stops calls likely to fail.",
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "The tax service is down. Dex retries every call.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "envelope",
+     "x": 46,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: retries suit faults that clear soon. A breaker stops calls likely to fail.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "RETRY VS BREAKER",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Past a failure threshold it opens, so calls fail fast to a fallback.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 56,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 78,
+     "anim": "none"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Its state lives in Platform Cache.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 64,
+     "anim": "pulse"
+    },
+    {
+     "id": "coffee",
+     "x": 22,
+     "anim": "none"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Retry suits faults expected to clear soon, while the breaker prevents calls that are likely to fail.",
+   "source": "articles/integration/circuit-breaker-pattern.md",
+   "evidence": "faults expected to clear soon; the breaker prevents calls that are likely to fail"
+  },
+  {
+   "claim": "When failures in a time window exceed a threshold, the breaker opens.",
+   "source": "articles/integration/circuit-breaker-pattern.md",
+   "evidence": "when failures in a time window exceed a threshold, the breaker opens"
+  },
+  {
+   "claim": "While open, calls fail at once so the caller can take a fallback path.",
+   "source": "articles/integration/circuit-breaker-pattern.md",
+   "evidence": "so the caller can take a fallback path"
+  },
+  {
+   "claim": "The Reliability guide recommends Platform Cache for the breaker state.",
+   "source": "articles/integration/circuit-breaker-pattern.md",
+   "evidence": "recommends Platform Cache for the breaker state"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/circuit-breaker-pattern.md",
+   "id": "kt:circuit-breaker-pattern",
+   "title": "Circuit Breaker Pattern",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "460da0e19079fa3bf3fb27e975c9a8db5fe93ecc"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

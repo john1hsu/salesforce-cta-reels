@@ -1,0 +1,152 @@
+{
+ "id": "cr-000455",
+ "title": "Closing a case does not complete its milestone",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "clouds-and-products"
+ ],
+ "board_line": "Closing a case doesn't complete its milestone, so I design an Apex trigger, or Mark Completed, to complete it.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's premium plan promises a resolution time, so Dex adds a Resolution Time milestone.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Reps close the cases. The milestone stays open anyway.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 62,
+     "anim": "none"
+    },
+    {
+     "id": "hourglass",
+     "x": 80,
+     "y": 34,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRAP: AUTO-DONE?",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: milestones never finish themselves. Instead, an Apex trigger completes them, or the rep clicks Mark Completed.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 82,
+     "anim": "none"
+    }
+   ],
+   "sign": "FIX: COMPLETE IT",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: closing a case isn't completing a milestone.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "anim": "none"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A milestone is a required step such as First Response or Resolution Time.",
+   "source": "articles/clouds-and-products/entitlement-management.md",
+   "evidence": "a required step such as First Response or Resolution Time"
+  },
+  {
+   "claim": "Milestones do not complete on their own; closing a case leaves Resolution Time open.",
+   "source": "articles/clouds-and-products/entitlement-management.md",
+   "evidence": "Closing a case leaves Resolution Time open"
+  },
+  {
+   "claim": "The milestone stays open unless an Apex trigger completes it or a rep clicks Mark Completed.",
+   "source": "articles/clouds-and-products/entitlement-management.md",
+   "evidence": "unless an Apex trigger completes it or a rep clicks Mark Completed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/entitlement-management.md",
+   "id": "kt:entitlement-management",
+   "title": "Entitlement Management",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "5c3b14e739ce159b3e93d3184db40582bccdc3ee"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

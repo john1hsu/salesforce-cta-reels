@@ -1,0 +1,157 @@
+{
+ "id": "cr-000463",
+ "title": "Allowlisting Salesforce IPs to reach on premises",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd terminate Salesforce callouts at a DMZ gateway with mutual TLS, rather than allowlist IPs that are likely to change.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Salesforce must call an ERP on premises. Dex allowlists a few Salesforce IPs.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "none"
+    },
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: IP ALLOWLIST",
+   "sfx": "blip"
+  },
+  {
+   "say": "But Salesforce has no static IPs per instance, and its ranges change.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 34,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: instead, end the call at a DMZ gateway, and authenticate Salesforce with mutual TLS.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 56,
+     "anim": "grow"
+    },
+    {
+     "id": "key",
+     "x": 76,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: MUTUAL TLS",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "No hole straight through the firewall.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce says allowing designated IPs is not its recommended method, and it does not offer static IPs per instance.",
+   "source": "articles/integration/cloud-to-ground-integration.md",
+   "evidence": "allowing designated IPs is not its recommended method, does not offer static IPs per instance"
+  },
+  {
+   "claim": "Salesforce warns its IP addresses are likely to change.",
+   "source": "articles/integration/cloud-to-ground-integration.md",
+   "evidence": "warns the addresses are likely to change"
+  },
+  {
+   "claim": "Use a DMZ reverse proxy or API gateway with mutual TLS when Salesforce callouts must reach internal services.",
+   "source": "articles/integration/cloud-to-ground-integration.md",
+   "evidence": "Use a DMZ reverse proxy or API gateway with mutual TLS"
+  },
+  {
+   "claim": "Opening the corporate firewall to inbound web traffic is a serious security risk.",
+   "source": "articles/integration/cloud-to-ground-integration.md",
+   "evidence": "Opening the corporate firewall to inbound web traffic is a serious security risk"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/cloud-to-ground-integration.md",
+   "id": "kt:cloud-to-ground-integration",
+   "title": "Cloud-to-Ground Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ad46b148ec2ce9444e76607af05141feb051bce1"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

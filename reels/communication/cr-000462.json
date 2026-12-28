@@ -1,0 +1,153 @@
+{
+ "id": "cr-000462",
+ "title": "Why the Lightning rollout goes group by group",
+ "style": "defend",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd roll out Lightning gradually by groups, piloting the profiles the readiness report says can move as is.",
+ "backdrop": "review-board",
+ "cast": [
+  "penny",
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the whole org on Lightning by Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 64,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not move everyone at once?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 32,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie answers: gradual, by groups, as Trailhead recommends. The readiness report shows which profiles can move as is.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "sign": "PILOT FIRST",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Those go first, team by team, through permission sets. Juno's pen stays still.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead lays out three rollout strategies, with gradual by groups recommended over all at once or a new org.",
+   "source": "articles/platform-architecture/lightning-experience-transition-assistant.md",
+   "evidence": "gradual by groups (recommended), all at once, or starting over in a new org"
+  },
+  {
+   "claim": "The Readiness Report shows which profiles could move as-is, a good basis for picking pilot groups.",
+   "source": "articles/platform-architecture/lightning-experience-transition-assistant.md",
+   "evidence": "which profiles could move as-is"
+  },
+  {
+   "claim": "Lightning access is granted team by team through permission sets.",
+   "source": "articles/platform-architecture/lightning-experience-transition-assistant.md",
+   "evidence": "access is granted team by team through permission sets"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/lightning-experience-transition-assistant.md",
+   "id": "kt:lightning-experience-transition-assistant",
+   "title": "Lightning Experience Transition Assistant",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "cdf1e5dc697564c0cb4bdb1c2f3837c64b2fcee7"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

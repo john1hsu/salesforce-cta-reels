@@ -152,11 +152,12 @@
    "title": "Business Rules Engine",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "dd8ab3418803277f5083ebde436b3863330a1946"
+   "blob": "f28e652809d0a6039831ba0948d05186bb3166f4"
   }
  ],
- "source_commit": "268f77342af293353e30b42aef457726b115dc9c",
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-28"
 }

@@ -1,0 +1,157 @@
+{
+ "id": "cr-000459",
+ "title": "A full deploy never cleans up deletions",
+ "style": "myth",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "I'd use delta deployments, because a full deploy never deletes; the delta turns Git deletions into explicit org deletions.",
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "myth": "Deploying the whole repository removes components that were deleted from Git.",
+ "beats": [
+  {
+   "say": "Dex deletes a class from Git and deploys the whole repo. Gone from the org?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 62,
+     "anim": "none"
+    },
+    {
+     "id": "scroll",
+     "x": 78,
+     "y": 36,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH: FULL = SYNC",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips. Full deploys never delete. The class is still there.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 84,
+     "anim": "none"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Removals happen only when a destructive changes manifest names them.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 32,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie's delta compares two commits, deploys what changed, and lists the removals.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A full deployment never deletes anything; a component removed from Git stays in the org.",
+   "source": "articles/devops-and-alm/delta-deployments.md",
+   "evidence": "a full deployment never deletes anything"
+  },
+  {
+   "claim": "The Metadata API only removes metadata that a destructive changes manifest names explicitly.",
+   "source": "articles/devops-and-alm/delta-deployments.md",
+   "evidence": "only removes metadata that a destructive changes manifest names explicitly"
+  },
+  {
+   "claim": "A delta deployment's CI job compares two commits and lists added, changed and removed components.",
+   "source": "articles/devops-and-alm/delta-deployments.md",
+   "evidence": "a CI job compares two commits"
+  },
+  {
+   "claim": "A delta turns deletions in Git into explicit deletions in the org.",
+   "source": "articles/devops-and-alm/delta-deployments.md",
+   "evidence": "turns deletions in Git into explicit deletions in the org"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/delta-deployments.md",
+   "id": "kt:delta-deployments",
+   "title": "Delta Deployments",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "24369beac3f36fd2b523ff74fab5a3660622b5bb"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

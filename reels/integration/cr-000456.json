@@ -1,0 +1,179 @@
+{
+ "id": "cr-000456",
+ "title": "The default callout timeout lets slow calls pile up",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd set a tight callout timeout and fail fast with a clear message, because the ten-second default lets waiting requests pile up.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's checkout calls a partner for shipping rates. Dex keeps the ten second default.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRAP: DEFAULT 10S",
+   "sfx": "blip"
+  },
+  {
+   "say": "The partner slows. Requests pile up until the org hits request limits.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "snail",
+     "x": 50,
+     "anim": "none"
+    },
+    {
+     "id": "envelope",
+     "x": 40,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "envelope",
+     "x": 56,
+     "y": 36,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: instead, fail fast, with a timeout as tight as the service normally answers.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 58,
+     "y": 32,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: FAIL FAST",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Then catch the exception and tell the user.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 38,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The default callout timeout of 10 seconds is rarely the right value.",
+   "source": "articles/integration/callout-timeout-handling.md",
+   "evidence": "The default of 10 seconds is rarely the right value"
+  },
+  {
+   "claim": "With long timeouts, when a downstream service slows, waiting requests pile up and can push the whole org into request-limit errors.",
+   "source": "articles/integration/callout-timeout-handling.md",
+   "evidence": "many waiting requests pile up and can push the whole org into request-limit errors"
+  },
+  {
+   "claim": "Fail fast: pick a tight timeout that reflects how quickly the remote service should normally answer.",
+   "source": "articles/integration/callout-timeout-handling.md",
+   "evidence": "pick a tight timeout that reflects how quickly the remote service should normally answer"
+  },
+  {
+   "claim": "Catch the resulting exception and tell the user rather than leaving them waiting.",
+   "source": "articles/integration/callout-timeout-handling.md",
+   "evidence": "catch the resulting exception, and tell the user rather than leaving them waiting"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/callout-timeout-handling.md",
+   "id": "kt:callout-timeout-handling",
+   "title": "Callout Timeout Handling",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "0908f020766400294c451b65d152c022d93b6a04"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

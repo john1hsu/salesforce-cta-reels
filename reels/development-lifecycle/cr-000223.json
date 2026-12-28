@@ -140,11 +140,12 @@
    "title": "Salesforce Ecosystem",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "27d6292d354c4b6ac9112510bbd0aceb5fde4224"
+   "blob": "f35cdda2ad12b34ee69e0ddeb758eb882646d20a"
   }
  ],
- "source_commit": "e7b9b860cef58395dbb0b7bcb675d7abbc31a541",
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-28"
 }

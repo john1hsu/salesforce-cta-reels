@@ -1,0 +1,158 @@
+{
+ "id": "cr-000454",
+ "title": "Truncate the object or hard delete in bulk",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "To reset a sandbox custom object I'd truncate it; for selective deletes, the Bulk API with hard delete.",
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants the sandbox test records cleared before every load run.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie truncates: every record gone at once, while schema, layouts and automation stay.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 44,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 22,
+     "anim": "shake"
+    }
+   ],
+   "sign": "TRUNCATE VS BULK",
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No undo, so Ada checks twice it's the sandbox.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "anim": "none"
+    },
+    {
+     "id": "magnifier",
+     "x": 74,
+     "y": 36,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Keeping some records? Selective deletes go to Bulk API hard delete.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead suggests truncation when the records in a sandbox org's custom object must be deleted immediately.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "delete the records in a sandbox org's custom object immediately"
+  },
+  {
+   "claim": "Truncation removes all records but keeps the object, so schema, page layouts and automation need no rebuild.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "so the schema, page layouts and automation do not have to be rebuilt"
+  },
+  {
+   "claim": "Truncation is irreversible.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "it warns that the operation is irreversible"
+  },
+  {
+   "claim": "For large, selective deletes, Trailhead points to the Bulk API with the hard delete option.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "for large, selective deletes Trailhead points to the Bulk API with the hard delete option"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-object-truncation.md",
+   "id": "kt:custom-object-truncation",
+   "title": "Custom Object Truncation",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "d822835447bf791565ae01f3d33684fdc1fffd22"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

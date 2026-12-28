@@ -1,0 +1,163 @@
+{
+ "id": "cr-000453",
+ "title": "Defending a test strategy beyond the coverage gate",
+ "style": "defend",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "Coverage only shows which lines ran; without assertions the 75% gate stops only code that crashes, so my tests assert results.",
+ "backdrop": "classroom",
+ "cast": [
+  "juno",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Juno reviews Archie's test strategy.",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "idle"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "anim": "none"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: seventy-five percent coverage deploys. Why ask for more?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "75% GATE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie answers: coverage shows lines ran, not that they were right. Without assertions, the gate only catches crashes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 54,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So tests assert results, try bad input, and run triggers with twenty records.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 34,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ASSERT + 20 RECS",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Coverage measures which lines ran, not whether they produced the right result.",
+   "source": "articles/devops-and-alm/coverage-only-tests.md",
+   "evidence": "Coverage measures which lines ran, not whether they produced the right result"
+  },
+  {
+   "claim": "Without assertions, the 75% coverage gate stops only code that crashes.",
+   "source": "articles/devops-and-alm/coverage-only-tests.md",
+   "evidence": "the 75% gate stops only code that crashes"
+  },
+  {
+   "claim": "Tests should call methods with valid and invalid inputs.",
+   "source": "articles/devops-and-alm/coverage-only-tests.md",
+   "evidence": "Call methods with valid and invalid inputs, and run every branch"
+  },
+  {
+   "claim": "Trigger logic should be tested with at least 20 records.",
+   "source": "articles/devops-and-alm/coverage-only-tests.md",
+   "evidence": "Use at least 20 records for trigger logic"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/coverage-only-tests.md",
+   "id": "kt:coverage-only-tests",
+   "title": "Coverage-Only Tests",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "f61036bba3537037a7ff064a2b239116b7c594fe"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

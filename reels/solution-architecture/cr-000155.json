@@ -141,11 +141,12 @@
    "title": "Composable Storefront",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "119d91f5a5ec4f89ebc88941bfc81713f73803e8"
+   "blob": "089c2e9fe34e85266766f284ebc090f4bfc96bd8"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-28"
 }

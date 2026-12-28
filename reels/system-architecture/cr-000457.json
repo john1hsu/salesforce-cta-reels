@@ -1,0 +1,158 @@
+{
+ "id": "cr-000457",
+ "title": "One object, a different page for each team",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd assign record pages by app, record type and profile, so one object looks different to each team without code.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "juno",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Sales and service share Account, and each wants its own screen.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "anim": "none"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno asks: why not a custom component, or a second object?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 48,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie answers: one record page per app, record type and profile. Same object, no code.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "anim": "grow"
+    }
+   ],
+   "sign": "APP+TYPE+PROFILE",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It's metadata, so it deploys like any other component.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 54,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A record page can be assigned to a combination of app, record type and profile.",
+   "source": "articles/platform-architecture/lightning-app-builder.md",
+   "evidence": "assigned to a combination of app, record type and profile"
+  },
+  {
+   "claim": "This assignment model lets the same object look different to sales and service users without separate objects or code.",
+   "source": "articles/platform-architecture/lightning-app-builder.md",
+   "evidence": "look different to sales and service users without separate objects or code"
+  },
+  {
+   "claim": "Lightning App Builder keeps UI in metadata that deploys like any other component.",
+   "source": "articles/platform-architecture/lightning-app-builder.md",
+   "evidence": "it keeps UI in metadata that deploys like any other component"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/lightning-app-builder.md",
+   "id": "kt:lightning-app-builder",
+   "title": "Lightning App Builder",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "630b71744b36acb2f80c56242eeabec4cec340fd"
+  }
+ ],
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-28",
+ "status": "active"
+}

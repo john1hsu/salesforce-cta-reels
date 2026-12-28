@@ -146,11 +146,12 @@
    "title": "Apex Continuations",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "0327e159ebc3f937d4986ac56df820334a31c7a7"
+   "blob": "59a8861d9ac3faf82cd4797a4d6335edb23af4c9"
   }
  ],
- "source_commit": "fd95597f9a11edfdc3fba387d6ba5a8fc5ef119e",
+ "source_commit": "ce408d9aa38b1fb9aa08f9a27c1eb73c353937f8",
  "verified_release": "Winter '27",
  "created": "2026-12-18",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-28"
 }
