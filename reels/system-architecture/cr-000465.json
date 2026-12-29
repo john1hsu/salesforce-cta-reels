@@ -1,0 +1,168 @@
+{
+ "id": "cr-000465",
+ "title": "Why the Usage App and not Event Monitoring",
+ "style": "defend",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd track the rollout with the built-in Lightning Usage App's daily aggregates; per-view forensics need Event Monitoring in Shield.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno: you track adoption with the Lightning Usage App. Why not Event Monitoring?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "WHY NOT EVENTS?",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the app is built in, showing adoption trends and switch-back hot spots by profile.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 35,
+     "anim": "grow"
+    }
+   ],
+   "sign": "USAGE APP: TRENDS",
+   "sfx": "coin"
+  },
+  {
+   "say": "It aggregates daily, not in real time. Enough to steer a rollout.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Per-view forensics? Those need Event Monitoring, part of Shield.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "juno",
+     "x": 75,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "shield",
+     "x": 50,
+     "anim": "rise"
+    }
+   ],
+   "sign": "FORENSICS: SHIELD",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Lightning Usage App is a built-in app that tracks Lightning Experience adoption.",
+   "source": "articles/platform-architecture/lightning-usage-app.md",
+   "evidence": "a built-in app that tracks how an org adopts and uses Lightning Experience"
+  },
+  {
+   "claim": "Use the app for rollout tracking: adoption trends and switch-back hot spots by profile.",
+   "source": "articles/platform-architecture/lightning-usage-app.md",
+   "evidence": "rollout tracking and executive summaries: adoption trends, switch-back hot spots by profile"
+  },
+  {
+   "claim": "The app's page metrics come from a daily job, so they are not real time.",
+   "source": "articles/platform-architecture/lightning-usage-app.md",
+   "evidence": "a daily job over the day's logs, so they are not real time"
+  },
+  {
+   "claim": "Per-view detail from the Lightning Page View event requires Event Monitoring, part of Salesforce Shield.",
+   "source": "articles/platform-architecture/lightning-usage-app.md",
+   "evidence": "requires Event Monitoring access, part of Salesforce Shield"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/lightning-usage-app.md",
+   "id": "kt:lightning-usage-app",
+   "title": "Lightning Usage App",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "56354d58af62497074af2692fa8669510071e0d0"
+  }
+ ],
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
+ "verified_release": "Winter '27",
+ "created": "2026-12-29",
+ "status": "active"
+}

@@ -151,12 +151,12 @@
    "title": "Pub/Sub API",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "158f20f2a4edb6b293c4bb360f20669e979af278"
+   "blob": "d3c6660803cbbf3e71f880b23c60afa227fc200e"
   }
  ],
- "source_commit": "593445305334965a8dd7ffad348bb91b01f0869c",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
  "status": "active",
- "verified": "2026-12-23"
+ "verified": "2026-12-29"
 }

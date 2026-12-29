@@ -149,12 +149,12 @@
    "title": "Branching Strategy",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "53209644d42b50a50faad01b908c05ef16a9852a"
+   "blob": "6c7f0b6040c8b4efe7a5e91ea461680d67cfc218"
   }
  ],
- "source_commit": "1facbef5a7cb96c67efe3882a320da266c23dcfa",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
  "status": "active",
- "verified": "2026-12-07"
+ "verified": "2026-12-29"
 }

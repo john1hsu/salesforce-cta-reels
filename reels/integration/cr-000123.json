@@ -148,11 +148,12 @@
    "title": "Integration Patterns",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "f5d23498dc815cdeb03706bf4834f75447d31527"
+   "blob": "9c1ea21cf631d831cfe15c58aa72de69d751c50f"
   }
  ],
- "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-04",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-29"
 }

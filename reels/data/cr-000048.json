@@ -137,11 +137,12 @@
    "title": "Self-Relationships",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "6317b8621ef3713a52a415bd5c299c99ba2666ed"
+   "blob": "ae7dd1bc01fd58ad04f5033e368517fd29d03635"
   }
  ],
- "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-29"
 }

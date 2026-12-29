@@ -164,11 +164,12 @@
    "title": "Hyperforce Operating Zones",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "3f19bbfdd790f58fbeaa821f1ed16d66129f347a"
+   "blob": "bf3cd006fae679afeed2b50aeb4ab261da7d916b"
   }
  ],
- "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-27",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-29"
 }

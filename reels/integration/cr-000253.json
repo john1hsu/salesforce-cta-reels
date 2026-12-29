@@ -153,11 +153,12 @@
    "title": "External Services",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "2001b6c1b536481ae8561bb61d375ead18543b91"
+   "blob": "dac59cdf9d798ead5cf3fa666006b79e08f5e85a"
   }
  ],
- "source_commit": "dd136773ed7bd44eb2e996e65c65176286ebbcff",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-11",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-29"
 }

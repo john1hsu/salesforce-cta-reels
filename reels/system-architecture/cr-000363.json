@@ -151,11 +151,12 @@
    "title": "Salesforce Edge Network",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "eb74ed1c24a8c6de4fa6b7e843f356b62718ddce"
+   "blob": "ef3008355c5bd2080ff22da7c1607ed810f5c45b"
   }
  ],
- "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-17",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-29"
 }

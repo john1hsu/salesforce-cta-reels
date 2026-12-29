@@ -1,0 +1,171 @@
+{
+ "id": "cr-000466",
+ "title": "Partner contracts: Files Connect Copy or Reference",
+ "style": "tradeoff",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "For partners I'd pick Files Connect Copy mode and budget file storage; Reference needs access to the outside system.",
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs partners to open contracts kept in an outside repository.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: Files Connect's Reference mode points there, keeping binaries out of storage.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 45,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "cloud",
+     "x": 15,
+     "y": 15,
+     "anim": "bob"
+    }
+   ],
+   "sign": "COPY VS REFERENCE",
+   "sfx": "coin"
+  },
+  {
+   "say": "But no preview, and downloads need access to that system. Partners have none.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: Copy mode suits partners. The price: every copy uses file storage.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45,
+     "anim": "drop"
+    },
+    {
+     "id": "database",
+     "x": 85
+    }
+   ],
+   "sign": "COPY = STORAGE",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Files Connect Reference mode keeps binaries out of Salesforce storage.",
+   "source": "articles/architecture-practice/document-management-strategy.md",
+   "evidence": "Reference mode keeps binaries out of Salesforce storage"
+  },
+  {
+   "claim": "Reference mode offers no preview, and downloading needs access to the external system.",
+   "source": "articles/architecture-practice/document-management-strategy.md",
+   "evidence": "offers no preview, and downloading needs access to the external system"
+  },
+  {
+   "claim": "Copy mode stores a copy of the external file in Salesforce, which suits sharing with customers or partners.",
+   "source": "articles/architecture-practice/document-management-strategy.md",
+   "evidence": "which suits sharing with customers or partners"
+  },
+  {
+   "claim": "Each copy kept in Salesforce consumes file storage.",
+   "source": "articles/architecture-practice/document-management-strategy.md",
+   "evidence": "each copy consumes file storage"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/document-management-strategy.md",
+   "id": "kt:document-management-strategy",
+   "title": "Document Management Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "d2ca35630e7cada41cf4a646706c1219ec5137e6"
+  }
+ ],
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
+ "verified_release": "Winter '27",
+ "created": "2026-12-29",
+ "status": "active"
+}

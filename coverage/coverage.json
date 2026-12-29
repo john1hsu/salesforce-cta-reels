@@ -1,35 +1,35 @@
 {
- "reels_in_feed": 448,
+ "reels_in_feed": 450,
  "by_status": {
-  "active": 448,
+  "active": 450,
   "retired": 11,
   "superseded": 5
  },
- "articles_covered": 429,
+ "articles_covered": 431,
  "by_style": {
-  "defend": 93,
+  "defend": 94,
   "fact": 11,
   "myth": 55,
-  "tradeoff": 130,
+  "tradeoff": 131,
   "trap": 159
  },
  "by_topic": {
   "communication": 63,
-  "data": 64,
+  "data": 65,
   "development-lifecycle": 65,
   "integration": 64,
   "security": 65,
   "solution-architecture": 64,
-  "system-architecture": 63
+  "system-architecture": 64
  },
  "by_cast": {
   "ada": 208,
-  "archie": 401,
+  "archie": 403,
   "bolt": 59,
   "dex": 291,
   "gus": 125,
-  "juno": 116,
-  "penny": 236
+  "juno": 117,
+  "penny": 237
  },
  "by_backdrop": {
   "ballroom": 24,
@@ -39,10 +39,10 @@
   "dungeon": 30,
   "forest": 25,
   "kitchen": 26,
-  "mailroom": 29,
+  "mailroom": 30,
   "mountain": 29,
   "office": 29,
-  "review-board": 34,
+  "review-board": 35,
   "server-room": 30,
   "space": 29,
   "stadium": 24,
@@ -76,6 +76,7 @@
   "articles/architecture-practice/data-reconciliation.md": 1,
   "articles/architecture-practice/definition-of-done.md": 1,
   "articles/architecture-practice/design-authority.md": 1,
+  "articles/architecture-practice/document-management-strategy.md": 1,
   "articles/architecture-practice/enterprise-architecture.md": 1,
   "articles/architecture-practice/environment-strategy.md": 2,
   "articles/architecture-practice/fit-gap-analysis.md": 1,
@@ -424,6 +425,7 @@
   "articles/platform-architecture/lightning-experience-performance.md": 1,
   "articles/platform-architecture/lightning-experience-transition-assistant.md": 1,
   "articles/platform-architecture/lightning-experience.md": 1,
+  "articles/platform-architecture/lightning-usage-app.md": 1,
   "articles/platform-architecture/list-views.md": 1,
   "articles/platform-architecture/managed-runtime-api.md": 1,
   "articles/platform-architecture/managed-runtime.md": 1,

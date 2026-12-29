@@ -151,11 +151,12 @@
    "title": "Data Sovereignty",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "432ac81c0da236bb3ca3abb7bd34cf6f63d1def4"
+   "blob": "39f86c35ce813722478df3498db83663634ddace"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-29"
 }
