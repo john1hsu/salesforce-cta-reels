@@ -1,0 +1,155 @@
+{
+ "id": "cr-000468",
+ "title": "Copying legacy automation into Flow one to one",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd treat the move to Flow as a chance to reassess density and consolidate entry points, then test before production.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Workflow Rules and Process Builder are disabled now. Dex plans to copy each one straight into Flow.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72,
+     "anim": "shake"
+    },
+    {
+     "id": "scroll",
+     "x": 54,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "TRAP: 1:1 COPY",
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Migrate to Flow converts qualifying rules, but recursion can behave differently afterwards.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 64,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 46,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Instead, Archie reassesses density and merges entry points as he goes.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 34,
+     "anim": "drop"
+    }
+   ],
+   "sign": "INSTEAD: REASSESS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And every migrated flow gets tested before production.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Workflow Rules and Process Builder are now disabled.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "With Workflow Rules and Process Builder now disabled"
+  },
+  {
+   "claim": "The Migrate to Flow tool converts qualifying workflow rules.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "The Migrate to Flow tool converts qualifying workflow rules"
+  },
+  {
+   "claim": "Recursion behavior can differ after migration, so migrated automation needs testing before it reaches production.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "Recursion behavior can differ after migration, so migrated automation needs testing before it reaches production"
+  },
+  {
+   "claim": "A strategy should treat migration as a chance to reassess density and consolidate entry points, not as a one-to-one copy.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "reassess density and consolidate entry points, not as a one-to-one copy"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/automation-strategy.md",
+   "id": "kt:automation-strategy",
+   "title": "Automation Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "125b9127f0ab46506d42df4c39b7425b4bf3cdb3"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

@@ -147,11 +147,12 @@
    "title": "Fit-Gap Analysis",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "7d909eec0b88902a2a6671b7a07614cbfb73879c"
+   "blob": "4ae12d3446866bc8d9518f99088cb9e695d388f4"
   }
  ],
- "source_commit": "027afcae5de388da215ce2121f018fb8c8cfa431",
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
  "verified_release": "Winter '27",
  "created": "2026-12-02",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-30"
 }

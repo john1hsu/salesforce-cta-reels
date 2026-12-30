@@ -142,12 +142,13 @@
    "title": "Architecture Roadmaps",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "b28a465605d7969390e22232a41e5ba38d0657b2"
+   "blob": "4d13907d49c78f2793f917e905003d28010724ba"
   }
  ],
- "source_commit": "123e1d1c7f3ce24fec9417282c119f5ae62df24d",
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
  "verified_release": "Winter '27",
  "created": "2026-12-21",
  "status": "active",
- "supersedes": "cr-000014"
+ "supersedes": "cr-000014",
+ "verified": "2026-12-30"
 }

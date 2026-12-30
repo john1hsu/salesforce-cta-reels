@@ -1,0 +1,163 @@
+{
+ "id": "cr-000470",
+ "title": "Replaying the dead letters without idempotency",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "A replay from my own dead letter queue gets no rollback, so I'd make every write safe to repeat before redriving.",
+ "backdrop": "mailroom",
+ "cast": [
+  "ada",
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Ada fixes the bad data. Dex replays every parked message from the dead letter queue.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 22,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 66,
+     "flip": true,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 82
+    },
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 34,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "TRAP: REPLAY ALL",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Orders double up. A trigger retry rolls back its writes first; a replay doesn't.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, make every write safe to repeat.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 76,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: IDEMPOTENT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "And in Anypoint MQ, plan the redrive path. Nothing replays itself.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 84
+    },
+    {
+     "id": "box",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A platform event trigger retry rolls back the trigger's DML first.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "A trigger retry rolls back the trigger's DML first"
+  },
+  {
+   "claim": "A replay from your own dead letter queue gets no such rollback.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "a replay from your own DLQ gets no such rollback"
+  },
+  {
+   "claim": "So make the writes safe to repeat; reprocessing must be idempotent.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "so make the writes safe to repeat"
+  },
+  {
+   "claim": "Anypoint MQ has no automatic replay out of a dead letter queue, so plan the redrive path up front.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "No automatic replay in Anypoint MQ"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/dead-letter-queue-pattern.md",
+   "id": "kt:dead-letter-queue-pattern",
+   "title": "Dead Letter Queue Pattern",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "a15fe96e06376155f51a4910315a9b5b28f65ce5"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

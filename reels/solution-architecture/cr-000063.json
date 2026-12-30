@@ -155,11 +155,12 @@
    "title": "Salesforce Analytics",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "dfd211388d65bb84a158664dbccbbaa8b65ff13f"
+   "blob": "1b320c4853e2845ad6564c2840a331102c3b7e89"
   }
  ],
- "source_commit": "a1e2b9aadcbc3a6ce356bfad02acdb6ba4515f09",
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-30"
 }

@@ -146,11 +146,12 @@
    "title": "Apex Logging and Debug Logs",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "10e741075d88dade0e2abcf476fa22a1b1b9d601"
+   "blob": "af5150176eadca912637c00172cca93931ecb67f"
   }
  ],
- "source_commit": "6f8bbaaf844b3b6590a9f2481f4736264d3692db",
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
  "verified_release": "Winter '27",
  "created": "2026-12-19",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-30"
 }

@@ -1,0 +1,152 @@
+{
+ "id": "cr-000471",
+ "title": "Get Records inside the flow loop",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "In Flow I'd get records before the loop, collect changes inside it, and run one update after it.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's flow has Get Records and Update Records inside its Loop.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 66,
+     "anim": "spin"
+    },
+    {
+     "id": "database",
+     "x": 82
+    }
+   ],
+   "sign": "TRAP: DB IN LOOP",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles: past a few records, it soon hits a hundred queries or a hundred fifty DML.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "SOQL 100 DML 150",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, get records before the loop, and collect changed ones inside it.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 66,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: COLLECT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then one Update Records after it. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22
+    },
+    {
+     "id": "database",
+     "x": 54,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Loop processing more than a few records with a Get, Create, Update or Delete Records element inside it can quickly reach the 100-query or 150-DML limit.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "can quickly reach the 100-query or 150-DML limit"
+  },
+  {
+   "claim": "The fix: get records before the loop and add changed records to a collection variable inside it.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "get records before the loop, add changed records to a collection variable inside it"
+  },
+  {
+   "claim": "Then run one Create, Update or Delete Records element after the loop.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "run one Create, Update or Delete Records element after it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "id": "kt:soql-and-dml-inside-loops",
+   "title": "SOQL and DML Inside Loops",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7a01adb284c4773d4bb1347aac970e8d67e296a6"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

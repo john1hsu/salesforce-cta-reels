@@ -1,0 +1,156 @@
+{
+ "id": "cr-000475",
+ "title": "Mapping the whole address in a migration",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Compound fields are read-only, so I'd map component fields for every write, filter and Data Loader job.",
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's migration maps Billing Address in Data Loader, and writes it straight back.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    },
+    {
+     "id": "box",
+     "x": 50,
+     "y": 36,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRAP: COMPOUND",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles. Compound fields are read-only, and exporting one from Data Loader causes errors.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, Ada maps the components: billing street, billing city and the rest.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "puzzle",
+     "x": 64,
+     "anim": "pulse"
+    },
+    {
+     "id": "puzzle",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: COMPONENTS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Components for every write, every filter, every Data Loader job.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 54,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Compound fields are read-only.",
+   "source": "articles/data-model/compound-fields.md",
+   "evidence": "Compound fields are read-only"
+  },
+  {
+   "claim": "Selecting a compound field for Data Loader export causes errors; export the component fields instead.",
+   "source": "articles/data-model/compound-fields.md",
+   "evidence": "Selecting a compound field for export causes errors"
+  },
+  {
+   "claim": "To change a value you write the component fields, such as BillingCity.",
+   "source": "articles/data-model/compound-fields.md",
+   "evidence": "To change a value you write the components"
+  },
+  {
+   "claim": "Use component fields for every write, for filtering and reporting, and for Data Loader jobs.",
+   "source": "articles/data-model/compound-fields.md",
+   "evidence": "Use component fields for every write, for filtering and reporting, and for Data Loader jobs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/compound-fields.md",
+   "id": "kt:compound-fields",
+   "title": "Compound Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "5013ce118222f16959eef06f763e29320c39fdf0"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

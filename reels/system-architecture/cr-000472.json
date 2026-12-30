@@ -1,0 +1,155 @@
+{
+ "id": "cr-000472",
+ "title": "A forty-query loop is not safe",
+ "style": "myth",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "Limits count per transaction, so even a forty-query loop can break once other triggers and flows share the save.",
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "myth": "A loop that spends only forty queries is safely under the hundred-query limit.",
+ "beats": [
+  {
+   "say": "Dex beams: my loop spends only forty queries, well under the hundred.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: 40 IS SAFE",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Gus appears. Limits count per transaction, not per loop or per method.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Other triggers and flows in that save can spend the remaining sixty. Whistle.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "jump"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 46,
+     "y": 34,
+     "anim": "spin"
+    },
+    {
+     "id": "bolt",
+     "x": 56,
+     "y": 26,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED: SHARED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: the budget is shared, so query once, before the loop.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 78,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In a synchronous transaction Apex may issue 100 SOQL queries.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "In a synchronous transaction Apex may issue 100 SOQL queries"
+  },
+  {
+   "claim": "Governor limits apply per transaction, not per loop or per method.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "Governor limits apply per transaction, not per loop or per method"
+  },
+  {
+   "claim": "Because limits are shared, a loop spending 40 queries can still break a transaction whose other triggers and flows spend the remaining 60.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "whose other triggers and flows spend the remaining 60"
+  },
+  {
+   "claim": "The fix is to run one query before the loop and look results up in memory.",
+   "source": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "evidence": "run one query before the loop, and index the results"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/soql-and-dml-inside-loops.md",
+   "id": "kt:soql-and-dml-inside-loops",
+   "title": "SOQL and DML Inside Loops",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7a01adb284c4773d4bb1347aac970e8d67e296a6"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

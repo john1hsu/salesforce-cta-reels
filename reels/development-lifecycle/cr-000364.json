@@ -177,11 +177,12 @@
    "title": "Scale Test",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "249f7e59126c6a02103977c7699556f4c652ed61"
+   "blob": "17edf549ba63c7a53d850fbe52678b2009673f1d"
   }
  ],
- "source_commit": "83b3271534c71e70d32fc4fe16e060b6fef864dd",
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
  "verified_release": "Winter '27",
  "created": "2026-12-17",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-30"
 }

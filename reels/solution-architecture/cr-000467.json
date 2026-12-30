@@ -1,0 +1,171 @@
+{
+ "id": "cr-000467",
+ "title": "A flow and a trigger on the same object",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd set one entry point per object in the automation strategy, never splitting its logic between Flow and Apex triggers.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's quick one on Case: Dex builds a flow, then adds an Apex trigger too.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 22,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "bolt",
+     "x": 58,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRAP: FLOW+TRIGGER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Two entry points on one object. The guide says pick one.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    },
+    {
+     "id": "door",
+     "x": 64
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "And one Apex trigger per object, since trigger order isn't guaranteed.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips. Archie writes it into the automation strategy.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 24,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 36,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 14
+    }
+   ],
+   "sign": "FIX: 1 ENTRY POINT",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The decision guide's rule is one entry point per object.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "The decision guide's rule is one entry point per object"
+  },
+  {
+   "claim": "Don't split an object's record-triggered logic between Flow and Apex triggers.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "don't split an object's record-triggered logic between Flow and Apex triggers"
+  },
+  {
+   "claim": "Keep a single Apex trigger per object because trigger order isn't guaranteed.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "keep a single Apex trigger per object because trigger order isn't guaranteed"
+  },
+  {
+   "claim": "An automation strategy sets how many entry points each object has.",
+   "source": "articles/architecture-practice/automation-strategy.md",
+   "evidence": "how many entry points that object has"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/automation-strategy.md",
+   "id": "kt:automation-strategy",
+   "title": "Automation Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "125b9127f0ab46506d42df4c39b7425b4bf3cdb3"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

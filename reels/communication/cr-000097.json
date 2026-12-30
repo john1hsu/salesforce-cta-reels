@@ -152,11 +152,12 @@
    "title": "Non-Functional Requirements",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "82fe18d1fc464a0a280a3f014a4cca4c8ab8c118"
+   "blob": "29a1d171dabda662f2fae447d8acce0b3d9b2f1c"
   }
  ],
- "source_commit": "40a0492e103c9f9359057956f4b966f9e35e127d",
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-30"
 }

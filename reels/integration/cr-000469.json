@@ -1,0 +1,162 @@
+{
+ "id": "cr-000469",
+ "title": "Where the dead letters go on the event bus",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "Our event bus has no dead letter queue, so before the ten-run trigger limit I'd save the payload to a log object to reprocess.",
+ "backdrop": "review-board",
+ "cast": [
+  "archie",
+  "juno"
+ ],
+ "beats": [
+  {
+   "say": "Archie promises a dead letter queue for failed orders.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 36,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Juno: the Salesforce event bus has no dead letter queue. Where is yours?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 28,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "none"
+  },
+  {
+   "say": "Archie: a platform event trigger runs ten times at most, then stops processing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "sign": "10 RUNS MAX",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So before the limit, I save the payload to a log object for reprocessing.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "grow"
+    },
+    {
+     "id": "envelope",
+     "x": 40,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce's own event bus has no dead letter queue.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "Salesforce's own event bus has no dead letter queue"
+  },
+  {
+   "claim": "A platform event trigger retrying with RetryableException runs at most 10 times.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "it runs at most 10 times (the first run plus 9 retries)"
+  },
+  {
+   "claim": "After that the trigger moves to an error state and stops processing new events.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "the trigger moves to an error state and stops processing new events"
+  },
+  {
+   "claim": "Before the limit, a fallback can save the payload to a custom log object admins can report on and reprocess.",
+   "source": "articles/integration/dead-letter-queue-pattern.md",
+   "evidence": "saving the payload to a custom log object that admins can report on and reprocess"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/dead-letter-queue-pattern.md",
+   "id": "kt:dead-letter-queue-pattern",
+   "title": "Dead Letter Queue Pattern",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "a15fe96e06376155f51a4910315a9b5b28f65ce5"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}

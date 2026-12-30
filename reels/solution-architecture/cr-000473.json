@@ -1,0 +1,162 @@
+{
+ "id": "cr-000473",
+ "title": "Admins get flows, developers get Apex",
+ "style": "myth",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I choose clicks or code by what is being built, its automation density, not by who builds it.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "myth": "Admins build flows and developers write Apex, so who builds it decides the tool.",
+ "beats": [
+  {
+   "say": "Penny splits the work: admins get the flows, developers get the Apex.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 20
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 50
+    }
+   ],
+   "sign": "MYTH: WHO BUILDS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie shakes his head. Salesforce's architects call that shortcut outdated.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "What's being built matters more than who builds it. For record-triggered work, density decides.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: WHAT > WHO",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Automations per save, bulk or single records, related objects touched. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18
+    },
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 32,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce's architects argue the old shortcut, admins build flows and developers write Apex, is outdated.",
+   "source": "articles/architecture-practice/declarative-vs-programmatic-development.md",
+   "evidence": "the old shortcut (admins build flows, developers write Apex) is outdated"
+  },
+  {
+   "claim": "What is being built matters more than who builds it.",
+   "source": "articles/architecture-practice/declarative-vs-programmatic-development.md",
+   "evidence": "what is being built matters more than who builds it"
+  },
+  {
+   "claim": "Automation density is the deciding factor for record-triggered work.",
+   "source": "articles/architecture-practice/declarative-vs-programmatic-development.md",
+   "evidence": "the deciding factor for record-triggered work is"
+  },
+  {
+   "claim": "Density counts automations firing on one save, whether records arrive one at a time or in bulk, and how many related objects one save updates.",
+   "source": "articles/architecture-practice/declarative-vs-programmatic-development.md",
+   "evidence": "whether records arrive one at a time or in bulk"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/declarative-vs-programmatic-development.md",
+   "id": "kt:declarative-vs-programmatic-development",
+   "title": "Declarative vs. Programmatic Development",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "31cf13a739b0dc93f8dd8062c6e16b09cdfd2831"
+  }
+ ],
+ "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-30",
+ "status": "active"
+}
