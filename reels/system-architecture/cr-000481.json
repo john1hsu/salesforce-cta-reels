@@ -1,0 +1,145 @@
+{
+ "id": "cr-000481",
+ "title": "Search for a record seconds after it changed",
+ "style": "trap",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "If records must be findable seconds after an update, I'd design on SOQL, because the search index can lag 15 minutes or more.",
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny: agents must find a case the second it's updated.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex points everyone at global search. Easy!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 75,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRAP: SEARCH IT",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles. The index updates asynchronously, so new text can take about fifteen minutes or more to appear.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 52,
+     "y": 28,
+     "anim": "spin"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie flags that requirement in the design and answers it with SOQL instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    }
+   ],
+   "sign": "FIX: USE SOQL",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Indexing servers process new and changed data asynchronously.",
+   "source": "articles/architecture-practice/search-strategy.md",
+   "evidence": "Indexing servers process new and changed data asynchronously"
+  },
+  {
+   "claim": "It can take about 15 minutes or more before updated text shows up in search.",
+   "source": "articles/architecture-practice/search-strategy.md",
+   "evidence": "it can take about 15 minutes or more before updated text shows up in search"
+  },
+  {
+   "claim": "Requirements for records searchable within seconds of an update should be flagged and need a SOQL-based design.",
+   "source": "articles/architecture-practice/search-strategy.md",
+   "evidence": "such cases need a SOQL-based design"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/search-strategy.md",
+   "id": "kt:search-strategy",
+   "title": "Search Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f9343c88842657c4980d12511c280ad942e52b3b"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

@@ -155,11 +155,12 @@
    "title": "Assignment Rules",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "d5ec5dbb14dec7a218b9588f0af47bdd52ab5fd7"
+   "blob": "1d14090ef974c91e69acdba6e3ac1e5c0e77a3da"
   }
  ],
- "source_commit": "f2238258a0445dbcb1f194edfa47544839bf767e",
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
  "verified_release": "Winter '27",
  "created": "2026-12-04",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-31"
 }

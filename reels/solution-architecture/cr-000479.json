@@ -1,0 +1,148 @@
+{
+ "id": "cr-000479",
+ "title": "Email, bell and Slack for every event",
+ "style": "trap",
+ "board_domain": "solution-architecture",
+ "topics": [
+  "solution-architecture"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd build a notification matrix in discovery and give each event one primary channel.",
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny: every new case should email, ring the bell and post to Slack.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "speaker": "penny",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces it will send all three. Every case. Forever.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 25,
+     "anim": "fly-right"
+    },
+    {
+     "id": "phone",
+     "x": 80,
+     "y": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "megaphone",
+     "x": 30
+    }
+   ],
+   "sign": "TRAP: ALERT ALL",
+   "fx": "confetti",
+   "sfx": "zap"
+  },
+  {
+   "say": "Stack alerts like that and users stop reading any of them.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "sulk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 75
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie maps each event in a notification matrix, then gives it one primary channel.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sign": "FIX: 1 CHANNEL",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Without a deliberate plan, teams tend to stack email, bell alerts and Slack posts until users stop reading any of them.",
+   "source": "articles/architecture-practice/notification-strategy.md",
+   "evidence": "stack email on top of bell alerts on top of Slack posts"
+  },
+  {
+   "claim": "A practical approach is a notification matrix built in discovery listing each event's audience, urgency and required action.",
+   "source": "articles/architecture-practice/notification-strategy.md",
+   "evidence": "build a notification matrix during discovery"
+  },
+  {
+   "claim": "Each event is assigned one primary channel.",
+   "source": "articles/architecture-practice/notification-strategy.md",
+   "evidence": "then assign one primary channel per event"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/notification-strategy.md",
+   "id": "kt:notification-strategy",
+   "title": "Notification Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "332bf138bcde48feca6008ed6ad4cb2c645b8e9d"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

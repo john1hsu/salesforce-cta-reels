@@ -136,11 +136,12 @@
    "title": "Heroku Connect",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "df87edc9d5e5639538d98e246196d4b5134994d7"
+   "blob": "790e18b359e5f8d11131152dca0cb546f6e4fcda"
   }
  ],
- "source_commit": "9445f33b68bab761e0bfc207087b561b70b4f62f",
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-31"
 }

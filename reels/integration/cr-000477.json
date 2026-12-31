@@ -1,0 +1,149 @@
+{
+ "id": "cr-000477",
+ "title": "A nightly Data Loader job is not an integration",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I wouldn't build on Data Loader; where an ETL tool is already in the landscape, I'd use it for reuse and governance.",
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs nightly ERP syncs. We already own an ETL tool, she says.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex schedules a Data Loader job instead. Done by lunch!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 60,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 28,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 82
+    }
+   ],
+   "sign": "TRAP: DATA LOADER",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Archie: Data Loader and CLI data commands aren't a primary integration approach.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Use the tool already in the landscape. That buys reuse and governance.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 58,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FIX: USE THE ETL",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Flow alone, Data Import Wizard, Data Loader and Salesforce CLI data commands are not a primary integration approach.",
+   "source": "articles/architecture-practice/integration-strategy.md",
+   "evidence": "Data Loader and Salesforce CLI data commands are not a primary integration approach"
+  },
+  {
+   "claim": "Where MuleSoft or another ESB or ETL tool is already in the landscape, use it for reuse and governance.",
+   "source": "articles/architecture-practice/integration-strategy.md",
+   "evidence": "already in the landscape, use it for reuse and governance"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/integration-strategy.md",
+   "id": "kt:integration-strategy",
+   "title": "Integration Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "e43993426db2d97f8c3b63b57ba4efba1173ff7c"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

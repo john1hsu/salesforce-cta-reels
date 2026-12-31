@@ -1,0 +1,147 @@
+{
+ "id": "cr-000489",
+ "title": "Trusting a webhook that arrives with no login",
+ "style": "defend",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "My webhook verifies the sender's HMAC signature over the raw body, and the guest user gets only the Apex class it must call.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: your payment webhook runs as the guest user, with no login. How do you trust it?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: the provider signs each request. Our Apex recomputes the HMAC over the raw body.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 28,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No match? Rejected.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 68
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "And the guest user gets only that one Apex class, nothing more.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SIGNED + MINIMAL",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A webhook call through a Salesforce Site runs as the site's guest user.",
+   "source": "articles/integration/inbound-webhooks.md",
+   "evidence": "it runs as the site's guest user"
+  },
+  {
+   "claim": "Most webhook providers sign each request with a shared secret using an HMAC.",
+   "source": "articles/integration/inbound-webhooks.md",
+   "evidence": "Most webhook providers sign each request with a shared secret using an HMAC"
+  },
+  {
+   "claim": "A handler recomputes the signature over the raw request body and rejects the request when it doesn't match.",
+   "source": "articles/integration/inbound-webhooks.md",
+   "evidence": "recomputes the signature over the raw request body and rejects the request"
+  },
+  {
+   "claim": "Grant the guest user only the Apex classes it must call.",
+   "source": "articles/integration/inbound-webhooks.md",
+   "evidence": "Grant the guest user only the Apex classes it must call"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/inbound-webhooks.md",
+   "id": "kt:inbound-webhooks",
+   "title": "Inbound Webhooks",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "7fa2ac0e1b6a6ebbb651575a9d288caf80f4f1cc"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

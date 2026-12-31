@@ -1,0 +1,142 @@
+{
+ "id": "cr-000482",
+ "title": "Open by default, then hide with a sharing rule",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I set each default for the most restricted user and open access selectively, because sharing rules only ever add access.",
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "myth": "You can set a generous organization-wide default and then hide sensitive records with sharing rules.",
+ "beats": [
+  {
+   "say": "Dex makes accounts Public Read Write, then plans a sharing rule to hide the secret ones.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72
+    }
+   ],
+   "sign": "MYTH: RULES HIDE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Sharing rules and the hierarchy only ever add access.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Nothing on top can take back what the default gives.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Archie sets each default for the most restricted user, then opens access selectively.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Sharing rules and the role hierarchy only ever add access.",
+   "source": "articles/security-and-sharing/organization-wide-defaults.md",
+   "evidence": "sharing rules and the hierarchy only ever add access"
+  },
+  {
+   "claim": "Nothing layered above OWD can take away what the default already gives.",
+   "source": "articles/security-and-sharing/organization-wide-defaults.md",
+   "evidence": "nothing layered above OWD can take away what the default already gives"
+  },
+  {
+   "claim": "An admin sets each object to the level the most restricted user should have.",
+   "source": "articles/security-and-sharing/organization-wide-defaults.md",
+   "evidence": "sets each object to the level the most restricted user should have"
+  },
+  {
+   "claim": "Architecture guidance says to lock data down to the most restrictive level and open it selectively with other sharing tools.",
+   "source": "articles/security-and-sharing/organization-wide-defaults.md",
+   "evidence": "lock data down to the most restrictive level and open it selectively"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/organization-wide-defaults.md",
+   "id": "kt:organization-wide-defaults",
+   "title": "Organization-Wide Defaults",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "c541e89bc65841a6d8a91b168ba74e42aa540752"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

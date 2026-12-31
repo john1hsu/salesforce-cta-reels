@@ -1,0 +1,147 @@
+{
+ "id": "cr-000491",
+ "title": "Stage branches for a release with formal sign-offs",
+ "style": "tradeoff",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "devops-and-alm"
+ ],
+ "board_line": "With fixed sandboxes and formal sign-offs I'd use a branch per environment; if features depend on each other, Gitflow.",
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "gus",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's release passes integration, UAT and staging, each with formal sign-off.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: that fits a branch per environment. Each org gets a permanent branch and its own quality gate.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 68,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STAGES VS GITFLOW",
+   "sfx": "coin"
+  },
+  {
+   "say": "Cost: every extra long-lived branch adds merges and gates.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: if features depend on each other, I'd point to Gitflow instead.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 15
+    }
+   ],
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The model fits teams that promote through a fixed set of sandboxes with formal sign-off at each stage.",
+   "source": "articles/devops-and-alm/branch-per-environment-model.md",
+   "evidence": "fits teams that promote through a fixed set of sandboxes with formal sign-off"
+  },
+  {
+   "claim": "One branch per sandbox makes it easy to put a quality gate in front of each stage.",
+   "source": "articles/devops-and-alm/branch-per-environment-model.md",
+   "evidence": "put a quality gate in front of each stage"
+  },
+  {
+   "claim": "Every extra long-lived branch adds merges and gates.",
+   "source": "articles/devops-and-alm/branch-per-environment-model.md",
+   "evidence": "Every extra long-lived branch adds merges and gates"
+  },
+  {
+   "claim": "Teams whose features depend on each other are pointed toward Gitflow instead.",
+   "source": "articles/devops-and-alm/branch-per-environment-model.md",
+   "evidence": "are pointed toward Gitflow instead"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/branch-per-environment-model.md",
+   "id": "kt:branch-per-environment-model",
+   "title": "Branch-per-Environment Model",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "d18e9d7acbd01425055c5c4c3b30f4f4f983a5a3"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

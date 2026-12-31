@@ -148,11 +148,12 @@
    "title": "Contact Builder",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "5ad58c6b19c9a1c88743e53ca42b7014823bb07c"
+   "blob": "b50de0897f9d4ad91534689ce6fa6cec07e67c2f"
   }
  ],
- "source_commit": "a33931b6dce75ed862f448eac0108704ab14463a",
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-31"
 }

@@ -1,0 +1,149 @@
+{
+ "id": "cr-000484",
+ "title": "A fresh message ID on every retry",
+ "style": "trap",
+ "board_domain": "integration",
+ "topics": [
+  "integration"
+ ],
+ "graph_domains": [
+  "integration"
+ ],
+ "board_line": "I'd have callers resend the same unique message ID on every retry, because a new ID per attempt defeats deduplication.",
+ "backdrop": "mailroom",
+ "cast": [
+  "bolt",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A payment call times out. Failed, or lost reply? The caller can't tell, so it retries.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex's receiver checks message IDs, but his client mints a new one each attempt.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 30
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 30
+    }
+   ],
+   "sign": "TRAP: NEW ID",
+   "sfx": "blip"
+  },
+  {
+   "say": "No match, so the payment posts twice.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: resend one stable, unique ID with every retry.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIX: SAME ID",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A caller that gets no response cannot tell whether the request failed or only the reply was lost, so it retries.",
+   "source": "articles/integration/idempotent-integration-design.md",
+   "evidence": "cannot tell whether the request failed or only the reply was lost"
+  },
+  {
+   "claim": "The receiver tracks duplicates by unique message identifiers that the sender attaches.",
+   "source": "articles/integration/idempotent-integration-design.md",
+   "evidence": "the receiver tracks duplicates by unique message identifiers"
+  },
+  {
+   "claim": "Without idempotency, a retry can post a payment twice.",
+   "source": "articles/integration/idempotent-integration-design.md",
+   "evidence": "post a payment twice"
+  },
+  {
+   "claim": "The message-ID technique works only if the caller sends a stable, unique ID with every retry; a new ID per attempt defeats it.",
+   "source": "articles/integration/idempotent-integration-design.md",
+   "evidence": "a new ID per attempt defeats it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/idempotent-integration-design.md",
+   "id": "kt:idempotent-integration-design",
+   "title": "Idempotent Integration Design",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "7535cfaa85523ff9bac1286d7b05ab4f4d373d15"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

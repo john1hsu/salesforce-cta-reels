@@ -1,0 +1,132 @@
+{
+ "id": "cr-000487",
+ "title": "Tightening the org-wide password policy alone",
+ "style": "trap",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "identity"
+ ],
+ "board_line": "I'd check each profile's own password policy, because once a profile has one, org-wide changes no longer reach its users.",
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants stronger passwords everywhere by Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex raises the org-wide minimum length and calls it done.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 78
+    }
+   ],
+   "sign": "TRAP: ORG-WIDE",
+   "sfx": "jump"
+  },
+  {
+   "say": "But a profile with its own policy ignores org-wide changes. Gus blows the whistle.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie checks every profile's policy, and gives high-risk admins a stricter one of their own.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 70,
+     "y": 30,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FIX: EACH PROFILE",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Once a profile has its own policy, changes to the org-wide policy no longer reach its users.",
+   "source": "articles/identity/password-policies.md",
+   "evidence": "changes to the org-wide policy no longer reach its users"
+  },
+  {
+   "claim": "Use a stricter profile policy for high-risk populations, such as admins, rather than tightening the whole org.",
+   "source": "articles/identity/password-policies.md",
+   "evidence": "Use a stricter profile policy for high-risk populations, such as admins"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/password-policies.md",
+   "id": "kt:password-policies",
+   "title": "Password Policies",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "70e07a399946ec542494bd81eb4252811d70af98"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

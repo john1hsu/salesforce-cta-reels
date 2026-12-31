@@ -146,11 +146,12 @@
    "title": "Managed Event Subscriptions",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "2172c792123d3a49b6c2ebe46a77f2bcd548f057"
+   "blob": "c8663dbceffc24113a514b1ad8450d758b493603"
   }
  ],
- "source_commit": "808328c0ba460cbca1e8a767c997c4756eda1314",
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-31"
 }

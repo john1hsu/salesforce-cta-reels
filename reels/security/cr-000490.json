@@ -1,0 +1,144 @@
+{
+ "id": "cr-000490",
+ "title": "A muting permission set as a deny rule",
+ "style": "myth",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "Muting isn't a deny rule, so before promising a user lacks a permission I check every source of their access.",
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "myth": "A muting permission set in a group denies that permission to the group's users everywhere.",
+ "beats": [
+  {
+   "say": "Penny: agents must never delete cases. Dex mutes delete in their group.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "megaphone",
+     "x": 48,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MYTH: MUTE = DENY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Muting is local, not a deny rule.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "It only affects access granted through that group. A profile or another set still grants it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 72,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Archie checks every access source before promising a user lacks a permission.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Muting is local, not a deny rule.",
+   "source": "articles/security-and-sharing/permission-set-groups.md",
+   "evidence": "Muting is local, not a deny rule"
+  },
+  {
+   "claim": "Muting affects only users who receive the permission through that group.",
+   "source": "articles/security-and-sharing/permission-set-groups.md",
+   "evidence": "It affects only users who receive the permission through that group"
+  },
+  {
+   "claim": "Anyone who gets the same permission from their profile, a directly assigned permission set or another group keeps it.",
+   "source": "articles/security-and-sharing/permission-set-groups.md",
+   "evidence": "from their profile, a directly assigned permission set or another group keeps it"
+  },
+  {
+   "claim": "Muting cannot guarantee a user lacks a permission; check all of a user's access sources.",
+   "source": "articles/security-and-sharing/permission-set-groups.md",
+   "evidence": "check all of a user's access sources"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/permission-set-groups.md",
+   "id": "kt:permission-set-groups",
+   "title": "Permission Set Groups",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "0c18a1b4d49c1c7fd8618f11753e66dcb4328051"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

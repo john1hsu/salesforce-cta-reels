@@ -1,0 +1,129 @@
+{
+ "id": "cr-000485",
+ "title": "Changing the account on an opportunity with partners",
+ "style": "trap",
+ "board_domain": "data",
+ "topics": [
+  "data"
+ ],
+ "graph_domains": [
+  "data-model"
+ ],
+ "board_line": "Before changing an opportunity's account, I'd capture its partners, because the change silently deletes them all.",
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "penny",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A deal moves to the parent company, so Dex swaps the opportunity's account.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 72
+    }
+   ],
+   "sign": "TRAP: SWAP ACCOUNT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Poof. Every partner on it is deleted, without a word.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 58
+    }
+   ],
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny's partner credit is gone. Gus doesn't even need the whistle.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 55,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: export the partners first, then insert them again after the change.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70
+    }
+   ],
+   "sign": "FIX: SAVE PARTNERS",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Changing an opportunity's account deletes all of that opportunity's partners, a silent data loss to plan for.",
+   "source": "articles/data-model/account-partners.md",
+   "evidence": "changing an opportunity's account deletes all of that opportunity's partners"
+  },
+  {
+   "claim": "The Partner object supports create, delete, query and retrieve but not update.",
+   "source": "articles/data-model/account-partners.md",
+   "evidence": "supports create, delete, query and retrieve but not update"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/account-partners.md",
+   "id": "kt:account-partners",
+   "title": "Account Partners",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "f336da6289bec0098d1e8d357e006ac0eaf767a8"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

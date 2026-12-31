@@ -1,0 +1,125 @@
+{
+ "id": "cr-000488",
+ "title": "Data 360 metadata in the same package as flows",
+ "style": "trap",
+ "board_domain": "development-lifecycle",
+ "topics": [
+  "development-lifecycle"
+ ],
+ "graph_domains": [
+  "data-cloud-and-ai"
+ ],
+ "board_line": "I keep Data 360 metadata in a data kit in its own package, because since Winter '25 it can't share one with platform metadata.",
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex packs flows, Apex and Data 360 streams into one tidy package.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP: ONE PACKAGE",
+   "sfx": "jump"
+  },
+  {
+   "say": "Gus whistles: since Winter twenty-five, Data 360 metadata can't share a package with other metadata.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie splits them: one package for platform metadata, another holding a Data 360 data kit.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 20
+    },
+    {
+     "id": "chest",
+     "x": 80
+    },
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 18,
+     "anim": "rise"
+    }
+   ],
+   "sign": "FIX: SPLIT THEM",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Since Winter '25, Data 360 metadata and other platform metadata can't share a package.",
+   "source": "articles/data-cloud-and-ai/data-kits.md",
+   "evidence": "Data 360 metadata and other platform metadata can't share a package"
+  },
+  {
+   "claim": "Data 360 metadata must first be added to a data kit, which is then added to the package.",
+   "source": "articles/data-cloud-and-ai/data-kits.md",
+   "evidence": "it must first be added to a data kit"
+  },
+  {
+   "claim": "Keeping Data 360 and platform metadata in separate packages is mandatory, not a style choice.",
+   "source": "articles/data-cloud-and-ai/data-kits.md",
+   "evidence": "keeping the two kinds of metadata in separate packages is mandatory"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-kits.md",
+   "id": "kt:data-kits",
+   "title": "Data Kits",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "03229005d20eb26e587c83c819694a5ec3fdc5ad"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

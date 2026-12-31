@@ -1,0 +1,140 @@
+{
+ "id": "cr-000483",
+ "title": "Branded store app without writing native code",
+ "style": "tradeoff",
+ "board_domain": "system-architecture",
+ "topics": [
+  "system-architecture"
+ ],
+ "graph_domains": [
+  "platform-architecture"
+ ],
+ "board_line": "I'd use Mobile Publisher for a branded store app built from our site, and save the Mobile SDK for custom native code.",
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a branded member app in the stores, with push and biometric login.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 70,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex reaches for the Mobile SDK.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 78
+    }
+   ],
+   "sign": "PUBLISHER VS SDK",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: Mobile Publisher generates it from our Experience Cloud site. No SDK work.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Save the SDK for custom native code. The cost: up to two weeks of frozen store review.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 70,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Experience Cloud apps built with Mobile Publisher add native features such as push notifications and biometric login.",
+   "source": "articles/platform-architecture/mobile-publisher.md",
+   "evidence": "including push notifications, biometric login"
+  },
+  {
+   "claim": "For the Experience Cloud variant, no third-party integration or Mobile SDK work is required, because the app is generated from the site.",
+   "source": "articles/platform-architecture/mobile-publisher.md",
+   "evidence": "no third-party integration or Mobile SDK work is required"
+  },
+  {
+   "claim": "The Mobile SDK fits when the app needs custom native code or its own offline data design.",
+   "source": "articles/platform-architecture/mobile-publisher.md",
+   "evidence": "needs custom native code, its own offline data design"
+  },
+  {
+   "claim": "Launches must be planned around a store review window of up to two weeks, during which the build is frozen.",
+   "source": "articles/platform-architecture/mobile-publisher.md",
+   "evidence": "a store review window of up to two weeks, during which the build is frozen"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/mobile-publisher.md",
+   "id": "kt:mobile-publisher",
+   "title": "Mobile Publisher",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "3e1f01aa60e9ec4a9ab39172b1938f6e78416325"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

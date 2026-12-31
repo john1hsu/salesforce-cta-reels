@@ -1,0 +1,142 @@
+{
+ "id": "cr-000478",
+ "title": "Snake case or PascalCase, settled without a vote",
+ "style": "tradeoff",
+ "board_domain": "communication",
+ "topics": [
+  "communication"
+ ],
+ "graph_domains": [
+  "architecture-practice"
+ ],
+ "board_line": "I'd settle naming with a decision matrix that weighs enforceability and reversibility, not a team vote.",
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "ada",
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a field naming style today. Just a quick one!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 22
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada likes Title Snake Case, which Setup generates. Dex likes PascalCase.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 22
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "scales",
+     "x": 50,
+     "y": 28,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SNAKE VS PASCAL",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie skips the vote and scores both for enforceability and reversibility.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 30,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Why reversibility? Renaming a field later can break queries, flows, packages and integrations.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 75,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 55,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "zap"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Title_Snake_Case suits admins because Setup generates it, while PascalCase suits developers.",
+   "source": "articles/architecture-practice/naming-conventions.md",
+   "evidence": "Title_Snake_Case suits admins because Setup generates it, while PascalCase suits developers"
+  },
+  {
+   "claim": "The blog suggests weighing naming options with a decision matrix that includes enforceability and reversibility, instead of a vote.",
+   "source": "articles/architecture-practice/naming-conventions.md",
+   "evidence": "a decision matrix that includes enforceability and reversibility, instead of taking a vote"
+  },
+  {
+   "claim": "Renaming a custom field can break SOQL queries, flows, managed packages and partner integrations.",
+   "source": "articles/architecture-practice/naming-conventions.md",
+   "evidence": "renaming a custom field can break SOQL queries, flows, managed packages and partner integrations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/naming-conventions.md",
+   "id": "kt:naming-conventions",
+   "title": "Naming Conventions",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "222d98dfee211c0bc1d299b7e749e4b8ee62c7fe"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}

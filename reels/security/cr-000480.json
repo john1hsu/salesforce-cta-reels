@@ -1,0 +1,157 @@
+{
+ "id": "cr-000480",
+ "title": "Why validate redirects when the allowlist is on",
+ "style": "defend",
+ "board_domain": "security",
+ "topics": [
+  "security"
+ ],
+ "graph_domains": [
+  "security-and-sharing"
+ ],
+ "board_line": "I don't rely on the redirect allowlist alone, because only the first hop outside Salesforce is checked.",
+ "backdrop": "review-board",
+ "cast": [
+  "juno",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Juno asks: the redirect allowlist is on. Why does your code still check?",
+   "speaker": "juno",
+   "actors": [
+    {
+     "id": "juno",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "hourglass",
+     "x": 48,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie answers: the platform checks only the first hop outside Salesforce.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "An allowlisted site with its own open redirect can still forward users anywhere.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 62,
+     "y": 30,
+     "anim": "pulse"
+    },
+    {
+     "id": "door",
+     "x": 82
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "So our code maps a short token to a URL on the server.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "juno",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TOKEN TO URL",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Admins list permitted destinations in Trusted URLs for Redirects in Setup.",
+   "source": "articles/security-and-sharing/open-redirect.md",
+   "evidence": "Admins list permitted destinations in"
+  },
+  {
+   "claim": "Only the first hop outside Salesforce is checked, so an allowlisted site with its own open redirect can still forward users anywhere.",
+   "source": "articles/security-and-sharing/open-redirect.md",
+   "evidence": "Only the first hop outside Salesforce is checked"
+  },
+  {
+   "claim": "An allowlisted site with its own open redirect can still forward users anywhere.",
+   "source": "articles/security-and-sharing/open-redirect.md",
+   "evidence": "an allowlisted site with its own open redirect can still forward users anywhere"
+  },
+  {
+   "claim": "To avoid user-supplied destinations, accept a short ID or token and map it to a URL on the server.",
+   "source": "articles/security-and-sharing/open-redirect.md",
+   "evidence": "accept a short ID or token and map it to a URL on the server"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/open-redirect.md",
+   "id": "kt:open-redirect",
+   "title": "Open Redirect",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "950d1df272da29461069098916037d927c953ac1"
+  }
+ ],
+ "source_commit": "5958654554588a60d3ed667237dbf680aab31f4d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-31",
+ "status": "active"
+}
