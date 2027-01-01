@@ -135,12 +135,12 @@
    "title": "Salesforce Ecosystem Roles",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "a981514ffa5e53d36a9f846e056e9a2dc0c7562b"
+   "blob": "4d4a0069deec6c6e7feae14cab2047362b11550a"
   }
  ],
- "source_commit": "dcf55142f63fdd70f336ebab1d4c9da3c3a96c77",
+ "source_commit": "954c3074f40d5a1912a6f0a080e5b1ec272c0c61",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
  "status": "active",
- "verified": "2026-12-26"
+ "verified": "2027-01-01"
 }

@@ -152,12 +152,12 @@
    "title": "Custom Objects",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "32ff8530136448802fab4ebc6c73218a30836158"
+   "blob": "e4850f31e0e2419e75a86bbdc97c4cf027500703"
   }
  ],
- "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
+ "source_commit": "954c3074f40d5a1912a6f0a080e5b1ec272c0c61",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
  "status": "active",
- "verified": "2026-12-29"
+ "verified": "2027-01-01"
 }

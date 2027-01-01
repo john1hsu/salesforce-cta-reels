@@ -150,12 +150,12 @@
    "title": "Upsert",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "c4b05575b8bb37be8ed7877a2ad19d72c520d01a"
+   "blob": "3fd62a60eea7eca1be20734db46364739b122d4a"
   }
  ],
- "source_commit": "c745b4eb9a625dd36674017e4b88d1f6c9eb2f12",
+ "source_commit": "954c3074f40d5a1912a6f0a080e5b1ec272c0c61",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
  "status": "active",
- "verified": "2026-12-29"
+ "verified": "2027-01-01"
 }

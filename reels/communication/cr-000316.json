@@ -148,12 +148,12 @@
    "title": "Architect Decision Guides",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "5b526f932c6f635ec87859b021cedb5dfe423fde"
+   "blob": "05e94a794ba6fb36fc1d65e71311bb3f1153ab1d"
   }
  ],
- "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "source_commit": "954c3074f40d5a1912a6f0a080e5b1ec272c0c61",
  "verified_release": "Winter '27",
  "created": "2026-12-14",
  "status": "active",
- "verified": "2026-12-30"
+ "verified": "2027-01-01"
 }

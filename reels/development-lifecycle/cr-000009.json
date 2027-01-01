@@ -153,12 +153,12 @@
    "title": "Apex Enterprise Patterns",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "53468e1e4dae0571e23d4f7c444e7677e37c2a60"
+   "blob": "fc054e1ea2c1d487bd0892974bf0d5a413eacf51"
   }
  ],
- "source_commit": "69dc29a400e3fcec6f92d7a8cd2ef8c8c3f0c4b8",
+ "source_commit": "954c3074f40d5a1912a6f0a080e5b1ec272c0c61",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
  "status": "active",
- "verified": "2026-12-30"
+ "verified": "2027-01-01"
 }

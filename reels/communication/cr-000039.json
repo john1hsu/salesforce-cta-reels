@@ -178,12 +178,12 @@
    "title": "Change Management and Adoption",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "22791d5de9623606c508e68e2927bb62059a0d30"
+   "blob": "493866c69d89f36e616cba01381cbf6fba0cfb91"
   }
  ],
- "source_commit": "044db9c24adc467a159d686ffaae7f034566c63d",
+ "source_commit": "954c3074f40d5a1912a6f0a080e5b1ec272c0c61",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
  "status": "active",
- "verified": "2026-12-27"
+ "verified": "2027-01-01"
 }
